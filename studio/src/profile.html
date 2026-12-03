@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#04190f;font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased}
+.c{position:relative;overflow:hidden;color:#FBF7EF}
+.bg{background:radial-gradient(80% 80% at 50% 40%,#17805f 0%,#0E5C43 40%,#0A3F2E 75%,#062b1f 100%)}
+.bg:after{content:"";position:absolute;inset:0;opacity:.08;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.disp{font-family:'Fraunces',serif;letter-spacing:-.02em}
+.goldtxt{background:linear-gradient(100deg,#b8901c 0%,#f3dc96 30%,#C9A227 52%,#f6e3a6 74%,#a8821a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chip{display:inline-flex;align-items:center;border:1px solid rgba(228,201,122,.5);background:rgba(255,255,255,.06);border-radius:999px;padding:12px 24px;font-weight:600;font-size:24px}
+</style></head><body><div id="root"></div>
+<script>
+const box=(s)=>`<svg width="${s}" height="${s}" viewBox="0 0 48 48" fill="none"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a8821a"/><stop offset=".5" stop-color="#f6e3a6"/><stop offset="1" stop-color="#b8901c"/></linearGradient></defs><rect x="6" y="18" width="36" height="24" rx="3" fill="#0E5C43" stroke="url(#g)" stroke-width="1.4"/><rect x="6" y="18" width="36" height="7" rx="2" fill="url(#g)"/><rect x="21.5" y="11" width="5" height="31" fill="url(#g)"/><path d="M24 11c-4-6-12-3-9 2 2 3 9-2 9-2Z" fill="#E4C97A"/><path d="M24 11c4-6 12-3 9 2-2 3-9-2-9-2Z" fill="#E4C97A"/><circle cx="24" cy="11" r="2.3" fill="#0A3F2E" stroke="#C9A227" stroke-width="1.2"/></svg>`;
+const T={
+ avatar:{w:1080,h:1080,html:`<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
+   <div style="position:absolute;width:880px;height:880px;border-radius:50%;border:4px solid rgba(201,162,39,.55)"></div>
+   <div style="position:absolute;width:840px;height:840px;border-radius:50%;border:1.5px solid rgba(201,162,39,.25)"></div>
+   <div style="margin-top:-40px">${box(470)}</div>
+   <div class="disp" style="font-size:96px;font-weight:600;margin-top:-6px">BizWrap</div></div>`},
+ cover:{w:1640,h:624,html:`
+   <div style="position:absolute;inset:22px;border:1.5px solid rgba(201,162,39,.5);border-radius:6px"></div>
+   <div style="position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:70px;padding:0 180px">
+     <div>${box(300)}</div>
+     <div>
+       <div style="font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#C9A227;font-size:22px">BizWrap India · Corporate Gifting</div>
+       <div class="disp" style="font-size:78px;font-weight:600;line-height:1.02;margin-top:14px">Gifts that make<br><span class="goldtxt" style="font-style:italic;font-weight:500">teams feel valued.</span></div>
+       <div style="display:flex;gap:14px;margin-top:28px">
+         <span class="chip">Employee kits</span><span class="chip">Client hampers</span><span class="chip">Tech gifts</span><span class="chip">Gold &amp; silver coins</span></div>
+       <div style="margin-top:24px;font-size:24px;color:rgba(251,247,239,.85)"><b style="color:#E4C97A">bizwrapindia.com</b> &nbsp;·&nbsp; WhatsApp +91 91155 13330 &nbsp;·&nbsp; Pan-India delivery</div>
+     </div></div>`}
+};
+const t=T[new URLSearchParams(location.search).get('t')||'avatar'];
+document.getElementById('root').innerHTML=`<div class="c bg" style="width:${t.w}px;height:${t.h}px">${t.html}</div>`;
+</script></body></html>

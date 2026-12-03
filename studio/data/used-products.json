@@ -1,0 +1,352 @@
+{
+ "rule": "Owner, 24 Nov 2026: every product may appear in ONE post only, ever (colour/size variants of the same model count as the same product). Categories rotate; products never repeat. Before using a product, check it is not listed here; after queueing a post, add every product shown in it.",
+ "used": [
+  {
+   "date": "2026-11-25",
+   "post": "2026-11-25-who-we-are",
+   "model": "Marshall Major V headphones",
+   "ids": [
+    "BW-marshall-major-v-wireless-on-ear-headphones-black",
+    "NE-07385",
+    "NE-07388",
+    "NE-07389"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "post": "2026-11-25-who-we-are",
+   "model": "Sennheiser Momentum 4 Wireless headphones",
+   "ids": [
+    "NE-00670"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "post": "2026-11-25-who-we-are",
+   "model": "Wonderchef Power 1400W induction cooktop",
+   "ids": []
+  },
+  {
+   "date": "2026-11-25",
+   "post": "2026-11-25-who-we-are",
+   "model": "Saregama Carvaan Hindi (Harman Kardon) music player",
+   "ids": []
+  },
+  {
+   "date": "2026-11-25",
+   "post": "2026-11-25-who-we-are",
+   "model": "Noise ColorFit Pro 5 Max smartwatch",
+   "ids": []
+  },
+  {
+   "date": "2026-11-25",
+   "post": "2026-11-25-who-we-are",
+   "model": "Vaku Luxos Ramona laptop messenger bag",
+   "ids": []
+  },
+  {
+   "date": "2026-11-24",
+   "post": "(old-look drafts, never posted)",
+   "model": "none; WiWU pouch and Portronics Chyro drafts were not published, so they are still free (WiWU on hold)",
+   "ids": []
+  },
+  {
+   "date": "2026-11-26",
+   "post": "2026-11-26-televisions",
+   "model": "Sony Bravia 55\" X90L 4K TV",
+   "ids": [
+    "BW-tv010",
+    "tv010"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "post": "2026-11-26-televisions",
+   "model": "LG 55\" OLED evo C3 4K Smart TV",
+   "ids": [
+    "BW-tv009",
+    "tv009"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "post": "2026-11-26-televisions",
+   "model": "Haier P7 Pro 4K Google TV (all sizes)",
+   "ids": [
+    "NE-02055",
+    "NE-02056",
+    "NE-02057",
+    "NE-02058",
+    "NE-02059"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "post": "2026-11-27-gold-silver-coins",
+   "model": "BizWrap India 24K gold coins (1, 2, 5, 10, 20 g)",
+   "ids": [
+    "COIN-GOLD"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "post": "2026-11-27-gold-silver-coins",
+   "model": "BizWrap India 999 silver coins (5, 10, 20, 50, 100 g)",
+   "ids": [
+    "COIN-SILVER"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "post": "2026-11-28-dinner-sets",
+   "model": "Larah Kohinoor 61-piece opalware dinner set",
+   "ids": [
+    "NE-14254"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "post": "2026-11-28-dinner-sets",
+   "model": "Luminarc Marble White dinner set",
+   "ids": [
+    "NE-00064"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "post": "2026-11-28-dinner-sets",
+   "model": "Luminarc Ingmar Blue dinner set",
+   "ids": [
+    "NE-00060"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "post": "2026-11-28-dinner-sets",
+   "model": "La Opala Diva Sovrana 62-piece dinner set",
+   "ids": [
+    "NE-00861"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "post": "2026-11-30-premium-audio",
+   "model": "Marshall Monitor III ANC headphones",
+   "ids": [
+    "NE-07391",
+    "NE-07390"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "post": "2026-11-30-premium-audio",
+   "model": "Bose QuietComfort Headphones",
+   "ids": [
+    "NE-00039"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "post": "2026-11-30-premium-audio",
+   "model": "Marshall Emberton III speaker",
+   "ids": [
+    "NE-07369",
+    "NE-07364",
+    "NE-12167",
+    "NE-12168",
+    "NE-12169",
+    "NE-12170",
+    "NE-07370"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "post": "2026-11-30-premium-audio",
+   "model": "Bose SoundLink Flex (2nd Gen) speaker",
+   "ids": [
+    "NE-00044"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "post": "2026-12-01-mixer-grinders",
+   "model": "Prestige Endura Pro 1000 W mixer grinder",
+   "ids": [
+    "NE-02594"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "post": "2026-12-01-mixer-grinders",
+   "model": "Havells Foodo 750 W 5-jar mixer grinder",
+   "ids": [
+    "NE-01691",
+    "NE-14512"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "post": "2026-12-01-mixer-grinders",
+   "model": "Havells Hexo Plus 4-jar 1100 W mixer grinder",
+   "ids": [
+    "NE-01684",
+    "NE-14446",
+    "NE-14460"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "post": "2026-12-01-mixer-grinders",
+   "model": "Preethi Zodiac Glitter (MG264) mixer grinder",
+   "ids": [
+    "NE-07427"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-gift-vouchers",
+   "model": "Amazon gift voucher ₹500",
+   "ids": [
+    "gv001"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-gift-vouchers",
+   "model": "Multi-brand gift voucher ₹1,000",
+   "ids": [
+    "gv002"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-gift-vouchers",
+   "model": "Flipkart gift voucher ₹2,000",
+   "ids": [
+    "gv003"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-gift-vouchers",
+   "model": "Corporate gift voucher ₹5,000",
+   "ids": [
+    "gv004"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-charging-gifts",
+   "model": "boAt EnergyShroom PB665 Turbo X power bank",
+   "ids": [
+    "NE-04085"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-charging-gifts",
+   "model": "Samsung 15W Magnetic Wireless Power Bank",
+   "ids": [
+    "NE-11109"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-charging-gifts",
+   "model": "Xiaomi Power Bank 4i 20000mAh 33W",
+   "ids": [
+    "BW-xiaomi-power-bank-4i-20000mah-33w-super-fast-charging-pd-pow"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-desk-upgrades",
+   "model": "DailyObjects Mesa Monitor Stand",
+   "ids": [
+    "NE-01657"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-desk-upgrades",
+   "model": "DailyObjects Bar Desk Organiser Three Modules",
+   "ids": [
+    "NE-01658"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "post": "2026-12-02-charging-gifts-v2-reel",
+   "model": "DailyObjects Surge 3-in-1 Wireless Charger",
+   "ids": [
+    "NE-01630"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-refrigerators",
+   "model": "Haier HES-690GK side-by-side refrigerator",
+   "ids": [
+    "NE-02278"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-refrigerators",
+   "model": "IFB Ai-Magic IFBFF-Smart383CIKSTU refrigerator",
+   "ids": [
+    "NE-05714"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-refrigerators",
+   "model": "IFB Eco-Cool IFBFF-3362IRG refrigerator",
+   "ids": [
+    "NE-05865"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-refrigerators",
+   "model": "IFB Surround-Cool IFBFF-2902FKGT refrigerator",
+   "ids": [
+    "NE-05872"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-room-heater-noon",
+   "model": "Morphy Richards 13F Heat Wave OFR room heater",
+   "ids": [
+    "NE-00434"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-insulated-drinkware-eve",
+   "model": "Hydra Klassic Super Insulated Mug (all colours/sizes)",
+   "ids": [
+    "NE-12791"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-insulated-drinkware-eve",
+   "model": "Hydra Cruise Vacuum Insulated Bottle (all colours)",
+   "ids": [
+    "NE-12768",
+    "NE-12769"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "post": "2026-12-03-insulated-drinkware-eve",
+   "model": "Lifelong Double Walled Vacuum Insulated Tumbler 900 ml (all colours)",
+   "ids": [
+    "NE-11992",
+    "NE-11993"
+   ]
+  }
+ ]
+}

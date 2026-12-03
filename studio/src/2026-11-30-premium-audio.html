@@ -1,0 +1,90 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.tile{border-radius:2px;overflow:hidden;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);display:flex;align-items:center;justify-content:center}
+.tile.dk{background:#424242;position:relative;padding:0!important}
+.tile.dk .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.tile.wh{background:#fff}
+.tile.wh img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.specs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.specs .pill{font-size:28px;padding:12px 24px}
+.mrpv{text-decoration:none!important;font-family:'Fraunces',serif;font-weight:700;font-size:78px;color:var(--t1);letter-spacing:-.02em;line-height:1}
+.mrpv small{text-decoration:none!important;border:0!important;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:30px;letter-spacing:.12em;color:var(--acc);margin-right:16px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:900px}
+.grid4 .cell{display:flex;flex-direction:column;gap:10px}
+.grid4 .tile{height:230px}
+.grid4 .cap{font-size:24px;color:var(--t2);text-align:center;line-height:1.3}
+.grid4 .cap b{color:var(--t1)}
+.step{display:flex;gap:28px;align-items:flex-start;background:var(--surf);border:1px solid var(--ln);border-radius:22px;padding:24px 34px}
+.step .t{font-size:34px;color:var(--t2);line-height:1.35}
+.step .t b{color:var(--t1)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 30 Nov 2026 (Mon) Premium audio, Look B, IVORY tone (2 days after the 28 Nov green anchor).
+   Format: feed REEL at 11:00 IST + image story at 11:05 (plan file data/plan-2026-11-26-to-12-10.json).
+   Products and MRPs from data/products-extended.json:
+   NE-07391 Marshall Monitor III ANC (Pitch Black) MRP 29,999 · NE-00039 Bose QuietComfort Headphones MRP 27,900
+   NE-07369 Marshall Emberton III MRP 17,999 · NE-00044 Bose SoundLink Flex (2nd Gen) MRP 16,900.
+   Spec pills come only from each product's desc field (no invented specs).
+   Photos: Monitor III = official marshall.com Pitch Black image (replaces the unconfirmed retailer photo);
+   Emberton III = official marshall.com (cream; listed variant black/silver, same model); Bose QC = boseindia.com (transparent PNG);
+   SoundLink Flex 2nd Gen = marketplace photo (sandstone, a listed variant). Marshall photos sit on their own dark-grey ground. */
+const P='../assets/products/audio-premium/';
+const IM={
+ mon:{c:'dk',f:'marshall-monitor3-pitchblack-plp-crop.jpg',sz:'contain'},
+ qc:{c:'wh',f:'bose-qc-headphones.png'},
+ emb:{c:'dk',f:'marshall-emberton3-crop.jpg'},
+ flex:{c:'wh',f:'bose-soundlink-flex2-amz.jpg'}
+};
+const tile=(k,st,extra='')=>{const kb=extra.match(/data-kb="(\w+)"/);const kba=kb?` data-kb="${kb[1]}"`:'';const kbc=kb?' kb':'';
+ return IM[k].c==='dk'?`<div class="tile dk" style="${st}"><div class="bg${kbc}"${kba} style="background-image:url('${P}${IM[k].f}');background-size:${IM[k].sz||'cover'};background-repeat:no-repeat"></div></div>`
+  :`<div class="tile wh" style="${st}"><img class="${kbc.trim()}"${kba} src="${P}${IM[k].f}"></div>`;};
+const scene=(n,brand,name,k,tst,specs,mrp)=>({d:3.2,html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:28px" data-in="0" data-a="up">${n} of 4 · ${brand}</div>
+  <div class="disp" style="font-size:72px;margin-top:14px" data-in="0.08" data-a="up">${name}</div>
+  <div style="margin-top:30px" data-in="0.2" data-a="zoom">${tile(k,tst,'class="kb" data-kb="in"')}</div>
+  <div class="specs" style="margin-top:34px" data-in="0.55" data-a="up">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+  <div class="mrpv" style="margin-top:34px" data-in="0.8" data-a="pop"><small>MRP</small>₹${mrp}</div>
+ </div>`});
+window.DEF={look:'b',
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New reel · Premium audio</div>
+  <div class="disp" style="font-size:72px;margin-top:16px">Gifts that sound<br><i>expensive.</i></div>
+  <div class="grid4" style="margin-top:28px">
+   <div class="cell">${tile('mon','')}<div class="cap"><b>Marshall Monitor III ANC</b><br>MRP ₹29,999</div></div>
+   <div class="cell">${tile('qc','padding:24px')}<div class="cap"><b>Bose QuietComfort Headphones</b><br>MRP ₹27,900</div></div>
+   <div class="cell">${tile('emb','')}<div class="cap"><b>Marshall Emberton III</b><br>MRP ₹17,999</div></div>
+   <div class="cell">${tile('flex','padding:20px')}<div class="cap"><b>Bose SoundLink Flex (2nd Gen)</b><br>MRP ₹16,900</div></div>
+  </div>
+  <div class="ctaem" style="margin-top:30px;font-size:32px;padding:20px 46px">Watch the reel · DM "GIFT" for bulk rates</div>
+ </div>`},
+reel:{scenes:[
+ {d:2.8,html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:28px" data-in="0" data-a="up">Premium audio · 4 gifts</div>
+  <div class="disp" style="font-size:112px;margin-top:22px" data-in="0.08" data-a="up">Gifts that sound<br><i>expensive.</i></div>
+  <div style="display:flex;gap:20px;margin-top:56px" data-in="0.3" data-a="zoom">${tile('mon','width:440px;height:440px','class="kb" data-kb="in"')}${tile('emb','width:440px;height:440px','class="kb" data-kb="out"')}</div>
+ </div>`},
+ scene(1,'Marshall','Monitor III <i>A.N.C.</i>','mon','width:480px;height:480px',['Active noise cancelling','Up to 70 hrs with ANC'],'29,999'),
+ scene(2,'Bose','QuietComfort <i>Headphones</i>','qc','width:680px;height:480px;padding:32px',['Quiet &amp; Aware modes','Optional wired listening'],'27,900'),
+ scene(3,'Marshall','Emberton III <i>speaker</i>','emb','width:660px;height:490px',['Portable Bluetooth','Wider soundstage'],'17,999'),
+ scene(4,'Bose','SoundLink Flex <i>(2nd Gen)</i>','flex','width:680px;height:480px;padding:28px',['Super-packable','Built durable'],'16,900'),
+ {d:3.0,html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:28px" data-in="0" data-a="up">Every order, every time</div>
+  <div class="disp" style="font-size:92px;margin-top:18px" data-in="0.08" data-a="up">Gifting, handled.<br><i>End to end.</i></div>
+  <div style="display:flex;flex-direction:column;gap:18px;margin-top:46px;width:100%">
+   ${['GST invoicing with input credit','Your logo on the gift','One account manager','PAN-India delivery','Bulk: 50 to 50,000 units'].map((t,i)=>`<div class="step" data-in="${0.3+i*0.25}" data-a="left"><div class="t"><b>✓ ${t}</b></div></div>`).join('')}
+  </div>
+ </div>`},
+ {d:3.0,html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:28px" data-in="0" data-a="up">Year-end client gifts?</div>
+  <div class="disp" style="font-size:108px;margin-top:22px" data-in="0.08" data-a="up">Sound gifts,<br><i>sorted.</i></div>
+  <div class="ctaem" style="margin-top:60px;font-size:40px;padding:26px 56px" data-in="0.4" data-a="pop">DM "GIFT" for bulk rates</div>
+  <div class="body" style="margin-top:34px;font-size:36px" data-in="0.7" data-a="up">or WhatsApp +91 91155 13330</div>
+ </div>`}
+]}
+};
+studio.mount();
+</script></body></html>

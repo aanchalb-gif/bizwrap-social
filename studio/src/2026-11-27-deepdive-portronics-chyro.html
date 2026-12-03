@@ -1,0 +1,151 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+</head><body><div id="root"></div>
+<script>
+/* PRODUCT DEEP-DIVE: Portronics Chyro 10000mAh Magnetic Wireless Power Bank
+   Price/MRP: src/catalog.json (price 1499, mrp 2999; "for iPhone 12 & above, Android & other Qi enabled devices" is from our catalog handle).
+   Features/specs: portronics.com/products/chyro (official product page, read 23 Nov 2026).
+   Images: official Portronics product photos (1500x1500, cdn.shopify.com), cropped to leave out their printed marketing text. */
+const {sparkles,inr,off,crop}=studio, I='../assets/products/chyro/';
+const PR={price:1499,mrp:2999};
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const eye=(t)=>`<div class="eyebrow">${t}</div>`;
+const priceBlock=(sz=96)=>`<div style="display:flex;align-items:baseline;gap:22px;justify-content:center">
+  <span class="price goldtxt" style="font-size:${sz}px">${inr(PR.price)}</span>
+  <span class="mrp" style="font-size:${sz*.36}px">MRP ${inr(PR.mrp)}</span>
+  <span class="badge" style="font-size:${sz*.26}px">${off(PR.price,PR.mrp)}% off</span></div>`;
+// image crops
+const HERO=`${I}p1.jpg`;
+const wireless=(w,h,z=260)=>`<div class="card crop" style="width:${w}px;height:${h}px;${crop(I+'p2.jpg',z,78,62)}"></div>`;
+const stand=(w,h)=>`<div class="card crop" style="width:${w}px;height:${h}px;${crop(I+'p4.jpg',170,80,45)}"></div>`;
+const mocha=(w,h)=>`<div class="card crop" style="width:${w}px;height:${h}px;${crop(I+'p9.jpg',175,85,100)}"></div>`;
+const black=(w,h)=>`<div class="card crop" style="width:${w}px;height:${h}px;${crop(I+'p5.jpg',175,85,100)}"></div>`;
+window.DEF={
+slides:[
+{theme:'dark',html:`${sparkles(60,1080,500)}<div class="glow" style="top:330px;width:900px;height:900px"></div>
+ <div class="in center" style="left:70px;right:70px;top:120px">
+  ${eye('Product deep-dive · Under ₹1,500')}
+  <div class="disp" style="font-size:96px;margin-top:26px">10,000mAh that<br><i class="goldtxt">sticks to your phone.</i></div>
+ </div>
+ <div class="in" style="left:250px;top:500px;width:580px;height:560px"><div class="card" style="width:100%;height:100%"><img src="${HERO}"></div></div>
+ <div class="in center" style="left:0;right:0;top:1090px"><div class="body" style="font-size:28px">Portronics Chyro Magnetic Wireless Power Bank</div></div>
+ <div class="swipe" style="top:1140px">Swipe ${arrow}</div>`},
+{theme:'light',html:`<div class="mid">
+  ${eye('Key features')}
+  <div class="disp emtxt" style="font-size:78px;margin-top:18px">Snap on.<br><i>Charge up.</i></div>
+  <div style="display:flex;gap:30px;margin-top:44px;align-items:stretch">
+   <div style="flex:none;display:flex;align-items:center">${wireless(330,440)}</div>
+   <div style="flex:1;display:flex;flex-direction:column;gap:20px">
+    <div class="tile"><h4>15W wireless</h4><p>Place any Qi-compatible phone on it to charge, no cable needed.</p></div>
+    <div class="tile"><h4>Magnetic grip</h4><p>MagSafe compatible: snaps onto iPhones with MagSafe support.</p></div>
+    <div class="tile"><h4>20W fast charging</h4><p>Wired output with Power Delivery (PD) and Quick Charge.</p></div>
+   </div>
+  </div>
+ </div>`},
+{theme:'dark',html:`${sparkles(40,1080,300,0,4)}<div class="mid">
+  ${eye('Specs &amp; configuration')}
+  <div class="disp" style="font-size:74px;margin-top:16px">Everything inside,<br><i class="goldtxt">on one page.</i></div>
+  <table class="spec" style="margin-top:34px;font-size:26px">
+   <tr><td>Capacity</td><td>10,000mAh</td></tr>
+   <tr><td>Wired output</td><td>Up to 20W, PD + Quick Charge</td></tr>
+   <tr><td>Wireless output</td><td>15W, for Qi-compatible devices</td></tr>
+   <tr><td>Magnetic</td><td>MagSafe compatible</td></tr>
+   <tr><td>Port</td><td>Bi-directional Type-C (in and out)</td></tr>
+   <tr><td>Cable</td><td>Detachable Type-C cable</td></tr>
+   <tr><td>Extras</td><td>Built-in mobile stand · LED battery indicator</td></tr>
+   <tr><td>Safety</td><td>Protection against overcharging, overheating and short circuits</td></tr>
+   <tr><td>Colours</td><td>Black · Mocha</td></tr>
+   <tr><td>Warranty</td><td>12 months (Portronics)</td></tr>
+  </table>
+ </div>`},
+{theme:'light',html:`<div class="mid">
+  ${eye('Uses &amp; who it suits')}
+  <div class="disp emtxt" style="font-size:78px;margin-top:18px">Desk, car, airport,<br><i>client meeting.</i></div>
+  <div style="display:flex;gap:34px;align-items:center;margin-top:44px">
+   ${stand(400,470)}
+   <ul class="list" style="gap:26px;flex:1">
+    <li><span class="dot">✓</span><span><b>Hands-free video calls</b> on the built-in stand.</span></li>
+    <li><span class="dot">✓</span><span><b>Cable-free top-ups</b> on any Qi phone.</span></li>
+    <li><span class="dot">✓</span><span><b>Fast wired charging</b> for phones and gadgets.</span></li>
+   </ul>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px">
+   ${['Sales &amp; field teams','Frequent travellers','New-joiner kits','Conference kits','iPhone 12 and above','Qi Android phones'].map(x=>`<span class="pill">${x}</span>`).join('')}
+  </div>
+ </div>`},
+{theme:'light',html:`<div class="mid center">
+  ${eye('Two finishes')}
+  <div class="disp emtxt" style="font-size:78px;margin-top:18px">Black or Mocha.<br><i>Same power.</i></div>
+  <div style="display:flex;gap:30px;margin-top:46px">
+   <div class="center">${black(420,500)}<div class="body" style="margin-top:18px;font-weight:700;color:var(--em)">Black</div></div>
+   <div class="center">${mocha(420,500)}<div class="body" style="margin-top:18px;font-weight:700;color:var(--em)">Mocha</div></div>
+  </div>
+  <div class="body" style="margin-top:26px;font-size:27px">Mix both colours in one bulk order.</div>
+ </div>`},
+{theme:'dark',html:`${sparkles(50,1080,400,0,6)}<div class="mid">
+  ${eye('Why it makes a great corporate gift')}
+  <div class="disp" style="font-size:78px;margin-top:18px">Useful on<br><i class="goldtxt">day one.</i></div>
+  <ul class="list big" style="margin-top:44px;gap:28px">
+   <li><span class="dot">1</span><span><b>Everyone carries a phone,</b> so nobody gets a gift they can't use.</span></li>
+   <li><span class="dot">2</span><span><b>Slim and pocket-friendly</b> for travel and daily use.</span></li>
+   <li><span class="dot">3</span><span><b>Built-in safety protection</b> from a known Indian brand.</span></li>
+  </ul>
+  <div class="tile" style="margin-top:44px;text-align:center;padding:30px">${priceBlock(84)}<p style="margin-top:12px">Bulk quantities? Ask us for a quote.</p></div>
+ </div>`},
+{theme:'dark',html:`${sparkles(70,1080,700,0,8)}<div class="glow" style="top:200px;width:860px;height:860px"></div>
+ <div class="mid center" style="left:80px;right:80px">
+  ${eye('Year-end gifts under ₹1,500?')}
+  <div class="disp" style="font-size:96px;margin-top:26px">Gift the power bank<br><i class="goldtxt">they'll carry daily.</i></div>
+  <div class="card" style="width:340px;height:340px;margin-top:44px"><img src="${HERO}"></div>
+  <div class="body" style="margin-top:36px">Tell us how many and your delivery date.<br>We'll send a quote within 24 hours.</div>
+  <div class="cta" style="margin-top:36px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+reel:{scenes:[
+ {d:3.2,theme:'dark',html:`${sparkles(80,1080,900,0,2)}<div class="glow" style="top:560px;width:1000px;height:1000px"></div>
+  <div class="in center" style="left:70px;right:70px;top:230px">
+   ${eye('Gift idea under ₹1,500')}
+   <div class="disp" style="font-size:104px;margin-top:26px">A power bank that<br><i class="goldtxt">snaps onto your phone.</i></div>
+  </div>
+  <div class="in" style="left:230px;top:720px;width:620px;height:600px" data-in="0.15" data-a="zoom"><div class="card" style="width:100%;height:100%"><img class="kb" data-kb="in" src="${HERO}"></div></div>`},
+ {d:3.6,theme:'light',html:`<div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('Magnetic + wireless')}</div>
+   <div class="disp emtxt" style="font-size:100px;margin-top:22px" data-in="0.1" data-a="up">15W wireless.<br><i>No cable needed.</i></div>
+  </div>
+  <div class="in" style="left:290px;top:640px" data-in="0.3" data-a="zoom">${wireless(500,640,230)}</div>
+  <div class="in center" style="left:0;right:0;top:1310px" data-in="0.9" data-a="up"><span class="ctaem" style="font-size:32px">MagSafe compatible</span></div>`},
+ {d:3.6,theme:'dark',html:`${sparkles(60,1080,700,0,5)}<div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('Built-in stand')}</div>
+   <div class="disp" style="font-size:100px;margin-top:22px" data-in="0.1" data-a="up">Hands-free<br><i class="goldtxt">video calls.</i></div>
+  </div>
+  <div class="in" style="left:240px;top:660px" data-in="0.3" data-a="zoom">${stand(600,640)}</div>`},
+ {d:4.2,theme:'light',html:`<div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('Specs')}</div>
+   <div class="disp emtxt" style="font-size:96px;margin-top:22px" data-in="0.1" data-a="up">The specs<br><i>that matter.</i></div>
+  </div>
+  <div class="in" style="left:110px;right:110px;top:620px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
+   ${[['10,000mAh','capacity'],['20W','wired, PD + Quick Charge'],['15W','wireless (Qi)'],['Type-C','bi-directional port'],['Detachable','Type-C cable'],['LED','battery indicator']].map(([h,p],i)=>`<div class="tile" data-in="${0.4+i*0.3}" data-a="pop" style="text-align:center;padding:30px 20px"><h4 style="font-size:52px">${h}</h4><p style="font-size:26px">${p}</p></div>`).join('')}
+  </div>`},
+ {d:3.4,theme:'dark',html:`${sparkles(60,1080,800,0,7)}<div class="glow" style="top:500px;width:900px;height:900px"></div>
+  <div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('Portronics Chyro')}</div>
+   <div class="disp" style="font-size:96px;margin-top:22px" data-in="0.1" data-a="up">Black or Mocha.</div>
+   <div style="display:flex;gap:28px;justify-content:center;margin-top:50px">
+    <div data-in="0.3" data-a="left">${black(380,440)}</div><div data-in="0.45" data-a="right">${mocha(380,440)}</div>
+   </div>
+   <div style="margin-top:60px" data-in="0.8" data-a="pop">${priceBlock(110)}</div>
+  </div>`},
+ {d:3.6,theme:'dark',html:`${sparkles(90,1080,1100,0,9)}<div class="glow" style="top:420px;width:980px;height:980px"></div>
+  <div class="in center" style="left:70px;right:70px;top:300px">
+   <div data-in="0" data-a="up">${eye('Bulk corporate orders')}</div>
+   <div class="disp" style="font-size:104px;margin-top:26px" data-in="0.1" data-a="up">Power up<br><i class="goldtxt">your whole team.</i></div>
+   <div class="body" style="margin-top:44px;font-size:36px" data-in="0.4" data-a="up">Quote within 24 hours. Pan-India delivery.<br>GST invoice.</div>
+   <div class="cta" style="margin-top:60px;font-size:38px" data-in="0.7" data-a="pop">DM "GIFT"</div>
+   <div class="body" style="margin-top:30px;font-size:34px" data-in="0.9" data-a="up">or WhatsApp +91 91155 13330</div>
+  </div>`}
+]}
+};
+studio.mount();
+</script></body></html>

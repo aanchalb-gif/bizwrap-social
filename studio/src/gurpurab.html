@@ -1,0 +1,82 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Serif+Gurmukhi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--em:#0E5C43;--emd:#0A3F2E;--gold:#C9A227;--golds:#E4C97A;--ivory:#FBF7EF;--ink:#1C2B26}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#051f17;font-family:'Plus Jakarta Sans',sans-serif;-webkit-font-smoothing:antialiased}
+.c{position:relative;overflow:hidden;color:var(--ivory);width:1080px;
+ background:radial-gradient(90% 55% at 50% 30%,#1a8a66 0%,#0E5C43 30%,#0A3F2E 62%,#04190f 100%)}
+.c:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.frame{position:absolute;inset:28px;border:1.5px solid rgba(201,162,39,.55);border-radius:6px;z-index:5;pointer-events:none}
+.frame:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,162,39,.22);border-radius:3px}
+.glow{position:absolute;left:50%;transform:translateX(-50%);border-radius:50%;
+ background:radial-gradient(circle,rgba(255,214,120,.55) 0%,rgba(228,201,122,.18) 35%,rgba(228,201,122,0) 70%)}
+.wrap{position:relative;z-index:6;display:flex;flex-direction:column;align-items:center;text-align:center;height:100%}
+.gur{font-family:'Noto Serif Gurmukhi',serif;font-weight:700;color:var(--golds);letter-spacing:.01em}
+.eyebrow{font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.disp{font-family:'Fraunces',serif;font-optical-sizing:auto;letter-spacing:-.02em;line-height:1.02}
+.goldtxt{background:linear-gradient(100deg,#b8901c 0%,#f3dc96 30%,#C9A227 52%,#f6e3a6 74%,#a8821a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rule{display:flex;align-items:center;gap:18px;color:var(--gold)}
+.rule i{display:block;height:1px;width:120px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.pillars{display:flex;gap:16px;justify-content:center}
+.pill{border:1px solid rgba(228,201,122,.45);background:rgba(255,255,255,.05);border-radius:999px;padding:12px 22px;font-weight:600;color:var(--ivory)}
+.pill b{color:var(--golds);font-weight:700}
+.cta{display:inline-flex;align-items:center;gap:14px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:var(--emd);font-weight:800;border-radius:999px;padding:20px 38px;box-shadow:0 14px 40px rgba(201,162,39,.35)}
+.foot{position:absolute;left:70px;right:70px;display:flex;align-items:center;justify-content:space-between;z-index:7}
+.foot .ct{text-align:right;font-size:20px;line-height:1.5;color:rgba(251,247,239,.85)}
+.foot .ct b{color:var(--golds)}
+.logo{display:flex;align-items:center;gap:14px}
+.logo .lt{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.01em}
+.diyas{display:flex;gap:46px;align-items:flex-end;justify-content:center}
+</style></head><body><div id="root"></div>
+<script>
+const C={wa:'+91 91155 13330',web:'bizwrapindia.com'};
+const logoSvg=(s)=>`<svg width="${s}" height="${s}" viewBox="0 0 48 48" fill="none"><rect x="6" y="18" width="36" height="24" rx="3" fill="#0E5C43" stroke="#C9A227" stroke-width="1.6"/><rect x="6" y="18" width="36" height="7" rx="2" fill="#C9A227"/><rect x="21.5" y="11" width="5" height="31" fill="#C9A227"/><path d="M24 11c-4-6-12-3-9 2 2 3 9-2 9-2Z" fill="#E4C97A"/><path d="M24 11c4-6 12-3 9 2-2 3-9-2-9-2Z" fill="#E4C97A"/><circle cx="24" cy="11" r="2.3" fill="#0A3F2E" stroke="#C9A227" stroke-width="1.2"/></svg>`;
+const logo=(s)=>`<div class="logo">${logoSvg(s)}<span class="lt" style="font-size:${s*.6}px">BizWrap<span style="color:#C9A227"> India</span></span></div>`;
+let uid=0;
+function diya(w,flame=1){const id='d'+(uid++);return `<svg width="${w}" height="${w*1.15}" viewBox="0 0 100 115">
+<defs><radialGradient id="${id}f" cx=".5" cy=".65" r=".6"><stop offset="0" stop-color="#fff8d6"/><stop offset=".45" stop-color="#ffd36b"/><stop offset="1" stop-color="#f08a1c" stop-opacity="0"/></radialGradient>
+<linearGradient id="${id}b" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f3dc96"/><stop offset=".55" stop-color="#C9A227"/><stop offset="1" stop-color="#7a5c10"/></linearGradient></defs>
+<circle cx="50" cy="40" r="${34*flame}" fill="url(#${id}f)" opacity=".75"/>
+<path d="M50 14 C42 30 41 42 50 52 C59 42 58 30 50 14Z" fill="#ffd56e"/>
+<path d="M50 26 C46 35 46 42 50 48 C54 42 54 35 50 26Z" fill="#fff6d0"/>
+<path d="M8 60 Q50 54 92 60 Q86 92 50 96 Q14 92 8 60Z" fill="url(#${id}b)"/>
+<path d="M8 60 Q50 66 92 60" stroke="#fff1bd" stroke-width="2" fill="none" opacity=".7"/>
+<ellipse cx="50" cy="108" rx="34" ry="4" fill="#000" opacity=".3"/></svg>`}
+function sparkles(n,W,H,top=0){let s='';for(let i=0;i<n;i++){const x=(Math.sin(i*12.9898)*43758.5453%1+1)%1*W,y=top+(Math.sin(i*78.233)*12345.678%1+1)%1*H,r=1+((i*7)%3);s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#f3dc96" opacity="${.25+((i*13)%5)/10}"/>`}return `<svg class="abs" style="position:absolute;inset:0;z-index:2" width="${W}" height="${top+H}">${s}</svg>`}
+
+const T={
+ feed:{h:1350,html:()=>`
+ ${sparkles(70,1080,700)}
+ <div class="glow" style="top:220px;width:760px;height:760px"></div>
+ <div class="wrap" style="justify-content:center;padding:40px 0 170px">
+  <div class="gur" style="font-size:50px">ਗੁਰਪੁਰਬ ਦੀਆਂ ਲੱਖ-ਲੱਖ ਵਧਾਈਆਂ</div>
+  <div class="eyebrow" style="font-size:19px;margin-top:14px">Guru Nanak Jayanti · Prakash Purab</div>
+  <div class="diyas" style="margin-top:44px">${diya(100,.8)}${diya(145,1)}${diya(100,.8)}</div>
+  <div class="rule" style="margin-top:34px;font-size:22px"><i></i>✦<i></i></div>
+  <div class="disp" style="font-size:90px;font-weight:600;margin-top:30px">A decade of gifting.<br><span class="goldtxt" style="font-style:italic;font-weight:500">Now on Instagram.</span></div>
+  <div style="font-size:27px;line-height:1.5;margin-top:28px;max-width:820px;color:rgba(251,247,239,.88)">On this blessed day of light, BizWrap India opens a new door. You can now reach us right here, for every corporate gift and every occasion.</div>
+  <div class="pillars" style="margin-top:34px;font-size:21px">
+   <span class="pill"><b>Kirat Karo</b> · work honestly</span><span class="pill"><b>Naam Japo</b> · remember the One</span><span class="pill"><b>Vand Chhako</b> · share</span>
+  </div>
+ </div>
+ <div class="foot" style="bottom:66px">${logo(56)}<div class="ct"><b>${C.web}</b><br>WhatsApp ${C.wa}</div></div>`},
+ story:{h:1920,html:()=>`
+ ${sparkles(110,1080,1100)}
+ <div class="glow" style="top:420px;width:900px;height:900px"></div>
+ <div class="wrap" style="justify-content:center;padding:0 0 300px">
+  <div class="gur" style="font-size:58px">ਗੁਰਪੁਰਬ ਦੀਆਂ<br>ਲੱਖ-ਲੱਖ ਵਧਾਈਆਂ</div>
+  <div class="eyebrow" style="font-size:22px;margin-top:22px">Guru Nanak Jayanti · Prakash Purab</div>
+  <div class="diyas" style="margin-top:70px">${diya(110,.8)}${diya(160,1)}${diya(110,.8)}</div>
+  <div class="rule" style="margin-top:50px;font-size:24px"><i></i>✦<i></i></div>
+  <div class="disp" style="font-size:100px;font-weight:600;margin-top:36px">A decade<br>of gifting.<br><span class="goldtxt" style="font-style:italic;font-weight:500">Now on Instagram.</span></div>
+  <div style="font-size:32px;line-height:1.5;margin-top:40px;max-width:840px;color:rgba(251,247,239,.88)">May Guru Nanak Dev Ji's light bring your home and your teams peace and prosperity.</div>
+  <div class="cta" style="margin-top:56px;font-size:30px">Follow us &nbsp;·&nbsp; DM for gifting</div>
+ </div>
+ <div class="foot" style="bottom:150px">${logo(60)}<div class="ct"><b>${C.web}</b><br>WhatsApp ${C.wa}</div></div>`}
+};
+const k=new URLSearchParams(location.search).get('t')||'feed',t=T[k];
+document.getElementById('root').innerHTML=`<div class="c" style="height:${t.h}px"><div class="frame"></div>${t.html()}</div>`;
+</script></body></html>

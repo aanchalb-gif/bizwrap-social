@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.dplate{width:900px;height:540px;display:flex;align-items:center;justify-content:center;padding:26px}
+.dplate img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.specs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.specs .pill{font-size:23px;padding:10px 20px}
+.mrpline{display:flex;align-items:baseline;justify-content:space-between;margin-top:30px;padding-top:22px;border-top:1px solid var(--ln);width:100%}
+.mrpline .m{font-family:'Fraunces',serif;font-weight:700;font-size:56px;color:var(--t1);letter-spacing:-.02em}
+.mrpline .m small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.mrpline .b{font-size:26px;font-weight:600;color:var(--accb)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 1 Dec 2026 (Tue) Mixer grinders, Look B, GREEN tone (3 days after the 28 Nov anchor).
+   Products and MRPs from data/products-extended.json (plan file 1 Dec):
+   NE-02594 Prestige Endura Pro 1000 W ₹17,240 · NE-14512 Havells Foodo 750 W 5 jars ₹14,195
+   NE-14446 Havells Hexo Plus 4 jars 1100 W ₹13,695 · NE-07427 Preethi Zodiac Glitter MG264 ₹11,399.
+   Spec pills only from the desc fields / product names, and for Preethi from its official page (shop.preethi.in MG 264).
+   Photos: Prestige = data photo (checked, white bg); Havells x2 = official havells.com; Preethi = official shop.preethi.in
+   (data photo was a combo with a hand blender). All whitespace-trimmed, no printed text. */
+const P='../assets/products/mixer/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const plate=(src,st='')=>`<div class="plate dplate" style="${st}"><img src="${src}"></div>`;
+const prod=(n,brand,name,img,specs,mrp,ist='')=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 4 · ${brand}</div>
+  <div class="disp" style="font-size:66px;margin-top:16px;margin-bottom:28px">${name}</div>
+  ${plate(img,ist)}
+  <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+  <div class="mrpline"><div class="m"><small>MRP</small>₹${mrp}</div><div class="b">DM us for bulk rates</div></div>
+ </div>`});
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Mixer grinders · 4 picks</div>
+  <div class="disp" style="font-size:96px;margin-top:22px">The gift every<br><i>Indian kitchen runs on.</i></div>
+  <div class="body" style="margin-top:22px;max-width:820px">A year-end gift that gets used from the very next morning.</div>
+  <div style="margin-top:38px">${plate(P+'havells-hexo-plus-official-crop.jpg','height:500px;width:760px')}</div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Prestige','Prestige <i>Endura Pro 1000 W</i>',P+'prestige-endura-pro-crop.jpg',['1000 W motor'],'17,240'),
+prod(2,'Havells','Havells Foodo <i>750 W, 5 jars</i>',P+'havells-foodo-official-crop.jpg',['Mixer grinder + food processor','5 jars','Motor cooling technology'],'14,195'),
+prod(3,'Havells','Havells Hexo Plus <i>4 jars, 1100 W</i>',P+'havells-hexo-plus-official-crop.jpg',['1100 W motor','100-minute run time','3 steel jars + blender jar'],'13,695'),
+prod(4,'Preethi','Preethi Zodiac Glitter <i>(MG264)</i>',P+'preethi-zodiac-glitter-1-crop.jpg',['750 W','5 jars incl. food processor','3 speeds'],'11,399'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning year-end gifts?</div>
+  <div class="disp" style="font-size:98px;margin-top:24px">Useful from<br><i>day one.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px">New post · Mixer grinders</div>
+  <div class="disp" style="font-size:80px;margin-top:20px">Mixer grinders for<br><i>year-end gifting.</i></div>
+  <div class="plate dplate" style="margin-top:36px;width:860px;height:520px"><img src="${P}havells-hexo-plus-official-crop.jpg"></div>
+  <div class="body" style="margin-top:28px;font-size:34px">Prestige · Havells · Preethi<br>Swipe the new post for all 4</div>
+  <div class="ctaem" style="margin-top:30px;font-size:32px;padding:22px 46px">DM "GIFT" for bulk rates</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

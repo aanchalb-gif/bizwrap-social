@@ -1,0 +1,744 @@
+{
+ "note": "15-day plan approved for drafting on 24 Nov 2026. Look B, MRP only + 'DM for bulk rates', one product = one post ever (see used-products.json). Times: feed 07:00 weekdays / 09:00 weekends; reels 11:00; image stories 5 min after the feed post. The 6 PM task builds each day the evening before from this file, re-checks every fact and photo, and may swap a product only for an unused one from top-500.json in the same category if its photo fails the quality gate. COLOUR CYCLE (owner, 26 Nov): ivory, ivory, green repeating; green days set window.DEF.tone='green' (28 Nov, 1 Dec, 4 Dec, 7 Dec, 10 Dec, ...). Stories use their day's colour.",
+ "service_slide": [
+  "GST invoicing with full input credit",
+  "Your logo on the gift: laser, UV, printing or embroidery",
+  "One account manager from quote to delivery",
+  "PAN-India delivery to one office or many",
+  "Bulk orders from 50 to 50,000 units"
+ ],
+ "days": [
+  {
+   "date": "2026-11-26",
+   "day": "Thu",
+   "category": "Televisions",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "The big-screen thank-you.",
+   "products": [
+    {
+     "id": "BW-tv010",
+     "brand": "Sony",
+     "name": "Bravia 55\" X90L 4K Mini LED TV",
+     "mrp": 149990,
+     "photo": "WRONG in data: catalogue photo is a different Bravia model: fetch X90L from sony.co.in"
+    },
+    {
+     "id": "BW-tv009",
+     "brand": "LG",
+     "name": "55\" OLED evo C3 4K Smart TV",
+     "mrp": 129990,
+     "photo": "usable after fix: fetch clean HD from lg.com/in"
+    },
+    {
+     "id": "NE-02067",
+     "brand": "Haier",
+     "name": "H55M80FUX television",
+     "mrp": 118600,
+     "photo": "usable after fix: crop out printed text"
+    },
+    {
+     "id": "NE-02054",
+     "brand": "Haier",
+     "name": "H65S80GUX television",
+     "mrp": 105990,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Hero: 'The big-screen thank-you.' with the Sony Bravia, eyebrow 'Televisions · 4 picks'",
+    "Sony Bravia 55\" X90L 4K Mini LED · MRP ₹1,49,990",
+    "LG 55\" OLED evo C3 4K · MRP ₹1,29,990",
+    "Haier H55M80FUX · MRP ₹1,18,600",
+    "Haier H65S80GUX · MRP ₹1,05,990",
+    "Service slide (emerald card)",
+    "CTA: 'Milestone awards, sorted.' DM GIFT for bulk rates · WhatsApp"
+   ],
+   "story": "Sony Bravia photo, 'Big-screen gifts for long-service and milestone awards', 'New post: swipe for 4 TVs', 'DM GIFT for bulk rates'",
+   "caption": "Long-service awards in Gurugram and across India deserve a gift the whole family uses every evening 📺\n\nThis week's big-screen picks:\n• Sony Bravia 55\" X90L 4K Mini LED: MRP ₹1,49,990\n• LG 55\" OLED evo C3 4K Smart TV: MRP ₹1,29,990\n• Haier H55M80FUX: MRP ₹1,18,600\n• Haier H65S80GUX: MRP ₹1,05,990\n\nWe handle the GST invoice, delivery to one office or many, and one account manager from quote to delivery.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #CorporateGiftsIndia #YearEndGifting #Gurugram #DelhiNCR",
+   "alt": "Seven-slide ivory and emerald carousel with the BizWrap India logo: Sony Bravia 55-inch X90L, LG 55-inch OLED evo C3, Haier H55M80FUX and Haier H65S80GUX televisions with their MRPs, a slide on GST invoicing, branding, account manager and PAN-India delivery, and a call to DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-11-27",
+   "day": "Fri",
+   "category": "Gold & silver coins",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "A gift that holds its value.",
+   "products": [
+    {
+     "id": "COIN-GOLD",
+     "brand": "BizWrap India",
+     "name": "24K gold coins: 1, 2, 5, 10, 20 g",
+     "mrp": null,
+     "photo": "designed coin illustration (no stock photo)"
+    },
+    {
+     "id": "COIN-SILVER",
+     "brand": "BizWrap India",
+     "name": "999 silver coins: 5, 10, 20, 50, 100 g",
+     "mrp": null,
+     "photo": "designed coin illustration"
+    }
+   ],
+   "slides": [
+    "Hero: 'A gift that holds its value.' gold and silver discs",
+    "24K gold coins: 1, 2, 5, 10 and 20 g",
+    "999 silver coins: 5, 10, 20, 50 and 100 g",
+    "How pricing works: live gold and silver rate, final price incl. GST & making, shown on bizwrapindia.com",
+    "Who it suits: long-service awards, client thank-yous, Lohri and new-year gifting",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Gold and silver coin discs, 'Priced at today's live rate', 'Check bizwrapindia.com · DM GIFT for bulk rates'",
+   "caption": "A corporate gift that holds its value: gold and silver coins 🪙\n\n• 24K gold coins: 1, 2, 5, 10 and 20 g\n• 999 silver coins: 5, 10, 20, 50 and 100 g\n\nNo price on this post on purpose: coins are priced at the live gold and silver rate. See today's rate on bizwrapindia.com. The final price includes GST and making, on a proper GST invoice.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#GoldCoins #ClientGifts #YearEndGifting #Gurugram #DelhiNCR",
+   "alt": "Seven-slide carousel on 24K gold coins (1 to 20 g) and 999 silver coins (5 to 100 g) priced at the live rate, with BizWrap India's service slide and a call to DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-11-28",
+   "day": "Sat",
+   "category": "Dinner sets",
+   "format": "carousel",
+   "feed_time": "09:00",
+   "story_time": "09:05",
+   "headline": "Set the table for the new year.",
+   "products": [
+    {
+     "id": "NE-14254",
+     "brand": "Larah",
+     "name": "Kohinoor 61-piece opalware dinner set",
+     "mrp": 10075,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00064",
+     "brand": "Luminarc",
+     "name": "Marble White dinner set",
+     "mrp": 8195,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00060",
+     "brand": "Luminarc",
+     "name": "Ingmar Blue dinner set",
+     "mrp": 7495,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00861",
+     "brand": "La Opala",
+     "name": "Diva Sovrana 62-piece dinner set",
+     "mrp": 7195,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Hero: 'Set the table for the new year.' Larah Kohinoor",
+    "Larah Kohinoor 61-piece opalware · MRP ₹10,075",
+    "Luminarc Marble White · MRP ₹8,195",
+    "Luminarc Ingmar Blue · MRP ₹7,495",
+    "La Opala Diva Sovrana 62-piece · MRP ₹7,195",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Larah Kohinoor photo, 'Dinner sets your team will use every day', 'New post · DM GIFT for bulk rates'",
+   "caption": "Employee gifts that reach the whole family: a dinner set gets used every single day 🍽️\n\n• Larah Kohinoor 61-piece opalware: MRP ₹10,075\n• Luminarc Marble White: MRP ₹8,195\n• Luminarc Ingmar Blue: MRP ₹7,495\n• La Opala Diva Sovrana 62-piece: MRP ₹7,195\n\nPacked and delivered across India, with a GST invoice for your accounts team.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #GiftHampers #YearEndGifting #DelhiNCR #Gurugram",
+   "alt": "Carousel of four dinner sets with MRPs: Larah Kohinoor 61-piece opalware, Luminarc Marble White, Luminarc Ingmar Blue and La Opala Diva Sovrana 62-piece, plus BizWrap India's service slide and a call to DM GIFT for bulk rates.",
+   "tone": "green"
+  },
+  {
+   "date": "2026-11-29",
+   "day": "Sun",
+   "category": "Poll (light)",
+   "format": "feed",
+   "feed_time": "09:00",
+   "story_time": "09:05",
+   "headline": "What would your team rather unwrap?",
+   "products": [],
+   "slides": [
+    "Single image, typographic: 'What would your team rather unwrap this year-end?' A · A dinner set  B · A smartwatch  C · A gold coin  D · A gift voucher. 'Tell us in the comments.'"
+   ],
+   "story": "Same question, 'Reply to this story with A, B, C or D'",
+   "caption": "Sunday question for HR and admin teams in Delhi NCR 👇\n\nWhat would your team rather unwrap this year-end?\nA · A dinner set\nB · A smartwatch\nC · A gold coin\nD · A gift voucher\n\nComment A, B, C or D. We'll share what most of you picked.\n\n#EmployeeGifting #YearEndGifting #DelhiNCR #GurgaonBusiness",
+   "alt": "Ivory and emerald poll graphic with the BizWrap India logo asking what a team would rather unwrap: A dinner set, B smartwatch, C gold coin, D gift voucher.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-11-30",
+   "day": "Mon",
+   "category": "Premium audio",
+   "format": "reel",
+   "feed_time": "11:00",
+   "story_time": "11:05",
+   "headline": "Gifts that sound expensive. Because they are.",
+   "products": [
+    {
+     "id": "NE-07391",
+     "brand": "Marshall",
+     "name": "Monitor III ANC headphones",
+     "mrp": 29999,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00039",
+     "brand": "Bose",
+     "name": "QuietComfort Headphones",
+     "mrp": 27900,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-07369",
+     "brand": "Marshall",
+     "name": "Emberton III speaker",
+     "mrp": 17999,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00044",
+     "brand": "Bose",
+     "name": "SoundLink Flex (2nd Gen) speaker",
+     "mrp": 16900,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Reel 18–20 s, 1080x1920, no audio: hook 'Gifts that sound expensive.' (0–2.5 s) → Marshall Monitor III ANC → Bose QuietComfort → Marshall Emberton III → Bose SoundLink Flex (each ~3 s, name + MRP) → service line → 'DM GIFT for bulk rates' end card"
+   ],
+   "story": "Image story at 11:05: 2x2 grid of the four products with MRPs, 'Watch the reel · DM GIFT for bulk rates'",
+   "caption": "Client gifts for the people who notice details 🎧\n\n• Marshall Monitor III ANC headphones: MRP ₹29,999\n• Bose QuietComfort Headphones: MRP ₹27,900\n• Marshall Emberton III speaker: MRP ₹17,999\n• Bose SoundLink Flex (2nd Gen): MRP ₹16,900\n\nAdd your logo to the gift box, and we deliver to one office or many.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#ClientGifts #TechGifts #CorporateGiftsIndia #Gurugram #DelhiNCR",
+   "alt": "Vertical reel showing Marshall Monitor III ANC headphones, Bose QuietComfort headphones, Marshall Emberton III and Bose SoundLink Flex speakers with MRPs, ending with DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-12-01",
+   "day": "Tue",
+   "category": "Mixer grinders",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "The gift every Indian kitchen runs on.",
+   "products": [
+    {
+     "id": "NE-02594",
+     "brand": "Prestige",
+     "name": "Endura Pro 1000 W",
+     "mrp": 17240,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-14512",
+     "brand": "Havells",
+     "name": "Foodo 750 W mixer grinder, 5 jars",
+     "mrp": 14195,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-14446",
+     "brand": "Havells",
+     "name": "Hexo Plus 4-jar mixer grinder, 1100 W",
+     "mrp": 13695,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-07427",
+     "brand": "Preethi",
+     "name": "Zodiac Glitter (MG264)",
+     "mrp": 11399,
+     "photo": "WRONG in data: data photo has a \"combo offer\" sticker and extra blender: fetch from preethi.in"
+    }
+   ],
+   "slides": [
+    "Hero: 'The gift every Indian kitchen runs on.'",
+    "Prestige Endura Pro 1000 W · MRP ₹17,240",
+    "Havells Foodo 750 W, 5 jars · MRP ₹14,195",
+    "Havells Hexo Plus 4 jars, 1100 W · MRP ₹13,695",
+    "Preethi Zodiac Glitter · MRP ₹11,399",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Havells Hexo Plus photo, 'Mixer grinders for Diwali-to-New-Year gifting', 'DM GIFT for bulk rates'",
+   "caption": "Year-end employee gifts in Delhi NCR that get used from the very next morning ☕\n\n• Prestige Endura Pro 1000 W: MRP ₹17,240\n• Havells Foodo 750 W, 5 jars: MRP ₹14,195\n• Havells Hexo Plus, 4 jars, 1100 W: MRP ₹13,695\n• Preethi Zodiac Glitter: MRP ₹11,399\n\nOne account manager, one GST invoice, delivery to every location.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #CorporateGifting #YearEndGifting #DelhiNCR #Gurugram",
+   "alt": "Carousel of four mixer grinders with MRPs: Prestige Endura Pro 1000 W, Havells Foodo 5-jar, Havells Hexo Plus 4-jar and Preethi Zodiac Glitter, with BizWrap India's service slide and a call to DM GIFT for bulk rates.",
+   "tone": "green"
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed",
+   "category": "Gift vouchers",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "Let them choose.",
+   "products": [
+    {
+     "id": "BW-gv001",
+     "brand": "Amazon",
+     "name": "Amazon gift voucher",
+     "mrp": 500,
+     "photo": "use the BizWrap voucher card (catalogue photos show a Myntra logo)"
+    },
+    {
+     "id": "BW-gv003",
+     "brand": "Flipkart",
+     "name": "Flipkart gift voucher ₹2,000",
+     "mrp": 2000,
+     "photo": "use the BizWrap voucher card (catalogue photos show a Myntra logo)"
+    },
+    {
+     "id": "BW-gv002",
+     "brand": "Multi-brand",
+     "name": "Multi-brand voucher ₹1,000",
+     "mrp": 1000,
+     "photo": "use the BizWrap voucher card (catalogue photos show a Myntra logo)"
+    },
+    {
+     "id": "BW-gv004",
+     "brand": "Multi-brand",
+     "name": "Corporate gift voucher ₹5,000",
+     "mrp": 5000,
+     "photo": "use the BizWrap voucher card (catalogue photos show a Myntra logo)"
+    }
+   ],
+   "slides": [
+    "Hero: 'Let them choose.' voucher card",
+    "Amazon gift voucher: valid on Amazon.in, delivered instantly",
+    "Flipkart gift voucher ₹2,000",
+    "Multi-brand ₹1,000: Amazon, Flipkart, Myntra, Nykaa",
+    "Corporate voucher ₹5,000: Amazon, Flipkart, Croma, Nykaa and more",
+    "When vouchers work best: 500+ people, remote teams, last-minute",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Voucher card, 'For when you can't pick for 500 people', 'DM GIFT for bulk rates'",
+   "caption": "Gifting 500 people across 10 cities? Let them choose 🎟️\n\n• Amazon gift vouchers, delivered instantly\n• Flipkart gift voucher: ₹2,000\n• Multi-brand voucher: ₹1,000 (Amazon, Flipkart, Myntra, Nykaa)\n• Corporate voucher: ₹5,000 (Amazon, Flipkart, Croma, Nykaa and more)\n\nWorks for remote teams and last-minute plans, with a GST invoice for your accounts team.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #CorporateGiftsIndia #YearEndGifting #Gurugram #DelhiNCR",
+   "alt": "Carousel of digital gift vouchers: Amazon, Flipkart ₹2,000, multi-brand ₹1,000 and corporate ₹5,000, explaining when vouchers work best, with a call to DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-12-03",
+   "day": "Thu",
+   "category": "Refrigerators",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "For the milestones that matter.",
+   "products": [
+    {
+     "id": "NE-02278",
+     "brand": "Haier",
+     "name": "HES-690GK refrigerator",
+     "mrp": 119690,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-05714",
+     "brand": "IFB",
+     "name": "AI Magic Smart IFBFF-383CIKSTU, Metal Black, 3★",
+     "mrp": 70300,
+     "photo": "WRONG in data: data photo shows a camera feature: fetch product shot from ifbappliances.com"
+    },
+    {
+     "id": "NE-05713",
+     "brand": "IFB",
+     "name": "Expert-Cool IFBFF-383CIBSTU, Brush Grey, 3★",
+     "mrp": 64300,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "BW-rf001",
+     "brand": "Samsung",
+     "name": "350L Bespoke AI double door",
+     "mrp": 56990,
+     "photo": "usable after fix: fetch clean HD from samsung.com/in"
+    }
+   ],
+   "slides": [
+    "Hero: 'For the milestones that matter.' Haier HES-690GK",
+    "Haier HES-690GK · MRP ₹1,19,690",
+    "IFB AI Magic Smart, Metal Black · MRP ₹70,300",
+    "IFB Expert-Cool, Brush Grey · MRP ₹64,300",
+    "Samsung 350L Bespoke AI · MRP ₹56,990",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Haier photo, '10, 15, 25 years with you? Gift accordingly.', 'DM GIFT for bulk rates'",
+   "caption": "10, 15 or 25 years with your company? Long-service awards should feel like it 🏆\n\n• Haier HES-690GK: MRP ₹1,19,690\n• IFB AI Magic Smart IFBFF-383CIKSTU: MRP ₹70,300\n• IFB Expert-Cool IFBFF-383CIBSTU: MRP ₹64,300\n• Samsung 350L Bespoke AI double door: MRP ₹56,990\n\nDelivered to the employee's home anywhere in India, with a GST invoice to your company.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #CorporateGifting #CorporateGiftsIndia #Gurugram #DelhiNCR",
+   "alt": "Carousel of four refrigerators with MRPs: Haier HES-690GK, IFB AI Magic Smart, IFB Expert-Cool and Samsung 350L Bespoke AI, for long-service awards, with a call to DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "category": "Smartwatches",
+   "format": "reel",
+   "feed_time": "11:00",
+   "story_time": "11:05",
+   "headline": "Time well given.",
+   "products": [
+    {
+     "id": "NE-11034",
+     "brand": "Samsung",
+     "name": "Galaxy Watch Ultra2",
+     "mrp": 69999,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-11039",
+     "brand": "Samsung",
+     "name": "Galaxy Watch8 Classic 47 mm LTE",
+     "mrp": 59999,
+     "photo": "WRONG in data: data photo is a Samsung banner: fetch product shot from samsung.com/in"
+    },
+    {
+     "id": "NE-00081",
+     "brand": "Titan",
+     "name": "Celestor 2.0",
+     "mrp": 11499,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00751",
+     "brand": "Fastrack",
+     "name": "Marvellous FX3",
+     "mrp": 8499,
+     "photo": "usable after fix: crop out \"Additional straps\" text"
+    }
+   ],
+   "slides": [
+    "Reel 18–20 s: hook 'Time well given.' → Galaxy Watch Ultra2 → Galaxy Watch8 Classic → Titan Celestor 2.0 → Fastrack Marvellous FX3 (name + MRP each) → service line → 'DM GIFT for bulk rates'"
+   ],
+   "story": "Image story at 11:05: four watches in a grid with MRPs, 'Watch the reel · DM GIFT for bulk rates'",
+   "caption": "Smartwatches for every level of your team, from new joiners to leadership ⌚\n\n• Samsung Galaxy Watch Ultra2: MRP ₹69,999\n• Samsung Galaxy Watch8 Classic 47 mm LTE: MRP ₹59,999\n• Titan Celestor 2.0: MRP ₹11,499\n• Fastrack Marvellous FX3: MRP ₹8,499\n\nMix tiers in one order. We pack, brand and deliver.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#TechGifts #EmployeeGifting #CorporateGiftsIndia #Gurugram #DelhiNCR",
+   "alt": "Vertical reel of four smartwatches with MRPs: Samsung Galaxy Watch Ultra2, Galaxy Watch8 Classic, Titan Celestor 2.0 and Fastrack Marvellous FX3, ending with DM GIFT for bulk rates.",
+   "tone": "green",
+   "slots_3a_day": {
+    "A_07:00": "DEEP-DIVE carousel (6-7 slides): WiWU Phantom Face Recognition Lock Pouch (catalog.json id wiwu-phantom-face-recognition-lock-pouch; MRP ₹20,000 (owner confirmed 2 Dec 2026; ignore the ₹12,999 on the website and ₹11,199 in the data); features/specs/photos from catalog.json and /public/images/products/wiwu-phantom/). Image story 07:05.",
+    "B_13:00": "REEL (voice-over + music) of the same WiWU face-lock pouch: hook = pouch unlocking by face in second 1, then features, MRP, CTA.",
+    "C_20:00": "Smartwatches short carousel (moved from the original 11:00 reel plan): use the products listed in this day's entry."
+   },
+   "note_2dec": "Owner 2 Dec: WiWU hold lifted; feature face-lock and fingerprint pouches this week."
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "category": "Luggage & bags",
+   "format": "carousel",
+   "feed_time": "09:00",
+   "story_time": "09:05",
+   "headline": "For the team that's always on the move.",
+   "products": [
+    {
+     "id": "NE-11476",
+     "brand": "Safari",
+     "name": "Ventura 4-wheel trolley, Large",
+     "mrp": 14300,
+     "photo": "WRONG in data: data photo is a Samsung phone cover: fetch from safaribags.com"
+    },
+    {
+     "id": "NE-11470",
+     "brand": "Safari",
+     "name": "Waltz 4-wheel trolley, Large",
+     "mrp": 14300,
+     "photo": "WRONG in data: data photo is a Samsung phone cover: fetch from safaribags.com"
+    },
+    {
+     "id": "NE-01542",
+     "brand": "DailyObjects",
+     "name": "Pivot Messenger Bag (recycled nylon)",
+     "mrp": 3999,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-01573",
+     "brand": "DailyObjects",
+     "name": "Puft Oversized Tote",
+     "mrp": 3999,
+     "photo": "fetch larger from dailyobjects.com"
+    },
+    {
+     "id": "NE-11740",
+     "brand": "Skybags",
+     "name": "Stratos laptop backpack",
+     "mrp": 3990,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Hero: 'For the team that's always on the move.' Safari Ventura",
+    "Safari Ventura 4W Large · MRP ₹14,300",
+    "Safari Waltz 4W Large · MRP ₹14,300",
+    "DailyObjects Pivot Messenger · MRP ₹3,999",
+    "DailyObjects Puft Oversized Tote · MRP ₹3,999",
+    "Skybags Stratos laptop backpack · MRP ₹3,990",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Safari trolley photo, 'Trolleys, totes and laptop bags', 'DM GIFT for bulk rates'",
+   "caption": "Gifts for sales teams, travelling managers and anyone who lives out of a bag 🧳\n\n• Safari Ventura 4-wheel trolley, Large: MRP ₹14,300\n• Safari Waltz 4-wheel trolley, Large: MRP ₹14,300\n• DailyObjects Pivot Messenger Bag: MRP ₹3,999\n• DailyObjects Puft Oversized Tote: MRP ₹3,999\n• Skybags Stratos laptop backpack: MRP ₹3,990\n\nYour logo can go on the bag: printing or embroidery.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeWelcomeKit #CustomisedGifts #CorporateGifting #Gurugram #DelhiNCR",
+   "alt": "Carousel of luggage and bags with MRPs: Safari Ventura and Waltz trolleys, DailyObjects Pivot messenger and Puft tote, Skybags Stratos backpack, with a call to DM GIFT for bulk rates.",
+   "tone": "ivory",
+   "slots_3a_day": {
+    "A_09:00": "Luggage & bags carousel as planned (+ story 09:05).",
+    "B_13:00": "Gift idea of the day (single image): one hero product from another category (not bags, not gadgets).",
+    "C_20:00": "WiWU FINGERPRINT LOCK POUCHES carousel (3-4 slides): WiWu Phantom Fingerprint Lock Pouch (NE-12476, MRP ₹8,999), WiWu Phantom Fingerprint Lock Pouch Pro (NE-12478, MRP ₹8,999), WiWu Alpha Pouch Fingerprint Lock (NE-12477, MRP ₹8,999). Verify every photo shows that exact model; take official WiWU photos if not. Never show or name the photo source site."
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "category": "Bedsheets & comforters",
+   "format": "carousel",
+   "feed_time": "09:00",
+   "story_time": "09:05",
+   "headline": "Warm wishes, literally.",
+   "products": [
+    {
+     "id": "NE-01102",
+     "brand": "Welspun",
+     "name": "Classic Corner double bed quilt",
+     "mrp": 9999,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-01100",
+     "brand": "Welspun",
+     "name": "Crowning Touch bed-in-a-bag set",
+     "mrp": 7499,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-00251",
+     "brand": "Welspun",
+     "name": "Rangana Gold double blanket, 3 kg",
+     "mrp": 5499,
+     "photo": "small, fetch larger"
+    },
+    {
+     "id": "NE-00224",
+     "brand": "Welspun",
+     "name": "Embrace reversible double bed comforter",
+     "mrp": 3999,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Hero: 'Warm wishes, literally.' Welspun quilt",
+    "Welspun Classic Corner double bed quilt · MRP ₹9,999",
+    "Welspun Crowning Touch bed-in-a-bag · MRP ₹7,499",
+    "Welspun Rangana Gold double blanket 3 kg · MRP ₹5,499",
+    "Welspun Embrace reversible comforter · MRP ₹3,999",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Quilt photo, 'Winter gifting for Delhi NCR teams', 'DM GIFT for bulk rates'",
+   "caption": "Delhi NCR winters call for a warmer kind of thank-you 🛏️\n\n• Welspun Classic Corner double bed quilt: MRP ₹9,999\n• Welspun Crowning Touch bed-in-a-bag set: MRP ₹7,499\n• Welspun Rangana Gold double blanket, 3 kg: MRP ₹5,499\n• Welspun Embrace reversible comforter: MRP ₹3,999\n\nGift-packed and delivered to one office or to every employee's home.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #GiftHampers #YearEndGifting #DelhiNCR #Noida",
+   "alt": "Carousel of Welspun winter bedding with MRPs: Classic Corner quilt, Crowning Touch bed-in-a-bag, Rangana Gold blanket and Embrace comforter, with a call to DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "category": "Ovens & air fryers",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "Healthy snacks, zero guilt.",
+   "products": [
+    {
+     "id": "NE-14439",
+     "brand": "Havells",
+     "name": "Prolife Delicia digital dual air fryer, 10.5 L",
+     "mrp": 20495,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-02701",
+     "brand": "Prestige",
+     "name": "Air Flip",
+     "mrp": 19075,
+     "photo": "usable after fix: crop out printed text"
+    },
+    {
+     "id": "NE-14452",
+     "brand": "Havells",
+     "name": "Air Oven Avanza 15 L, 6-in-1",
+     "mrp": 16495,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-02697",
+     "brand": "Prestige",
+     "name": "Digioven 28 L",
+     "mrp": 11770,
+     "photo": "usable after fix: crop out printed text"
+    }
+   ],
+   "slides": [
+    "Hero: 'Healthy snacks, zero guilt.' Havells dual air fryer",
+    "Havells Prolife Delicia dual air fryer 10.5 L · MRP ₹20,495",
+    "Prestige Air Flip · MRP ₹19,075",
+    "Havells Air Oven Avanza 15 L, 6-in-1 · MRP ₹16,495",
+    "Prestige Digioven 28 L · MRP ₹11,770",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Air fryer photo, 'Kitchen gifts for the whole family', 'DM GIFT for bulk rates'",
+   "caption": "Employee gifts in Gurugram that the whole family will thank you for 🍟\n\n• Havells Prolife Delicia digital dual air fryer, 10.5 L: MRP ₹20,495\n• Prestige Air Flip: MRP ₹19,075\n• Havells Air Oven Avanza, 15 L, 6-in-1: MRP ₹16,495\n• Prestige Digioven 28 L: MRP ₹11,770\n\nOne GST invoice, one account manager, delivery across India.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #CorporateGiftsIndia #YearEndGifting #Gurugram #DelhiNCR",
+   "alt": "Carousel of air fryers and ovens with MRPs: Havells Prolife Delicia dual air fryer, Prestige Air Flip, Havells Air Oven Avanza and Prestige Digioven 28 L, with a call to DM GIFT for bulk rates.",
+   "tone": "green"
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "category": "Soundbars",
+   "format": "reel",
+   "feed_time": "11:00",
+   "story_time": "11:05",
+   "headline": "Cinema night, gifted.",
+   "products": [
+    {
+     "id": "NE-00681",
+     "brand": "Sennheiser",
+     "name": "AMBEO Soundbar Plus",
+     "mrp": 104990,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-07395",
+     "brand": "Marshall",
+     "name": "Heston 60 Dolby Atmos soundbar",
+     "mrp": 69999,
+     "photo": "usable after fix: crop out printed text"
+    },
+    {
+     "id": "NE-00049",
+     "brand": "Bose",
+     "name": "Smart Soundbar",
+     "mrp": 57900,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-07497",
+     "brand": "Philips",
+     "name": "3.1.2 ch Dolby Atmos soundbar, 660 W",
+     "mrp": 42990,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Reel 18–20 s: hook 'Cinema night, gifted.' → Sennheiser AMBEO Plus → Marshall Heston 60 → Bose Smart Soundbar → Philips 3.1.2 Dolby Atmos (name + MRP) → service line → 'DM GIFT for bulk rates'"
+   ],
+   "story": "Image story at 11:05: four soundbars stacked with MRPs, 'Watch the reel · DM GIFT for bulk rates'",
+   "caption": "Leadership and client gifts that turn any living room into a cinema 🎬\n\n• Sennheiser AMBEO Soundbar Plus: MRP ₹1,04,990\n• Marshall Heston 60 Dolby Atmos: MRP ₹69,999\n• Bose Smart Soundbar: MRP ₹57,900\n• Philips 3.1.2 ch Dolby Atmos, 660 W: MRP ₹42,990\n\nWe handle sourcing, branding, GST invoicing and delivery.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#ClientGifts #TechGifts #CorporateGiftsIndia #Gurugram #DelhiNCR",
+   "alt": "Vertical reel of four soundbars with MRPs: Sennheiser AMBEO Plus, Marshall Heston 60, Bose Smart Soundbar and Philips 3.1.2 Dolby Atmos, ending with DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed",
+   "category": "Cookware & casseroles",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "Hot food, warm wishes.",
+   "products": [
+    {
+     "id": "NE-13481",
+     "brand": "Bonjour",
+     "name": "Grandeur premium insulated casserole, set of 3",
+     "mrp": 10575,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-14132",
+     "brand": "Kraft",
+     "name": "Futuretec Pro set: 22 cm frypan + 22 cm kadai, common lid",
+     "mrp": 8400,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-11651",
+     "brand": "Skyline",
+     "name": "Hard anodised pressure cooker, 5 L",
+     "mrp": 3199,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-01203",
+     "brand": "Cello",
+     "name": "Velvetto casserole set of 3 (1500 + 1500 + 2000 ml)",
+     "mrp": 2701,
+     "photo": "checked: correct product"
+    }
+   ],
+   "slides": [
+    "Hero: 'Hot food, warm wishes.' Bonjour Grandeur",
+    "Bonjour Grandeur insulated casseroles, set of 3 · MRP ₹10,575",
+    "Kraft Futuretec Pro frypan + kadai · MRP ₹8,400",
+    "Skyline hard anodised pressure cooker 5 L · MRP ₹3,199",
+    "Cello Velvetto casserole set of 3 · MRP ₹2,701",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "Casserole photo, 'Kitchen gifts from ₹2,701 MRP', 'DM GIFT for bulk rates'",
+   "caption": "Bulk employee gifts for Delhi NCR teams, from big celebrations to everyday thank-yous 🍲\n\n• Bonjour Grandeur insulated casseroles, set of 3: MRP ₹10,575\n• Kraft Futuretec Pro frypan + kadai with lid: MRP ₹8,400\n• Skyline hard anodised pressure cooker, 5 L: MRP ₹3,199\n• Cello Velvetto casserole set of 3: MRP ₹2,701\n\nFrom 50 to 50,000 units, packed and tracked.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#BulkGifting #EmployeeGifting #YearEndGifting #DelhiNCR #Gurugram",
+   "alt": "Carousel of cookware with MRPs: Bonjour Grandeur insulated casseroles, Kraft Futuretec Pro set, Skyline pressure cooker and Cello Velvetto casseroles, with a call to DM GIFT for bulk rates.",
+   "tone": "ivory"
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "category": "Washing machines",
+   "format": "carousel",
+   "feed_time": "07:00",
+   "story_time": "07:05",
+   "headline": "Less laundry, more life.",
+   "products": [
+    {
+     "id": "NE-05517",
+     "brand": "IFB",
+     "name": "Executive Plus ZBG 11/7/3 kg washer dryer",
+     "mrp": 84690,
+     "photo": "checked: correct product"
+    },
+    {
+     "id": "NE-03293",
+     "brand": "IFB",
+     "name": "Executive MXC 9014 SSLC, 9 kg, Mocha",
+     "mrp": 62090,
+     "photo": "WRONG in data: data photo shows earbuds: fetch from ifbappliances.com"
+    },
+    {
+     "id": "BW-wm009",
+     "brand": "Bosch",
+     "name": "8 kg 5★ Series 4 front load",
+     "mrp": 57990,
+     "photo": "usable after fix: fetch clean HD from bosch-home.in"
+    },
+    {
+     "id": "BW-wm002",
+     "brand": "Samsung",
+     "name": "8 kg 5★ EcoBubble front load",
+     "mrp": 48990,
+     "photo": "WRONG in data: catalogue photo shows an LG machine: fetch from samsung.com/in"
+    }
+   ],
+   "slides": [
+    "Hero: 'Less laundry, more life.' IFB Executive Plus",
+    "IFB Executive Plus ZBG 11/7/3 kg · MRP ₹84,690",
+    "IFB Executive MXC 9 kg, Mocha · MRP ₹62,090",
+    "Bosch 8 kg Series 4 · MRP ₹57,990",
+    "Samsung 8 kg EcoBubble · MRP ₹48,990",
+    "Service slide",
+    "CTA: DM GIFT for bulk rates"
+   ],
+   "story": "IFB photo, 'Long-service gifts that work every day', 'DM GIFT for bulk rates'",
+   "caption": "Long-service and dealer-meet gifts that get used every single week 🧺\n\n• IFB Executive Plus ZBG 11/7/3 kg washer dryer: MRP ₹84,690\n• IFB Executive MXC 9014, 9 kg: MRP ₹62,090\n• Bosch 8 kg 5★ Series 4 front load: MRP ₹57,990\n• Samsung 8 kg 5★ EcoBubble front load: MRP ₹48,990\n\nDelivered to the winner's home anywhere in India, GST invoice to your company.\n\n📩 DM \"GIFT\" for bulk rates, or WhatsApp +91 91155 13330.\n\n#EmployeeGifting #CorporateGiftsIndia #CorporateGifting #Gurugram #DelhiNCR",
+   "alt": "Carousel of four washing machines with MRPs: IFB Executive Plus ZBG washer dryer, IFB Executive MXC 9 kg, Bosch 8 kg Series 4 and Samsung 8 kg EcoBubble, with a call to DM GIFT for bulk rates.",
+   "tone": "green"
+  }
+ ]
+}

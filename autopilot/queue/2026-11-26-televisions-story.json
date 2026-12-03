@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-26-televisions-story",
+  "type": "story",
+  "publish_at": "2026-11-26T07:05:00+05:30",
+  "media": [
+    "/Users/aanchaljolly/Documents/bizwrap-india/marketing/instagram-2026/content/2026-11-26/2026-11-26-televisions-story.png"
+  ],
+  "media_urls": [
+    "https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-story-1.jpg"
+  ],
+  "status": "published",
+  "tries": 0,
+  "staged_at": "2026-11-25T19:23:42+05:30",
+  "media_id": "18034625006884431",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4038614968803475155",
+  "published_at": "2026-11-26T08:04:10+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "(#3) Application does not have the granular permission to make this API call. (code 3, sub None)",
+  "fb_status": "skipped"
+}

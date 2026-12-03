@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:34px;padding-top:22px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 3 Dec 2026 (Thu) slot B 13:00 "Gift idea of the day" (single image), Look B, IVORY tone.
+   SWAP vs schedule ("glass tea set"): every unused Borosil glass tea set is either reserved (Prime 23 Dec, Lumina 27 Dec,
+   Vista 18-31 Dec list), a variant of a reserved model (Prime 4-mug, Lumina 4-mug), not on the brand's store with a poor
+   2-mug photo (Classic 1 L x6) or has an MRP that doesn't match the brand store (Classic Mini). Swapped to room heaters
+   (not used in the last 7 days; seasonal).
+   Product: NE-00434 Morphy Richards 13F Heat Wave OFR Room Heater, MRP 23,999 (data + bajajelectricals.com "Rs.23,999").
+   Features only from the official highlights: large surface wave fins for faster heating, caster wheels, Duo mode OFR & PTC,
+   3 power settings. Photo: official 1500 px product shot (data photo showed a different colour). */
+const P='../assets/products/heater/';
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Gift idea of the day · Winter</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">Warmth they'll feel<br><i>all winter.</i></div>
+  <div style="display:flex;gap:44px;margin-top:38px;width:100%">
+   <div class="fplate" style="width:430px;height:600px;padding:30px;flex:none"><img src="${P}morphy-richards-13f-heat-wave.jpg"></div>
+   <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+    <div class="disp" style="font-size:44px;margin-bottom:24px">Morphy Richards<br><i>13F Heat Wave</i> OFR</div>
+    <div class="specs">${['13 wave fins for faster heating','Duo mode: OFR &amp; PTC','3 power settings','Caster wheels'].map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹23,999</div>
+    <div class="bulk">DM "GIFT" for bulk rates</div>
+   </div>
+  </div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Gift idea of the day</div>
+  <div class="disp" style="font-size:76px;margin-top:16px">Warmth they'll feel<br><i>all winter.</i></div>
+  <div class="fplate" style="width:440px;height:600px;padding:30px;margin-top:30px"><img src="${P}morphy-richards-13f-heat-wave.jpg"></div>
+  <div class="body" style="font-size:32px;margin-top:24px"><b style="color:var(--t1)">Morphy Richards 13F Heat Wave OFR</b><br>MRP ₹23,999</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

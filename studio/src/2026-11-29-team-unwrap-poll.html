@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.opts{display:flex;flex-direction:column;width:100%}
+.opt{display:flex;align-items:center;gap:30px;background:#fff;border:1px solid var(--ln);border-radius:4px;box-shadow:0 10px 30px rgba(10,63,46,.07)}
+.opt .k{font-family:'Fraunces',serif;font-weight:700;color:var(--t1);background:var(--ivory,#FBF7EF);border:1.5px solid var(--acc);border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.opt .t{font-weight:600;color:var(--t1);text-align:left}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 29 Nov 2026 (Sun) light post: comment poll, Look B IVORY (29 Nov = 1 day after the 28 Nov green anchor).
+   Copy from the owner-approved plan file (data/plan-2026-11-26-to-12-10.json, 2026-11-29). No products, prices or claims. */
+const O=[['A','A dinner set'],['B','A smartwatch'],['C','A gold coin'],['D','A gift voucher']];
+const opts=(fs,ks,gap,pad)=>`<div class="opts" style="gap:${gap}px">${O.map(([k,t])=>`<div class="opt" style="padding:${pad}px 36px"><span class="k" style="width:${ks}px;height:${ks}px;font-size:${ks*.5}px">${k}</span><span class="t" style="font-size:${fs}px">${t}</span></div>`).join('')}</div>`;
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Sunday question</div>
+  <div class="disp" style="font-size:76px;margin-top:20px">What would your team<br>rather unwrap<br><i style="white-space:nowrap">this year-end?</i></div>
+  <div style="margin-top:38px;width:100%">${opts(36,64,14,14)}</div>
+  <div class="body" style="margin-top:30px">Tell us in the comments: A, B, C or D.</div>
+ </div>`}],
+story:{html:`<div class="bsmid" style="top:480px;bottom:320px">
+  <div class="eyebrow" style="font-size:26px">Sunday question</div>
+  <div class="disp" style="font-size:88px;margin-top:24px">What would your team<br>rather unwrap<br><i style="white-space:nowrap">this year-end?</i></div>
+  <div style="margin-top:44px;width:100%">${opts(40,76,18,18)}</div>
+  <div class="ctaem" style="margin-top:44px;font-size:32px;padding:24px 46px">Reply to this story with A, B, C or D</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

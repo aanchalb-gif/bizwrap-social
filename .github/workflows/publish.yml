@@ -1,0 +1,45 @@
+name: Publish due posts
+# On-time trigger: cron-job.org calls workflow_dispatch at 07:00, 09:00, 13:00 and 20:00 IST.
+# The schedule lines below are a safety net (10 minutes later) in case a trigger is missed.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 1 * * *"   # 07:10 IST
+    - cron: "40 3 * * *"   # 09:10 IST
+    - cron: "40 7 * * *"   # 13:10 IST
+    - cron: "40 14 * * *"  # 20:10 IST
+concurrency:
+  group: publish
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - name: Post to Instagram, Facebook Page and LinkedIn
+        env:
+          BIZWRAP_CLOUD: "1"
+          BIZWRAP_HOME: ${{ github.workspace }}/autopilot
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          API_BASE: ${{ secrets.API_BASE }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          LI_ACCESS_TOKEN: ${{ secrets.LI_ACCESS_TOKEN }}
+          LI_MEMBER_URN: ${{ secrets.LI_MEMBER_URN }}
+          LI_EXPIRES_AT: ${{ secrets.LI_EXPIRES_AT }}
+        run: autopilot/bin/cloud_run.sh
+      - name: Save queue status back to the repo
+        if: always()
+        run: |
+          git config user.name "bizwrap-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add autopilot/queue autopilot/logs
+          git diff --cached --quiet && exit 0
+          git commit -m "Publisher: update queue status" -q
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

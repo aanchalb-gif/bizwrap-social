@@ -1,0 +1,83 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.split{display:flex;gap:44px;align-items:stretch;width:100%}
+.split .col{flex:1;display:flex;flex-direction:column;justify-content:center}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:40px;padding-top:24px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:14px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 3 Dec 2026 (Thu) slot A 07:00, Look B, IVORY tone (5 days after 28 Nov: not divisible by 3).
+   Category: Refrigerators (plan file 2026-12-03; theme long-service awards).
+   Products + MRPs, each re-checked on the brand's official Indian site on 2 Dec 2026:
+   NE-02278 Haier HES-690GK 596 L side-by-side, Graphite Black, MRP 1,19,690 (haier.com/in: "MRP ₹1,19,690"; features: Expert Inverter, Deo Fresh, 100% Fridge)
+   NE-05714 IFB Ai-Magic IFBFF-Smart383CIKSTU 331 L 3 Star, MRP 70,300 (ifbappliances.com; smart camera, 12-in-1 convertible, Smart Sense AI, Wi-Fi app)
+   NE-05865 IFB Eco-Cool IFBFF-3362IRG 285 L 2 Star glass door, MRP 57,900 (ifbappliances.com)
+   NE-05872 IFB Surround-Cool IFBFF-2902FKGT 243 L 2 Star glass finish, MRP 43,600 (ifbappliances.com)
+   SWAPS vs plan: IFB Expert-Cool IFBFF-383CIBSTU dropped (official MRP 43,090 vs 64,300 in our data);
+   Samsung 350L Bespoke dropped (several 350 L Bespoke models, no model number in our data, photo can't be matched).
+   Photos: Haier = data photo (2000 px, correct model); IFB x3 = official ifbappliances.com product shots; all flattened on white + trimmed. */
+const P='../assets/products/fridges/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(n,brand,name,img,pw,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 4 · ${brand}</div>
+  <div class="disp" style="font-size:64px;margin-top:16px;margin-bottom:34px">${name}</div>
+  <div class="split">
+   <div class="fplate" style="width:${pw}px;height:600px;padding:26px;flex:none"><img src="${P}${img}"></div>
+   <div class="col">
+    <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+    <div class="bulk">DM us for bulk rates</div>
+   </div>
+  </div>
+ </div>`});
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Long-service awards · Refrigerators</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">For the milestones<br><i>that matter.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">10, 15 or 25 years with you? Gift accordingly.</div>
+  <div style="display:flex;gap:18px;margin-top:40px;align-items:flex-end">
+   <div class="fplate" style="width:250px;height:470px;padding:20px"><img src="${P}haier-hes-690gk.jpg"></div>
+   <div class="fplate" style="width:200px;height:470px;padding:20px"><img src="${P}ifb-ai-magic-383cikstu.jpg"></div>
+   <div class="fplate" style="width:200px;height:470px;padding:20px"><img src="${P}ifb-eco-cool-3362irg.jpg"></div>
+   <div class="fplate" style="width:200px;height:470px;padding:20px"><img src="${P}ifb-surround-cool-2902fkgt.jpg"></div>
+  </div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Haier','Haier HES-690GK <i>side-by-side</i>','haier-hes-690gk.jpg',400,['596 L','Graphite Black finish','Expert Inverter Technology','Deo Fresh Technology'],'1,19,690'),
+prod(2,'IFB','IFB Ai-Magic <i>with smart camera</i>','ifb-ai-magic-383cikstu.jpg',340,['331 L · 3 Star · frost free','12-in-1 convertible','Smart Sense AI','Wi-Fi with app access'],'70,300'),
+prod(3,'IFB','IFB Eco-Cool <i>glass door</i>','ifb-eco-cool-3362irg.jpg',340,['285 L · 2 Star','Frost free','Glass door','Ripple Gold finish'],'57,900'),
+prod(4,'IFB','IFB Surround-Cool <i>glass finish</i>','ifb-surround-cool-2902fkgt.jpg',340,['243 L · 2 Star','Frost free','Glass finish'],'43,600'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning long-service awards?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">A gift that says<br><i>thank you, for years.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Long-service awards</div>
+  <div class="disp" style="font-size:74px;margin-top:16px">10, 15, 25 years<br><i>with you?</i></div>
+  <div class="body" style="font-size:34px;margin-top:12px">Gift accordingly.</div>
+  <div class="fplate" style="width:360px;height:580px;padding:22px;margin-top:26px"><img src="${P}haier-hes-690gk.jpg"></div>
+  <div class="body" style="font-size:30px;margin-top:22px"><b style="color:var(--t1)">Haier HES-690GK</b> · MRP ₹1,19,690<br>+ 3 IFB picks from MRP ₹43,600</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

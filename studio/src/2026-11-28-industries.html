@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+</head><body><div id="root"></div>
+<script>
+/* Trust & Proof: gifting ideas by industry. Sectors only, never company names. No client counts or claims. */
+const {sparkles}=studio;
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const eye=(t)=>`<div class="eyebrow">${t}</div>`;
+const S=[
+ ['IT &amp; technology','Teams that work from anywhere',['New-joiner welcome kits','Work anniversaries','Hackathon and project wins'],['Earbuds','Power banks','Smartwatches']],
+ ['Pharma &amp; healthcare','Field teams that are always on the move',['Field-force rewards','Annual sales meets','Long-service awards'],['Power banks','Speakers','Gift vouchers']],
+ ['Banking, finance &amp; insurance','Relationships built on trust',['Client festive gifts','Top-performer rewards','Branch milestones'],['Gold &amp; silver coins','Premium hampers','Smartwatches']],
+ ['Real estate','Big moments for buyers and partners',['Channel-partner meets','Booking thank-yous','Project launches'],['Home audio','Smart home gadgets','Gold &amp; silver coins']],
+ ['Auto &amp; manufacturing','Dealers, plants and long-serving teams',['Dealer meets','Plant and safety milestones','Long-service awards'],['Speakers','Smartwatches','Power banks']],
+];
+const sector=(s,i)=>({theme:i%2?'dark':'light',html:`${i%2?sparkles(40,1080,300,0,i+2):''}<div class="mid">
+  ${eye('Industry '+(i+1)+' of 5')}
+  <div class="disp ${i%2?'':'emtxt'}" style="font-size:96px;margin-top:18px">${s[0]}</div>
+  <div class="body" style="margin-top:16px;font-size:36px">${s[1]}</div>
+  <div class="tile" style="margin-top:46px;padding:34px 36px">
+   <h4 style="font-size:28px;letter-spacing:.14em;text-transform:uppercase;font-family:'Plus Jakarta Sans';font-weight:800">Occasions</h4>
+   <ul class="list big" style="margin-top:24px;gap:26px">${s[2].map(o=>`<li><span class="dot">✓</span><span>${o}</span></li>`).join('')}</ul>
+  </div>
+  <div style="margin-top:34px"><div class="eyebrow" style="font-size:22px">Gift ideas that work</div>
+   <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:18px">${s[3].map(g=>`<span class="pill" style="font-size:30px;padding:14px 28px">${g}</span>`).join('')}</div></div>
+ </div>`});
+window.DEF={
+slides:[
+{theme:'dark',html:`${sparkles(70,1080,700)}<div class="glow" style="top:180px;width:900px;height:900px"></div>
+ <div class="mid center" style="left:80px;right:80px">
+  ${eye('Save this for your next gifting plan')}
+  <div class="disp" style="font-size:104px;margin-top:28px">Gift ideas for<br><i class="goldtxt">5 industries.</i></div>
+  <div class="body" style="margin-top:30px">What to gift, and when, for the sectors we gift for across Delhi NCR and India.</div>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:44px;max-width:820px">
+   ${S.map(s=>`<span class="pill">${s[0]}</span>`).join('')}
+  </div>
+ </div>
+ <div class="swipe" style="top:1140px">Swipe ${arrow}</div>`},
+...S.map(sector),
+{theme:'dark',html:`${sparkles(70,1080,700,0,8)}<div class="glow" style="top:200px;width:860px;height:860px"></div>
+ <div class="mid center" style="left:80px;right:80px">
+  ${eye('Your industry not here?')}
+  <div class="disp" style="font-size:96px;margin-top:26px">We'll build a plan<br><i class="goldtxt">for your team.</i></div>
+  <div class="body" style="margin-top:36px;max-width:800px">Tell us your industry, how many gifts, budget per gift and delivery date. Quote within 24 hours.</div>
+  <div class="cta" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{theme:'dark',html:`${sparkles(100,1080,1100,0,9)}<div class="glow" style="top:380px;width:980px;height:980px"></div>
+ <div class="in center" style="left:70px;right:70px;top:300px">
+  ${eye('New post')}
+  <div class="disp" style="font-size:110px;margin-top:30px">Gift ideas for<br><i class="goldtxt">5 industries.</i></div>
+  <div style="display:flex;flex-direction:column;gap:18px;align-items:center;margin-top:60px">
+   ${S.map(s=>`<span class="pill" style="font-size:32px;padding:16px 34px">${s[0]}</span>`).join('')}
+  </div>
+  <div class="body" style="margin-top:50px;font-size:34px">Which one is yours? Reply to this story.</div>
+  <div class="cta" style="margin-top:40px">DM "GIFT" for a quote</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

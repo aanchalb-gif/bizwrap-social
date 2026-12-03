@@ -1,0 +1,66 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.tvplate{width:900px;height:540px;display:flex;align-items:center;justify-content:center}
+.tvplate img{width:640px;height:auto;max-height:470px;object-fit:contain;padding:0}
+.specs{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.specs .pill{font-size:23px;padding:10px 20px}
+.mrpline{display:flex;align-items:baseline;justify-content:space-between;margin-top:36px;padding-top:26px;border-top:1px solid #e6dcc6;width:100%}
+.mrpline .m{font-family:'Fraunces',serif;font-weight:700;font-size:56px;color:#0A3F2E;letter-spacing:-.02em}
+.mrpline .m small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:#9a7a14;margin-right:14px}
+.mrpline .b{font-size:26px;font-weight:600;color:#0E5C43}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 26 Nov 2026 Televisions, Look B. Products and MRPs: catalog.json (tv010, tv009) and products-extended.json (NE-02058).
+   Photos: Sony official (sony.scene7, X90L front), LG official (LG OLED55C3 gallery, on-screen logo text removed),
+   Haier India official page for 65P7 Pro. Specs only as named on the brands' own product pages.
+   Plan swap: Haier H65S80GUX -> Haier 65P7 Pro (no verifiable official photo); H55M80FUX dropped (official photo has
+   printed feature badges on the screen that could not be removed cleanly), so 3 TVs instead of 4. */
+const T='../assets/products/tv/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const tv=(src)=>`<div class="plate tvplate"><img src="${src}"></div>`;
+const prod=(n,brand,name,img,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 3 · ${brand}</div>
+  <div class="disp" style="font-size:70px;margin-top:16px;margin-bottom:34px">${name}</div>
+  ${tv(img)}
+  <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+  <div class="mrpline"><div class="m"><small>MRP</small>₹${mrp}</div><div class="b">DM us for bulk rates</div></div>
+ </div>`});
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Televisions · 3 picks</div>
+  <div class="disp" style="font-size:104px;margin-top:24px">The big-screen<br><i>thank-you.</i></div>
+  <div class="body" style="margin-top:24px;max-width:820px">For long-service awards and milestone gifts the whole family uses every evening.</div>
+  <div style="margin-top:44px">${tv(T+'sony-x90l.png')}</div>
+  <div class="eyebrow" style="margin-top:38px;display:flex;gap:12px;align-items:center;color:#0E5C43">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Sony','Sony Bravia 55" <i>X90L 4K TV</i>',T+'sony-x90l.png',['BRAVIA XR','4K HDR','Full Array LED'],'1,49,990'),
+prod(2,'LG','LG 55" OLED evo <i>C3 4K Smart TV</i>',T+'lg-c3.png',['Self-lit OLED','α9 AI Processor Gen6','4K'],'1,29,990'),
+prod(3,'Haier','Haier 65" P7 Pro <i>4K Google TV</i>',T+'haier-65p7pro.png',['H-QLED','Google TV with Gemini','Dolby Vision &amp; Atmos'],'1,09,990'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning long-service awards?</div>
+  <div class="disp" style="font-size:100px;margin-top:24px">Milestone awards,<br><i>sorted.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px">New post · Televisions</div>
+  <div class="disp" style="font-size:88px;margin-top:22px">Big-screen gifts<br><i>for milestone awards.</i></div>
+  <div class="plate tvplate" style="margin-top:40px;width:860px;height:420px"><img src="${T+'sony-x90l.png'}" style="width:600px"></div>
+  <div class="body" style="margin-top:30px;font-size:34px">Sony · LG · Haier<br>Swipe the new post for all 3</div>
+  <div class="ctaem" style="margin-top:34px;font-size:32px;padding:22px 46px">DM "GIFT" for bulk rates</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Gurmukhi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.gur{font-family:'Noto Serif Gurmukhi',serif;font-weight:700;color:var(--golds)}
+.light .gur{color:#9a7a14}
+.ornate{padding:16px;border-radius:14px;background:linear-gradient(135deg,#f3dc96,#C9A227 45%,#8a6a12 70%,#e9cf7e);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.ornate .in2{padding:8px;border-radius:8px;background:#0A3F2E}
+.ornate img{display:block;border-radius:4px;width:100%;height:100%;object-fit:cover}
+.arch{border-radius:300px 300px 18px 18px;overflow:hidden}
+.onkar{font-family:'Noto Serif Gurmukhi',serif;font-weight:700}
+.principles{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.foot2{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:22px;z-index:7;font-size:20px}
+.dark .foot2{color:rgba(251,247,239,.75)} .light .foot2{color:rgba(28,43,38,.7)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* Gurpurab wish post, 24 Nov 2026. Images: public-domain historical paintings from Wikimedia Commons
+   (see assets/gurpurab-pd/SOURCES.md). Greeting only: no products, prices, offers or sales call to action. */
+const {sparkles,logo,C}=studio, A='../assets/gurpurab-pd/';
+const q=new URLSearchParams(location.search), o=q.get('o')||'A', k=q.get('k')||'feed';
+const H=k==='story'?1920:1350, S=k==='story';
+const pr=`<div class="principles" style="font-size:${S?24:21}px">${['Kirat Karo · work honestly','Naam Japo · remember the One','Vand Chhako · share'].map(x=>`<span class="pill" style="font-size:inherit">${x}</span>`).join('')}</div>`;
+const foot=(b)=>`<div class="foot2" style="bottom:${b}px">${logo(S?50:44)}<span style="opacity:.5">|</span><span>${C.web}</span><span style="opacity:.5">|</span><span>WhatsApp ${C.wa}</span></div>`;
+const greet=(sz)=>`<div class="gur" style="font-size:${sz}px;line-height:1.35">ਗੁਰਪੁਰਬ ਦੀਆਂ ਲੱਖ-ਲੱਖ ਵਧਾਈਆਂ</div>`;
+const V={
+A:{theme:'light',html:()=>`
+  <div class="in center" style="left:70px;right:70px;top:${S?250:92}px">
+   <div class="onkar emtxt" style="font-size:${S?64:50}px;line-height:1">ੴ</div>
+   <div style="margin-top:${S?22:12}px">${greet(S?52:42)}</div>
+  </div>
+  <div class="in" style="left:${S?90:150}px;right:${S?90:150}px;top:${S?480:270}px;height:${S?640:570}px"><div class="ornate" style="height:100%"><div class="in2" style="height:100%"><img src="${A}pd1.jpg" style="object-position:50% 60%"></div></div></div>
+  <div class="in center" style="left:60px;right:60px;top:${S?1180:875}px">
+   <div class="disp emtxt" style="font-size:${S?92:78}px">Happy <i>Guru Nanak Jayanti</i></div>
+   <div class="body" style="margin-top:${S?20:12}px;font-size:${S?32:27}px">May Guru Nanak Dev Ji's light fill your home, your work and your heart.</div>
+   <div style="margin-top:${S?34:24}px">${pr}</div>
+  </div>
+  ${foot(S?260:62)}`},
+B:{theme:'dark',html:()=>`${sparkles(S?110:80,1080,S?1200:800,0,3)}<div class="glow" style="top:${S?520:330}px;width:${S?1000:900}px;height:${S?1000:900}px"></div>
+  <div class="in center" style="left:60px;right:60px;top:${S?240:84}px">
+   ${greet(S?56:44)}
+   <div class="eyebrow" style="margin-top:12px;font-size:${S?22:19}px">Guru Nanak Jayanti · Prakash Purab</div>
+  </div>
+  <div class="in" style="left:${S?207:250}px;width:${S?666:580}px;top:${S?450:250}px;height:${S?900:740}px"><div class="ornate" style="height:100%"><div class="in2" style="height:100%"><img src="${A}pd2.jpg" style="object-position:50% 45%"></div></div></div>
+  <div class="in center" style="left:60px;right:60px;top:${S?1400:1030}px">
+   <div class="disp" style="font-size:${S?84:70}px">Happy <i class="goldtxt">Gurpurab</i></div>
+   <div class="body" style="margin-top:${S?16:10}px;font-size:${S?30:25}px">Wishing you light, peace and chardi kala.</div>
+  </div>
+  ${S?'':foot(56)}${S?`<div class="foot2" style="bottom:260px">${logo(46)}<span style="opacity:.5">|</span><span>${C.web}</span><span style="opacity:.5">|</span><span>WhatsApp ${C.wa}</span></div>`:''}`},
+C:{theme:'dark',html:()=>`${sparkles(S?100:70,1080,S?1100:700,0,5)}<div class="glow" style="top:${S?300:150}px;width:900px;height:900px"></div>
+  <div class="in center" style="left:60px;right:60px;top:${S?230:84}px">
+   <div class="onkar goldtxt" style="font-size:${S?70:54}px;line-height:1.1">ੴ</div>
+  </div>
+  <div class="in" style="left:${S?240:300}px;width:${S?600:480}px;top:${S?360:180}px;height:${S?720:560}px"><div class="ornate arch" style="height:100%;padding:14px"><div class="in2 arch" style="height:100%"><img class="arch" src="${A}pd3.jpg" style="object-position:55% 35%"></div></div></div>
+  <div class="in center" style="left:60px;right:60px;top:${S?1150:790}px">
+   ${greet(S?52:42)}
+   <div class="disp" style="font-size:${S?88:72}px;margin-top:${S?14:8}px">Happy <i class="goldtxt">Guru Nanak Jayanti</i></div>
+   <div class="body" style="margin-top:${S?18:12}px;font-size:${S?30:25}px">Work honestly. Remember the One. Share with all.</div>
+   <div class="rule" style="justify-content:center;margin-top:${S?26:18}px;font-size:22px"><i></i>✦<i></i></div>
+  </div>
+  ${foot(S?300:58)}`}
+};
+const v=V[o];
+document.getElementById('root').innerHTML=`<div class="cv grain ${v.theme}" style="height:${H}px"><div class="frame"></div>${v.html()}</div>`;
+</script></body></html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.dplate{width:900px;height:560px;display:flex;align-items:center;justify-content:center}
+.dplate img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.grid4 .plate img{mix-blend-mode:multiply}
+.specs{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.specs .pill{font-size:23px;padding:10px 20px}
+.mrpline{display:flex;align-items:baseline;justify-content:space-between;margin-top:32px;padding-top:24px;border-top:1px solid var(--ln);width:100%}
+.mrpline .m{font-family:'Fraunces',serif;font-weight:700;font-size:56px;color:var(--t1);letter-spacing:-.02em}
+.mrpline .m small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.mrpline .b{font-size:26px;font-weight:600;color:var(--accb)}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:900px;margin-top:40px}
+.grid4 .plate{height:300px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 28 Nov 2026 Dinner sets, Look B, GREEN tone (28 Nov is the green anchor of the ivory, ivory, green cycle).
+   Products and MRPs: products-extended.json NE-14254 (Larah Kohinoor 61-pc, ₹10,075), NE-00064 (Luminarc Marble White, ₹8,195),
+   NE-00060 (Luminarc Ingmar Blue, ₹7,495), NE-00861 (La Opala Diva Sovrana 62-pc, ₹7,195; piece list from its desc field).
+   Photos opened and checked: each matches its product; whitespace cropped; no printed text. Larah photo is 830 px, shown at or below native size.
+   No extra specs invented: Luminarc sets have no piece count in the source data, so none is shown. */
+const P='../assets/products/dinner/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const plate=(src,st='')=>`<div class="plate dplate" style="${st}"><img src="${src}"></div>`;
+const prod=(n,brand,name,img,specs,mrp,ist='')=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 4 · ${brand}</div>
+  <div class="disp" style="font-size:68px;margin-top:16px;margin-bottom:30px">${name}</div>
+  ${plate(img,ist)}
+  <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+  <div class="mrpline"><div class="m"><small>MRP</small>₹${mrp}</div><div class="b">DM us for bulk rates</div></div>
+ </div>`});
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Dinner sets · 4 picks</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">Set the table<br><i>for the new year.</i></div>
+  <div class="body" style="margin-top:22px;max-width:820px">A year-end gift the whole family uses, every single day.</div>
+  <div style="margin-top:40px">${plate(P+'larah-kohinoor.jpg','height:520px;width:830px')}</div>
+  <div class="eyebrow" style="margin-top:34px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Larah','Larah Kohinoor <i>61-piece dinner set</i>',P+'larah-kohinoor.jpg',['61 pieces','Opalware'],'10,075','width:830px'),
+prod(2,'Luminarc','Luminarc <i>Marble White dinner set</i>',P+'luminarc-marble-white-crop.jpg',['Marble-look finish','Plates &amp; bowls'],'8,195'),
+prod(3,'Luminarc','Luminarc <i>Ingmar Blue dinner set</i>',P+'luminarc-ingmar-blue-crop.jpg',['Speckled blue finish'],'7,495'),
+prod(4,'La Opala','La Opala Diva Sovrana <i>62-piece dinner set</i>',P+'laopala-diva-sovrana-crop.jpg',['8 full + 8 quarter plates','24 bowls','8 cups &amp; saucers','2 platters','2 casseroles with lids'],'7,195'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning year-end gifts?</div>
+  <div class="disp" style="font-size:98px;margin-top:24px">One gift,<br><i>the whole family.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px;margin-top:40px">New post · Dinner sets</div>
+  <div class="disp" style="font-size:84px;margin-top:22px">Dinner sets your team<br><i>will use every day.</i></div>
+  <div class="grid4">
+   <div class="plate"><img src="${P}larah-kohinoor.jpg"></div>
+   <div class="plate"><img src="${P}luminarc-marble-white-crop.jpg"></div>
+   <div class="plate"><img src="${P}luminarc-ingmar-blue-crop.jpg"></div>
+   <div class="plate"><img src="${P}laopala-diva-sovrana-crop.jpg"></div>
+  </div>
+  <div class="body" style="margin-top:30px;font-size:34px">Larah · Luminarc · La Opala<br>Swipe the new post for all 4</div>
+  <div class="ctaem" style="margin-top:34px;font-size:32px;padding:22px 46px">DM "GIFT" for bulk rates</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

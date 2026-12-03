@@ -1,0 +1,146 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+</head><body><div id="root"></div>
+<script>
+/* PRODUCT DEEP-DIVE: WiWU Phantom Face Recognition Lock Pouch
+   Facts source: src/catalog.json entry "wiwu-phantom-face-recognition-lock-pouch" (desc, features, specs, price 6999, mrp 12999).
+   Images: public/images/products/wiwu-phantom/*.jpg (606x606, shown at or below native size). */
+const {sparkles,inr,off}=studio, I='../assets/products/wiwu-phantom/';
+const PR={price:6999,mrp:12999};
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const eye=(t)=>`<div class="eyebrow">${t}</div>`;
+const priceBlock=(sz=96)=>`<div style="display:flex;align-items:baseline;gap:22px;justify-content:center">
+  <span class="price goldtxt" style="font-size:${sz}px">${inr(PR.price)}</span>
+  <span class="mrp" style="font-size:${sz*.36}px">MRP ${inr(PR.mrp)}</span>
+  <span class="badge" style="font-size:${sz*.26}px">${off(PR.price,PR.mrp)}% off</span></div>`;
+window.DEF={
+slides:[
+{theme:'dark',html:`${sparkles(60,1080,500)}<div class="glow" style="top:330px;width:900px;height:900px"></div>
+ <div class="in center" style="left:70px;right:70px;top:120px">
+  ${eye('Product deep-dive · Executive gift')}
+  <div class="disp" style="font-size:96px;margin-top:26px">The pouch that opens<br><i class="goldtxt">only for your face.</i></div>
+ </div>
+ <div class="in" style="left:270px;top:500px;width:540px;height:540px"><div class="card cover" style="width:100%;height:100%"><img src="${I}profile.jpg"></div></div>
+ <div class="in center" style="left:0;right:0;top:1078px"><div class="body" style="font-size:28px">WiWU Phantom Face Recognition Lock Pouch</div></div>
+ <div class="swipe" style="top:1140px">Swipe ${arrow}</div>`},
+{theme:'light',html:`<div class="mid">
+  ${eye('How it works')}
+  <div class="disp emtxt" style="font-size:78px;margin-top:18px">Press. Look.<br><i>Unlocked.</i></div>
+  <div style="display:flex;gap:44px;align-items:center;margin-top:46px">
+   <div class="card cover" style="flex:none;width:430px;height:430px"><img src="${I}face-scan.jpg"></div>
+   <ul class="list" style="gap:30px">
+    <li><span class="dot">1</span><span>A <b>short press</b> wakes the camera on the lock.</span></li>
+    <li><span class="dot">2</span><span>Hold it <b>30–50 cm</b> from your face to scan.</span></li>
+    <li><span class="dot">3</span><span>It opens <b>only for a registered face.</b></span></li>
+   </ul>
+  </div>
+  <div class="body" style="margin-top:40px;font-size:27px">Built into the zip itself, so passports, cash, cards and documents stay locked on the go.</div>
+ </div>`},
+{theme:'light',html:`<div class="mid">
+  ${eye('Key features')}
+  <div class="disp emtxt" style="font-size:78px;margin-top:18px">Smart lock.<br><i>Simple to live with.</i></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px">
+   <div class="tile"><h4>Multiple faces</h4><p>Register more than one face to share access with family or a colleague.</p></div>
+   <div class="tile"><h4>Status light</h4><p>Blue to enrol, white to scan, green for success, red for failure.</p></div>
+   <div class="tile"><h4>Auto sleep</h4><p>Goes to sleep after a failed attempt to deter tampering.</p></div>
+   <div class="tile"><h4>UKEY backup</h4><p>Emergency key for backup access and factory reset.</p></div>
+  </div>
+  <div class="tile" style="margin-top:22px;display:flex;gap:26px;align-items:center;padding:20px 24px">
+   <div class="card cover" style="flex:none;width:150px;height:150px;box-shadow:none"><img src="${I}unlock.jpg"></div>
+   <div><h4>Premium finish</h4><p>Pebble-grain leather with a sturdy metal zip lock.</p></div>
+  </div>
+ </div>`},
+{theme:'dark',html:`${sparkles(40,1080,300,0,4)}<div class="mid">
+  ${eye('Specs')}
+  <div class="disp" style="font-size:78px;margin-top:18px">The details,<br><i class="goldtxt">at a glance.</i></div>
+  <div style="display:flex;gap:40px;align-items:flex-start;margin-top:44px">
+   <table class="spec" style="flex:1">
+    <tr><td>Brand</td><td>WiWU</td></tr>
+    <tr><td>Model</td><td>Phantom Face Recognition Lock Pouch</td></tr>
+    <tr><td>Unlock</td><td>Face recognition</td></tr>
+    <tr><td>Scan distance</td><td>30–50 cm</td></tr>
+    <tr><td>Multiple users</td><td>Yes</td></tr>
+    <tr><td>Backup access</td><td>UKEY emergency key</td></tr>
+    <tr><td>Colour</td><td>Black</td></tr>
+   </table>
+   <div class="card cover" style="flex:none;width:300px;height:300px;margin-top:10px"><img src="${I}ukey.jpg"></div>
+  </div>
+ </div>`},
+{theme:'light',html:`<div class="mid">
+  ${eye('Uses &amp; who it suits')}
+  <div class="disp emtxt" style="font-size:78px;margin-top:18px">For people who<br><i>carry what matters.</i></div>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px">
+   ${['Passports','Cash','Cards','Documents','Valuables on the go'].map(x=>`<span class="pill">${x}</span>`).join('')}
+  </div>
+  <ul class="list big" style="margin-top:46px;gap:28px">
+   <li><span class="dot">✓</span><span><b>Frequent flyers</b> who keep passports and cash in one place.</span></li>
+   <li><span class="dot">✓</span><span><b>Leadership teams</b> and senior client relationships.</span></li>
+   <li><span class="dot">✓</span><span><b>Sales and field leaders</b> who live out of a bag.</span></li>
+   <li><span class="dot">✓</span><span><b>Anyone carrying papers</b> they can't afford to lose.</span></li>
+  </ul>
+ </div>`},
+{theme:'dark',html:`${sparkles(50,1080,400,0,6)}<div class="mid">
+  ${eye('Why it makes a great corporate gift')}
+  <div class="disp" style="font-size:78px;margin-top:18px">A gift they'll<br><i class="goldtxt">show off.</i></div>
+  <ul class="list big" style="margin-top:44px;gap:28px">
+   <li><span class="dot">1</span><span><b>A wow moment</b> at handover: it unlocks with a face scan.</span></li>
+   <li><span class="dot">2</span><span><b>Used every day,</b> not left in a drawer.</span></li>
+   <li><span class="dot">3</span><span><b>Classic black leather</b> that suits any role or age.</span></li>
+  </ul>
+  <div class="tile" style="margin-top:44px;text-align:center;padding:30px">${priceBlock(84)}<p style="margin-top:12px">Bulk quantities? Ask us for a quote.</p></div>
+ </div>`},
+{theme:'dark',html:`${sparkles(70,1080,700,0,8)}<div class="glow" style="top:200px;width:860px;height:860px"></div>
+ <div class="mid center" style="left:80px;right:80px">
+  ${eye('Gifting your leadership team?')}
+  <div class="disp" style="font-size:96px;margin-top:26px">Make it one they<br><i class="goldtxt">won't forget.</i></div>
+  <div class="card cover" style="width:330px;height:330px;margin-top:44px"><img src="${I}profile.jpg"></div>
+  <div class="body" style="margin-top:36px">Tell us how many and your delivery date.<br>We'll send a quote within 24 hours.</div>
+  <div class="cta" style="margin-top:36px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+reel:{scenes:[
+ {d:3.2,theme:'dark',html:`${sparkles(80,1080,900,0,2)}<div class="glow" style="top:560px;width:1000px;height:1000px"></div>
+  <div class="in center" style="left:70px;right:70px;top:230px">
+   ${eye('Executive gift idea')}
+   <div class="disp" style="font-size:104px;margin-top:26px">This pouch opens<br><i class="goldtxt">only for your face.</i></div>
+  </div>
+  <div class="in" style="left:240px;top:720px;width:600px;height:600px" data-in="0.15" data-a="zoom"><div class="card cover" style="width:100%;height:100%"><img class="kb" data-kb="in" src="${I}profile.jpg"></div></div>`},
+ {d:3.8,theme:'light',html:`<div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('How it works')}</div>
+   <div class="disp emtxt" style="font-size:100px;margin-top:22px" data-in="0.1" data-a="up">Press. Look.<br><i>Unlocked.</i></div>
+  </div>
+  <div class="in" style="left:240px;top:640px;width:600px;height:600px" data-in="0.3" data-a="zoom"><div class="card cover" style="width:100%;height:100%"><img class="kb" data-kb="out" src="${I}face-scan.jpg"></div></div>
+  <div class="in center" style="left:0;right:0;top:1290px" data-in="0.9" data-a="up"><span class="ctaem" style="font-size:32px">Scans from 30–50 cm</span></div>`},
+ {d:4.2,theme:'dark',html:`${sparkles(60,1080,700,0,5)}<div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('Key features')}</div>
+   <div class="disp" style="font-size:92px;margin-top:22px" data-in="0.1" data-a="up">Smart lock.<br><i class="goldtxt">Simple to use.</i></div>
+  </div>
+  <div class="in" style="left:110px;right:110px;top:610px;display:flex;flex-direction:column;gap:22px">
+   ${[['Register multiple faces','share access with family or a colleague'],['Colour-coded status light','blue · white · green · red'],['Auto sleep','after a failed attempt'],['UKEY emergency key','for backup access and reset']].map(([h,p],i)=>`<div class="tile" data-in="${0.45+i*0.45}" data-a="left" style="padding:26px 32px"><h4 style="font-size:38px">${h}</h4><p style="font-size:27px">${p}</p></div>`).join('')}
+  </div>`},
+ {d:3.4,theme:'light',html:`<div class="in center" style="left:70px;right:70px;top:230px">
+   <div data-in="0" data-a="up">${eye('Built to last')}</div>
+   <div class="disp emtxt" style="font-size:96px;margin-top:22px" data-in="0.1" data-a="up">Pebble-grain leather.<br><i>Metal zip lock.</i></div>
+  </div>
+  <div class="in" style="left:240px;top:700px;width:600px;height:600px" data-in="0.3" data-a="zoom"><div class="card cover" style="width:100%;height:100%"><img class="kb" data-kb="left" src="${I}unlock.jpg"></div></div>`},
+ {d:3.4,theme:'dark',html:`${sparkles(60,1080,800,0,7)}<div class="glow" style="top:500px;width:900px;height:900px"></div>
+  <div class="in center" style="left:70px;right:70px;top:300px">
+   <div data-in="0" data-a="up">${eye('WiWU Phantom Lock Pouch')}</div>
+   <div class="disp" style="font-size:96px;margin-top:22px" data-in="0.1" data-a="up">For leaders who<br><i class="goldtxt">carry what matters.</i></div>
+   <div style="margin-top:80px" data-in="0.5" data-a="pop">${priceBlock(120)}</div>
+   <div class="body" style="margin-top:40px;font-size:34px" data-in="0.9" data-a="up">Passports · cash · cards · documents</div>
+  </div>`},
+ {d:3.6,theme:'dark',html:`${sparkles(90,1080,1100,0,9)}<div class="glow" style="top:420px;width:980px;height:980px"></div>
+  <div class="in center" style="left:70px;right:70px;top:300px">
+   <div data-in="0" data-a="up">${eye('Bulk corporate orders')}</div>
+   <div class="disp" style="font-size:104px;margin-top:26px" data-in="0.1" data-a="up">Gift it to<br><i class="goldtxt">your top team.</i></div>
+   <div class="body" style="margin-top:44px;font-size:36px" data-in="0.4" data-a="up">Quote within 24 hours. Pan-India delivery.<br>GST invoice.</div>
+   <div class="cta" style="margin-top:60px;font-size:38px" data-in="0.7" data-a="pop">DM "GIFT"</div>
+   <div class="body" style="margin-top:30px;font-size:34px" data-in="0.9" data-a="up">or WhatsApp +91 91155 13330</div>
+  </div>`}
+]}
+};
+studio.mount();
+</script></body></html>

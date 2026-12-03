@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+</head><body><div id="root"></div>
+<script>
+/* Sunday light post: comment poll. No products, prices or claims. */
+const {sparkles}=studio;
+const O=[['A','A tech gadget'],['B','A festive hamper'],['C','A gold or silver coin'],['D','A gift voucher']];
+const opts=(sz,gap)=>`<div style="display:flex;flex-direction:column;gap:${gap}px;width:100%">${O.map(([k,t])=>`<div class="tile" style="display:flex;align-items:center;gap:28px;padding:24px 30px"><span class="price goldtxt" style="font-size:${sz*1.6}px;width:${sz*1.5}px;text-align:center">${k}</span><span style="font-size:${sz}px;font-weight:600">${t}</span></div>`).join('')}</div>`;
+window.DEF={
+slides:[{theme:'dark',html:`${sparkles(70,1080,700)}<div class="glow" style="top:120px;width:900px;height:900px"></div>
+ <div class="mid center" style="left:90px;right:90px">
+  <div class="eyebrow">Sunday question</div>
+  <div class="disp" style="font-size:92px;margin-top:26px">The best gift you ever<br>got <i class="goldtxt">from office?</i></div>
+  <div style="margin-top:50px;width:100%">${opts(38,18)}</div>
+  <div class="body" style="margin-top:40px">Comment A, B, C or D. Tell us the story too!</div>
+ </div>`}],
+story:{theme:'dark',html:`${sparkles(100,1080,1100,0,9)}<div class="glow" style="top:300px;width:980px;height:980px"></div>
+ <div class="smid" style="left:80px;right:80px">
+  <div class="eyebrow" style="font-size:24px">Sunday question</div>
+  <div class="disp" style="font-size:110px;margin-top:30px">Best gift you<br>ever got<br><i class="goldtxt">from office?</i></div>
+  <div style="margin-top:60px;width:100%">${opts(46,26)}</div>
+  <div class="cta" style="margin-top:56px">Reply with A, B, C or D</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

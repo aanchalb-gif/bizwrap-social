@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.trio{display:flex;gap:26px;width:100%;margin-top:30px}
+.trio .it{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.trio .nm{font-family:'Fraunces',serif;font-weight:600;font-size:28px;line-height:1.12;color:var(--t1);margin-top:18px;min-height:76px}
+.trio .sp{font-size:21px;color:var(--t2);margin-top:8px;line-height:1.35}
+.trio .mr{font-family:'Fraunces',serif;font-weight:700;font-size:40px;color:var(--t1);margin-top:14px}
+.trio .mr small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:19px;letter-spacing:.12em;color:var(--acc);margin-right:8px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 3 Dec 2026 (Thu) slot C 20:00 evening budget pick, Look B, IVORY tone. Category: insulated bottles & mugs (schedule row 3 Dec).
+   Products + MRPs from data/products-extended.json / top-500, none used before, none reserved for 18-31 Dec:
+   NE-12791 Hydra Klassic Super Insulated Mug 540 ml, MRP 1,195 (desc: double wall vacuum insulated SS-304, leak proof lid)
+   NE-12768 Hydra Cruise Vacuum Insulated Bottle 900 ml, MRP 1,495 (desc: double wall vacuum insulated SS-304, leak proof lid)
+   NE-11992 Lifelong Double Walled Vacuum Insulated Tumbler 900 ml (Glacier), MRP 1,999 (lifelongindiaonline.com regular price 1,999; lid + straw)
+   Hydra is Borosil's own range (myborosil.com sells it); the photos carry the Borosil mark, so names read "Borosil Hydra".
+   Photos shown below native size (Cruise 331x885, Klassic 769x888, Lifelong 349x968 => <= 442 CSS px tall). */
+const P='../assets/products/desk-drinkware/';
+const items=[
+ ['hydra-klassic-540-crop.jpg','Borosil Hydra <i>Klassic</i> insulated mug','540 ml · double-wall vacuum · leak-proof lid','1,195',380],
+ ['hydra-cruise-900-crop.jpg','Borosil Hydra <i>Cruise</i> insulated bottle','900 ml · double-wall vacuum · leak-proof lid','1,495',420],
+ ['lifelong-tumbler-900.jpg','Lifelong insulated <i>tumbler</i>','900 ml · double-walled vacuum · lid + straw','1,999',420]];
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Save this · Budget picks</div>
+  <div class="disp" style="font-size:72px;margin-top:14px">3 insulated gifts<br><i>under ₹2,000.</i></div>
+  <div class="body" style="margin-top:16px">Hot chai at 4 pm. Cold water on the commute. Used every day.</div>
+  <div class="trio">${items.map(([img,n,s,m,h])=>`<div class="it">
+    <div class="fplate" style="width:100%;height:380px;padding:20px"><img src="${P}${img}" style="max-height:340px"></div>
+    <div class="nm">${n}</div><div class="sp">${s}</div><div class="mr"><small>MRP</small>₹${m}</div></div>`).join('')}
+  </div>
+ </div>`},
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:66px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:72px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:40px;gap:24px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul>
+  <div class="ctaem" style="margin-top:44px;align-self:flex-start;background:#C9A227;color:#0A3F2E">DM "GIFT" for bulk rates</div></div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Budget picks</div>
+  <div class="disp" style="font-size:72px;margin-top:14px">3 insulated gifts<br><i>under ₹2,000.</i></div>
+  <div style="display:flex;gap:18px;margin-top:30px">${items.map(([img,n,s,m])=>`<div style="display:flex;flex-direction:column;align-items:center;width:270px">
+    <div class="fplate" style="width:270px;height:440px;padding:18px"><img src="${P}${img}"></div>
+    <div class="body" style="font-size:24px;margin-top:14px">MRP ₹${m}</div></div>`).join('')}</div>
+  <div class="body" style="font-size:28px;margin-top:18px">Borosil Hydra mug &amp; bottle · Lifelong tumbler</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

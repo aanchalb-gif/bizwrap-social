@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.plate2{background:#fff;border-radius:26px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.plate2 img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.specs{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.specs .pill{font-size:24px;padding:10px 20px}
+.mrpline{display:flex;align-items:baseline;justify-content:space-between;margin-top:34px;padding-top:22px;border-top:1px solid var(--ln);width:100%}
+.mrpline .m{font-family:'Fraunces',serif;font-weight:700;font-size:56px;color:var(--t1);letter-spacing:-.02em}
+.mrpline .m small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.mrpline .b{font-size:26px;font-weight:600;color:var(--accb)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 2 Dec 2026 (Wed) slot C 20:00 evening post (added same day on owner request), Look B, IVORY tone.
+   Category: desk accessories (Corporate Gifting Accessories). Products + MRPs from data/products-extended.json:
+   NE-01657 DailyObjects Mesa Monitor Stand MRP 4,499 (desc: "Powder Coated Aluminium")
+   NE-01658 DailyObjects Bar Desk Organiser Three Modules MRP 3,999.
+   Photos: images.dailyobjects.com (official), flattened on white. */
+const P='../assets/products/desk-upgrades/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(n,name,img,pst,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 2 · DailyObjects</div>
+  <div class="disp" style="font-size:66px;margin-top:16px;margin-bottom:30px">${name}</div>
+  <div class="plate2" style="${pst}"><img src="${P}${img}"></div>
+  <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+  <div class="mrpline"><div class="m"><small>MRP</small>₹${mrp}</div><div class="b">DM us for bulk rates</div></div>
+ </div>`});
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Save this · Desk gifts</div>
+  <div class="disp" style="font-size:104px;margin-top:22px">Desk upgrades<br><i>they'll use daily.</i></div>
+  <div class="body" style="margin-top:22px;max-width:840px">Two gifts that live on the desk, not in a drawer.</div>
+  <div style="display:flex;gap:22px;margin-top:40px">
+   <div class="plate2" style="width:420px;height:420px;padding:36px"><img src="${P}mesa-monitor-stand-w.jpg"></div>
+   <div class="plate2" style="width:420px;height:420px;padding:30px"><img src="${P}bar-desk-organiser-w.jpg"></div>
+  </div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Mesa <i>Monitor Stand</i>','mesa-monitor-stand-w.jpg','width:940px;height:560px;padding:40px',['Powder-coated aluminium','Monitor stand'],'4,499'),
+prod(2,'Bar <i>Desk Organiser</i>','bar-desk-organiser-w.jpg','width:940px;height:560px;padding:30px',['Three modules','Desk organiser'],'3,999'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:64px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:72px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:40px;gap:24px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul>
+  <div class="ctaem" style="margin-top:44px;align-self:flex-start;background:#C9A227;color:#0A3F2E">DM "GIFT" for bulk rates</div></div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Desk gifts</div>
+  <div class="disp" style="font-size:68px;margin-top:14px">Desk upgrades<br><i>they'll use daily.</i></div>
+  <div style="display:flex;flex-direction:column;gap:14px;margin-top:24px;align-items:center">
+   <div class="plate2" style="width:640px;height:300px;padding:24px"><img src="${P}mesa-monitor-stand-w.jpg"></div>
+   <div class="body" style="font-size:28px"><b style="color:var(--t1)">Mesa Monitor Stand</b> · MRP ₹4,499</div>
+   <div class="plate2" style="width:640px;height:210px;padding:20px"><img src="${P}bar-desk-organiser-w.jpg"></div>
+   <div class="body" style="font-size:28px"><b style="color:var(--t1)">Bar Desk Organiser</b> · MRP ₹3,999</div>
+  </div>
+  <div class="ctaem" style="margin-top:22px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

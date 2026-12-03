@@ -1,0 +1,92 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+/* Designed BizWrap voucher card (no third-party logos; catalogue photos show a Myntra card, so not used) */
+.vcard{width:860px;height:520px;border-radius:34px;position:relative;overflow:hidden;
+ background:linear-gradient(135deg,#0E5C43 0%,#0A3F2E 100%);border:3px solid #C9A227;
+ box-shadow:0 40px 80px -40px rgba(10,63,46,.55);color:#FBF7EF;text-align:left;padding:54px 60px;
+ display:flex;flex-direction:column;justify-content:space-between}
+.vcard:before{content:"";position:absolute;right:150px;top:0;bottom:0;width:26px;background:#C9A227;opacity:.9}
+.vcard .vt{position:relative;z-index:2;font:600 22px 'Plus Jakarta Sans',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#E4C97A}
+.vcard .vb{position:relative;z-index:2;font:700 64px/1.08 'Fraunces',serif;letter-spacing:-.01em;margin-top:14px;max-width:560px;display:flex;flex-wrap:wrap;column-gap:30px}
+.vcard .vb.sm{font-size:48px;row-gap:4px}
+.vcard .vv{position:relative;z-index:2;font:700 92px/1 'Fraunces',serif;color:#FBF7EF;align-self:flex-start;margin-top:auto}
+.vcard .vv small{font:600 24px 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em;color:#E4C97A;margin-right:14px}
+.vcard .bw{position:absolute;right:46px;bottom:40px;z-index:2;font:600 20px 'Plus Jakarta Sans',sans-serif;letter-spacing:.18em;color:#E4C97A;text-transform:uppercase;background:linear-gradient(135deg,#0E5C43,#0A3F2E);padding:8px 0 8px 14px}
+.specs{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.specs .pill{font-size:24px;padding:10px 20px}
+.mrpline{display:flex;align-items:baseline;justify-content:space-between;margin-top:34px;padding-top:22px;border-top:1px solid var(--ln);width:100%}
+.mrpline .m{font-family:'Fraunces',serif;font-weight:700;font-size:56px;color:var(--t1);letter-spacing:-.02em}
+.mrpline .m small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.mrpline .b{font-size:26px;font-weight:600;color:var(--accb)}
+.when{display:grid;gap:26px;margin-top:46px;width:100%}
+.when .w1{display:flex;gap:28px;align-items:flex-start;padding:30px 34px;border:1px solid var(--ln);border-radius:24px;background:rgba(255,255,255,.55)}
+.when .n{font:700 54px/1 'Fraunces',serif;color:var(--acc);min-width:70px}
+.when .h{font:700 34px/1.2 'Fraunces',serif;color:var(--t1)}
+.when .s{font-size:25px;color:var(--t2);margin-top:8px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 2 Dec 2026 (Wed) Gift vouchers, Look B, IVORY tone (4 days after the 28 Nov anchor, not divisible by 3).
+   Products and values from src/catalog.json (plan file 2 Dec):
+   gv001 Amazon gift voucher ₹500 "Valid on Amazon.in, Instantly Delivered"
+   gv003 Flipkart gift voucher ₹2,000 "No Expiry"
+   gv002 Multi-brand voucher ₹1,000 "Amazon · Flipkart · Myntra · Nykaa"
+   gv004 Corporate gift voucher ₹5,000 "Amazon · Flipkart · Croma · Nykaa · Swiggy"
+   Catalogue photos all show a Myntra e-gift card, so each voucher is a designed BizWrap card (brand names as text only). */
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const card=(tag,brand,val,st='')=>{const b=brand.split(' · ');return `<div class="vcard" style="${st}"><div><div class="vt">${tag}</div><div class="vb${b.length>1?' sm':''}">${b.map(x=>`<span>${x}</span>`).join('')}</div></div><div class="vv"><small>VALUE</small>₹${val}</div><div class="bw">BizWrap India</div></div>`};
+const prod=(n,eyebrow,name,c,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 4 · ${eyebrow}</div>
+  <div class="disp" style="font-size:66px;margin-top:16px;margin-bottom:34px">${name}</div>
+  ${c}
+  <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+  <div class="mrpline"><div class="m"><small>MRP</small>₹${mrp}</div><div class="b">DM us for bulk rates</div></div>
+ </div>`});
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gift vouchers · 4 options</div>
+  <div class="disp" style="font-size:118px;margin-top:22px">Let them<br><i>choose.</i></div>
+  <div class="body" style="margin-top:22px;max-width:840px">One gift that fits every person on the list, in every city.</div>
+  <div style="margin-top:44px">${card('Gift voucher','Amazon · Flipkart · Myntra · Nykaa','1,000','width:800px;height:480px')}</div>
+  <div class="eyebrow" style="margin-top:36px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Amazon','Amazon <i>gift voucher</i>',card('Gift voucher','Amazon','500'),['Valid on Amazon.in','Delivered instantly'],'500'),
+prod(2,'Flipkart','Flipkart <i>gift voucher</i>',card('Gift voucher','Flipkart','2,000'),['No expiry'],'2,000'),
+prod(3,'Multi-brand','Multi-brand <i>voucher</i>',card('Multi-brand voucher','Amazon · Flipkart · Myntra · Nykaa','1,000'),['Amazon','Flipkart','Myntra','Nykaa'],'1,000'),
+prod(4,'Corporate','Corporate <i>gift voucher</i>',card('Corporate voucher','Amazon · Flipkart · Croma · Nykaa · Swiggy','5,000'),['Amazon','Flipkart','Croma','Nykaa','Swiggy'],'5,000'),
+{html:`<div class="bmid">
+  <div class="eyebrow">When vouchers work best</div>
+  <div class="disp" style="font-size:80px;margin-top:18px">Can't pick for<br><i>everyone? Don't.</i></div>
+  <div class="when">
+   <div class="w1"><div class="n">01</div><div><div class="h">Large teams</div><div class="s">Hundreds of people, one gift that suits each of them.</div></div></div>
+   <div class="w1"><div class="n">02</div><div><div class="h">Remote and multi-city teams</div><div class="s">No boxes to ship to every home and office.</div></div></div>
+   <div class="w1"><div class="n">03</div><div><div class="h">Last-minute plans</div><div class="s">Digital vouchers skip packing and courier time.</div></div></div>
+  </div>
+ </div>`},
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning year-end gifts?</div>
+  <div class="disp" style="font-size:98px;margin-top:24px">Tell us three<br><i>things.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many people</span><span class="pill">Value per voucher</span><span class="pill">Which brands</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">We'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px">New post · Gift vouchers</div>
+  <div class="disp" style="font-size:80px;margin-top:20px">Can't pick for<br><i>500 people?</i></div>
+  <div style="margin-top:40px">${card('Gift voucher','Amazon · Flipkart · Myntra · Nykaa','1,000','width:820px;height:494px')}</div>
+  <div class="body" style="margin-top:34px;font-size:34px">Let them choose.<br>Swipe the new post for all 4</div>
+  <div class="ctaem" style="margin-top:30px;font-size:32px;padding:22px 46px">DM "GIFT" for bulk rates</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
