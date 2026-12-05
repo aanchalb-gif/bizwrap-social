@@ -18,7 +18,7 @@ Files (all under ~/.bizwrap-instagram)
   logs/publish.log      everything that happened
   PAUSED                if this file exists, nothing is published
 """
-import json, os, sys, time, socket, subprocess, shutil, datetime, urllib.request, urllib.parse, urllib.error
+import json, re, os, sys, time, socket, subprocess, shutil, datetime, urllib.request, urllib.parse, urllib.error
 
 # Cloud (GitHub Actions) sets BIZWRAP_HOME to the repo's autopilot/ folder and passes the keys as
 # environment variables (GitHub secrets). On the Mac it falls back to ~/.bizwrap-instagram + config.env.
@@ -359,32 +359,71 @@ def ig_video(uid, tok, path, params):
     return cid
 
 
-def publish_once(uid, tok, cid):
-    """media_publish without double posts: if the call times out, check whether Instagram posted it anyway."""
-    started = time.time()
-    try:
-        return call("POST", f"{uid}/media_publish", tok, {"creation_id": cid}, retry=False)["id"]
-    except ApiError as e:
-        if not str(e).startswith("network:"):
-            raise
-        log(f"media_publish timed out for container {cid}; checking whether it went live")
-    for _ in range(12):  # up to ~2 min
-        time.sleep(10)
+def _live_media_id(uid, tok, cid, started, checks=12):
+    """After media_publish failed or timed out, check whether Instagram posted the container anyway."""
+    for _ in range(checks):
         try:
             code = call("GET", cid, tok, {"fields": "status_code"}).get("status_code")
         except ApiError:
-            continue
+            code = None
         if code == "PUBLISHED":
-            recent = call("GET", f"{uid}/media", tok, {"fields": "id,timestamp", "limit": "3"}).get("data", [])
+            try:
+                recent = call("GET", f"{uid}/media", tok, {"fields": "id,timestamp", "limit": "3"}).get("data", [])
+            except ApiError:
+                recent = []
             for m in recent:
                 ts = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
                 if ts >= started - 120:
                     return m["id"]
             return recent[0]["id"] if recent else cid
         if code in ("ERROR", "EXPIRED"):
-            break
-    # not live: safe to publish the same container once more
-    return call("POST", f"{uid}/media_publish", tok, {"creation_id": cid}, retry=False)["id"]
+            return None
+        time.sleep(10)
+    return None
+
+
+def publish_once(uid, tok, cid):
+    """media_publish without double posts.
+    5 Dec 2026 fix: Instagram sometimes posts the item AND answers with an error
+    (e.g. "Application request limit reached", code 4 / 2207051). The old code only
+    checked for network timeouts, so it retried and the same post went out 3 times.
+    Now ANY error is followed by a check of the container; if it went live we keep it,
+    and a container is never published a second time after a non-network error."""
+    started = time.time()
+    try:
+        return call("POST", f"{uid}/media_publish", tok, {"creation_id": cid}, retry=False)["id"]
+    except ApiError as e:
+        err = e
+        log(f"media_publish answered with an error for container {cid} ({e}); checking whether it went live")
+    mid = _live_media_id(uid, tok, cid, started)
+    if mid:
+        log(f"Container {cid} did go live despite the error - not posting again")
+        return mid
+    if str(err).startswith("network:"):
+        # never reached Instagram and not live: safe to publish the same container once more
+        return call("POST", f"{uid}/media_publish", tok, {"creation_id": cid}, retry=False)["id"]
+    raise err
+
+
+def _norm(t):
+    return re.sub(r"\s+", " ", (t or "")).strip()[:120]
+
+
+def already_live(item, uid, tok):
+    """Before any retry: is this post already on the account (an earlier try posted it but reported an error)?"""
+    if item.get("type") == "story" or not item.get("caption"):
+        return None
+    try:
+        recent = call("GET", f"{uid}/media", tok, {"fields": "id,timestamp,caption,permalink", "limit": "10"}).get("data", [])
+    except ApiError:
+        return None
+    since = datetime.datetime.fromisoformat(item["publish_at"]).timestamp() - 900
+    want = _norm(item["caption"])
+    for m in recent:
+        ts = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
+        if ts >= since and _norm(m.get("caption")) == want:
+            return m["id"], m.get("permalink", "")
+    return None
 
 
 def publish_item(item, uid, tok):
@@ -489,6 +528,14 @@ def run():
             notify("BizWrap Instagram", f"Skipped {item['id']} - it was {late:.0f} hours late.")
             continue
         try:
+            found = already_live(item, uid, tok)
+            if found:
+                mid, link = found
+                item.update({"status": "published", "media_id": mid, "permalink": link,
+                             "published_at": datetime.datetime.now(IST).isoformat(timespec="seconds")})
+                log(f"{item['id']} is already live on Instagram ({link or mid}) - marked published, not posting again")
+                json.dump(item, open(path, "w"), indent=2, ensure_ascii=False)
+                continue
             mid, link = publish_item(item, uid, tok)
             item.update({"status": "published", "media_id": mid, "permalink": link,
                          "published_at": datetime.datetime.now(IST).isoformat(timespec="seconds")})
