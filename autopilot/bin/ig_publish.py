@@ -691,8 +691,26 @@ def fb_publish(item, page, ptok):
     for i, u in enumerate(urls):
         fid = fb_upload_photo(page, ptok, local_file(u), published=False)["id"]
         params[f"attached_media[{i}]"] = json.dumps({"media_fbid": fid})
-    r = call("POST", f"{page}/feed", ptok, params, base=FB_API)
+    r = call("POST", f"{page}/feed", ptok, params, base=FB_API, retry=False)  # never auto-repeat a post
     return r["id"], f"https://www.facebook.com/{r['id']}"
+
+
+def fb_already_live(item, page, ptok):
+    """5 Dec 2026: before a Facebook retry, check whether an earlier try posted it anyway (timeout after posting)."""
+    if item.get("type") == "story" or not item.get("caption"):
+        return None
+    try:
+        posts = call("GET", f"{page}/published_posts", ptok, {"fields": "id,created_time,message", "limit": "10"},
+                     base=FB_API).get("data", [])
+    except ApiError:
+        return None
+    since = datetime.datetime.fromisoformat(item["publish_at"]).timestamp() - 900
+    want = _norm(item["caption"])[:80]
+    for m in posts:
+        ts = datetime.datetime.strptime(m["created_time"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
+        if ts >= since and _norm(m.get("message"))[:80] == want:
+            return m["id"], f"https://www.facebook.com/{m['id']}"
+    return None
 
 
 def run_facebook():
@@ -719,7 +737,8 @@ def run_facebook():
             json.dump(item, open(path, "w"), indent=2, ensure_ascii=False)
             continue
         try:
-            fid, link = fb_publish(item, page, ptok)
+            found = fb_already_live(item, page, ptok) if item.get("fb_tries") else None
+            fid, link = found or fb_publish(item, page, ptok)
             item.update({"fb_status": "published", "fb_id": fid, "fb_link": link})
             log(f"Facebook: published {item['id']} ({item['type']}) -> {link or fid}")
         except Exception as e:  # noqa: BLE001
