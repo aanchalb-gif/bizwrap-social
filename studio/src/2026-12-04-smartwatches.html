@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:34px;width:100%}
+.wp{width:100%;height:380px;display:flex;align-items:center;justify-content:center;padding:30px}
+.wp img{width:100%;height:100%;object-fit:contain}
+.tier{font:700 22px "Plus Jakarta Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-top:18px}
+.nm{font-family:'Fraunces',serif;font-weight:700;font-size:40px;line-height:1.08;color:var(--t1);margin-top:8px}
+.nm small{display:block;font:600 22px 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em;color:var(--t2);text-transform:uppercase;margin-bottom:6px}
+.mm{font-family:'Fraunces',serif;font-weight:700;font-size:48px;color:var(--t1);margin-top:12px}
+.mm small{font:600 20px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;color:var(--acc);margin-right:10px}
+.ft{font-size:22px;color:var(--t2);margin-top:10px;line-height:1.4}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 4 Dec 2026 (Fri) Slot C 20:00 evening carousel (2) · Smartwatches · Look B GREEN.
+   NE-11034 Samsung Galaxy Watch Ultra2 MRP ₹69,999 (data photo = samsung.com/in PNG, transparent, trimmed 726x1132; no description in data, so name + MRP only).
+   NE-00081 Titan Celestor 2.0 MRP ₹11,499 (desc: dual band GPS & offline routes, zone based training, VO2 Max, altimeter/barometer/compass; photo 685x832, correct model).
+   Plan also listed Galaxy Watch8 Classic (data photo is a banner) and Fastrack Marvellous FX3 (only photo is a blue marketing banner with printed text): both left out, still unused. */
+const P='../assets/products/smartwatches/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Smartwatch gifts · Save this</div>
+  <div class="disp" style="font-size:66px;margin-top:14px">One for the corner office.<br><i>One for the whole team.</i></div>
+  <div class="duo">
+   <div><div class="plate wp"><img src="${P}ultra2-trim.png"></div>
+    <div class="tier">Leadership pick</div>
+    <div class="nm"><small>Samsung</small>Galaxy Watch Ultra2</div>
+    <div class="mm"><small>MRP</small>₹69,999</div></div>
+   <div><div class="plate wp"><img src="${P}celestor-data.jpg"></div>
+    <div class="tier">Team pick</div>
+    <div class="nm"><small>Titan</small>Celestor 2.0</div>
+    <div class="mm"><small>MRP</small>₹11,499</div>
+    <div class="ft">Dual-band GPS, VO2 Max, altimeter, barometer &amp; compass</div></div>
+  </div>
+  <div class="eyebrow" style="margin-top:30px;display:flex;gap:12px;align-items:center">DM us for bulk rates · Swipe ${arrow}</div>
+ </div>`},
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:64px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Mix tiers in one order</div>
+  <div class="disp" style="font-size:72px;margin-top:18px">We pack, brand<br><i>and deliver.</i></div>
+  <ul class="list big" style="margin-top:42px;gap:26px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot">✓</span><span><b>${b}</b> ${s}</span></li>`).join('')}
+  </ul>
+  <div class="ctaem" style="margin-top:46px;align-self:flex-start">DM "GIFT" · WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px">New post · Smartwatch gifts</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">For the corner office<br><i>&amp; the whole team.</i></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;width:100%">
+   <div><div class="plate wp" style="height:420px"><img src="${P}ultra2-trim.png"></div><div class="nm" style="font-size:34px;margin-top:16px"><small>Samsung</small>Galaxy Watch Ultra2</div><div class="mm" style="font-size:40px"><small>MRP</small>₹69,999</div></div>
+   <div><div class="plate wp" style="height:420px"><img src="${P}celestor-data.jpg"></div><div class="nm" style="font-size:34px;margin-top:16px"><small>Titan</small>Celestor 2.0</div><div class="mm" style="font-size:40px"><small>MRP</small>₹11,499</div></div>
+  </div>
+  <div class="ctaem" style="margin-top:34px;font-size:30px;padding:22px 44px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

@@ -20,10 +20,10 @@ Rules:
 |---|---|---|---|---|
 | 1 Dec | Tue | ✅ Mixer grinders | (not yet 3-a-day) | none |
 | 2 Dec | Wed | ✅ Gift vouchers | ✅ 🎬 Charging gifts reel (power banks, chargers) | ✅ Desk upgrades (DailyObjects) |
-| 3 Dec | Thu | ⏳ Refrigerators (queued) | ⏳ Gift idea: room heater (swapped in for the glass tea set, queued) | ⏳ 3 insulated bottles & mugs under ₹2,000 (queued) |
-| 4 Dec | Fri | **WiWU face-lock pouch** deep-dive (MRP ₹20,000) | 🎬 WiWU face-lock pouch reel | Smartwatches |
-| 5 Dec | Sat | Luggage & bags | Gift idea: copper bottle set | **WiWU fingerprint pouches** (3 models, MRP ₹8,999 each) |
-| 6 Dec | Sun | Bedsheets & comforters | Gift idea: personal-care gadget (mini massager) | Poll card: "What should this year's team gift be?" |
+| 3 Dec | Thu | ✅ Refrigerators | ✅ Gift idea: room heater (swapped in for the glass tea set) | ✅ 3 insulated bottles & mugs under ₹2,000 |
+| 4 Dec | Fri | ✅ **WiWU face-lock pouch** deep-dive (MRP ₹20,000) | ✅ 🎬 WiWU face-lock pouch reel | ⚠️ Smartwatches: Galaxy Watch Ultra2 + Titan Celestor 2.0 (Instagram failed: API request limit; FB + LinkedIn published, story published) |
+| 5 Dec | Sat | ⏳ Luggage & bags (Safari trolleys swapped for Skybags Cityscape + VIP Miro: no correct Safari photo) (queued) | ⏳ Gift idea: Borosil Eco Colour copper bottle set (queued) | ⏳ Admin tip + Bajaj Pentacle 25 L water heater (swapped in: WiWU fingerprint pouch photos only 190 px; pouches still unused) (queued) |
+| 6 Dec | Sun | ⏳ Bedsheets & dohars: Welspun Ultima Ensemble, Hygrocotton, Neo-Soft (plan items reserved for 20/27 Dec) (queued) | ⏳ Gift idea: Portronics Zifro hair dryer (Zeno B reserved for 23 Dec) (queued) | ⏳ Poll card "What should this year's team gift be?": La Opala 61-pc vs Larah Kohinoor 67-pc dinner sets (queued) |
 | 7 Dec | Mon | Ovens & air fryers | 🎬 Budget picks ₹1,000–₹2,000 | HR tip: client gifts vs employee gifts |
 | 8 Dec | Tue | Soundbars | Gift idea: glass lunch-box set | Reminder: plan New Year orders early |
 | 9 Dec | Wed | Cookware & casseroles | 🎬 Wireless earbuds & headphones | Fitness gifts (gym bag, shaker, bottle) |

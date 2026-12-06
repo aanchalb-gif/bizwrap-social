@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:34px;padding-top:22px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 5 Dec 2026 (Sat) slot B 13:00 'Gift idea of the day' (single image), Look B, IVORY tone. Schedule: copper bottle set. Product: NE-12675 Borosil Eco Colour Copper Bottle with Glass Set, 1000 ml bottle + 2 glasses of 250 ml, Green, MRP 2,895 (top-500 / products-extended). Facts only from the data name/desc. Photo: data photo 562x634, correct set (green bottle + 2 glasses), shown at about native size. Not reserved (20 Dec holds the Casa Spirit set). */
+const P='../assets/products/borosil-copper-eco-colour/';
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Gift idea of the day · Wellness</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">A desk-side habit<br><i>worth gifting.</i></div>
+  <div style="display:flex;gap:44px;margin-top:38px;width:100%">
+   <div class="fplate" style="width:430px;height:600px;padding:30px;flex:none"><img src="${P}photo.jpg"></div>
+   <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+    <div class="disp" style="font-size:44px;margin-bottom:24px">Borosil Eco Colour<br><i>copper bottle set</i></div>
+    <div class="specs">${['1000 ml copper bottle','2 glasses, 250 ml each','Green finish'].map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹2,895</div>
+    <div class="bulk">DM "GIFT" for bulk rates</div>
+   </div>
+  </div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Gift idea of the day</div>
+  <div class="disp" style="font-size:76px;margin-top:16px">A desk-side habit<br><i>worth gifting.</i></div>
+  <div class="fplate" style="width:470px;height:600px;padding:30px;margin-top:30px"><img src="${P}photo.jpg"></div>
+  <div class="body" style="font-size:32px;margin-top:24px"><b style="color:var(--t1)">Borosil Eco Colour copper bottle + 2 glasses</b><br>MRP ₹2,895</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

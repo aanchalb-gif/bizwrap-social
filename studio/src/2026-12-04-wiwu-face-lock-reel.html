@@ -1,0 +1,102 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+/* STORY-LINES reel style (owner sample 2 Dec: Samsung-like). ONE product, big short narrative lines, product shown in
+   different designed settings (emerald, ivory, cream). Music only. Green-day tone. No people faked: the one person
+   photo is WiWU's own product photo of the face scan. */
+.bar{display:none}
+.set{position:absolute;inset:0;overflow:hidden}
+.s-em{background:radial-gradient(110% 70% at 50% 35%,#16684E 0%,#0E5C43 45%,#073A2B 100%)}
+.s-iv{background:radial-gradient(120% 75% at 30% 20%,#FFFDF8 0%,#F5EEE1 50%,#E8DCC5 100%)}
+.s-cr{background:linear-gradient(180deg,#F4ECDD 0%,#EADCC2 100%)}
+.desk{position:absolute;left:-40px;right:-40px;top:1300px;bottom:-40px;background:linear-gradient(180deg,#0A3F2E,#052219);box-shadow:0 -1px 0 rgba(228,201,122,.35)}
+.s-iv .desk{background:linear-gradient(180deg,#E4D5B9,#D8C6A6);box-shadow:0 -1px 0 rgba(255,255,255,.6)}
+.s-cr .desk{background:linear-gradient(180deg,#C9A88A,#B48F70)}
+.halo{position:absolute;left:50%;top:960px;width:1000px;height:1000px;margin:-500px 0 0 -500px;border-radius:50%;background:radial-gradient(circle,rgba(228,201,122,.30) 0%,rgba(228,201,122,0) 60%)}
+.s-iv .halo,.s-cr .halo{background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(255,255,255,0) 62%)}
+.ring{position:absolute;left:50%;top:960px;border:2px solid rgba(228,201,122,.35);border-radius:50%}
+.line{position:absolute;left:84px;right:84px;top:270px;font-family:'Fraunces',serif;font-weight:700;font-size:112px;line-height:1.02;letter-spacing:-.02em;color:#FBF7EF}
+.line i{color:#E4C97A;font-weight:600}
+.lt .line{color:#0A3F2E}.lt .line i{color:#0E5C43}
+.mark{position:absolute;left:84px;top:96px;display:flex;align-items:center;gap:14px;font-family:'Fraunces',serif;font-weight:700;font-size:34px;color:#FBF7EF}
+.mark span{color:#E4C97A}
+.lt .mark{color:#0A3F2E}.lt .mark span{color:#B08A1C}
+.card{position:absolute;left:50%;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.35),0 0 0 1px rgba(228,201,122,.45)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.cut{position:absolute;left:0;right:0;display:flex;justify-content:center}
+.cut img{display:block;filter:drop-shadow(0 30px 30px rgba(0,0,0,.35))}
+.cshadow{position:absolute;left:50%;height:40px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.45),rgba(0,0,0,0) 70%)}
+.tag{position:absolute;left:84px;right:84px;bottom:430px;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(228,201,122,.45);padding-top:24px;font-family:'Plus Jakarta Sans',sans-serif}
+.tag .n{font-size:32px;font-weight:700;color:#FBF7EF;max-width:560px;line-height:1.2}
+.tag .n small{display:block;font-size:22px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#E4C97A;margin-bottom:6px}
+.tag .m{font-family:'Fraunces',serif;font-size:66px;font-weight:700;color:#FBF7EF;white-space:nowrap}
+.tag .m small{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:600;letter-spacing:.14em;color:#E4C97A;margin-right:12px}
+.sub{position:absolute;left:84px;right:84px;top:1380px;font:600 34px 'Plus Jakarta Sans',sans-serif;color:rgba(251,247,239,.88)}
+.lt .sub{color:rgba(28,43,38,.8)}
+.dotl{display:inline-block;width:22px;height:22px;border-radius:50%;margin-right:14px;vertical-align:middle}
+.end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px}
+.end .w{font-family:'Fraunces',serif;font-weight:700;font-size:78px;color:#FBF7EF;margin-top:22px}
+.end .w span{color:#E4C97A}
+.end .tg{font:600 24px 'Plus Jakarta Sans',sans-serif;letter-spacing:.3em;color:#E4C97A;text-transform:uppercase;margin-top:12px}
+.end .h{font-family:'Fraunces',serif;font-weight:700;font-size:88px;line-height:1.04;color:#FBF7EF;margin-top:80px}
+.end .h i{color:#E4C97A}
+.end .cta{margin-top:64px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 42px 'Plus Jakarta Sans',sans-serif;padding:28px 60px;border-radius:6px}
+.end .ct{margin-top:34px;font:600 34px 'Plus Jakarta Sans',sans-serif;color:rgba(251,247,239,.9);line-height:1.5}
+.end .ct b{color:#E4C97A}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 4 Dec 2026 (Fri) Slot B 13:00 REEL · WiWU Phantom Face Recognition Lock Pouch · style 3 "story lines" · music only.
+   Lines restate catalog.json features only (face unlock, 30–50 cm, multiple faces, status light, UKEY). MRP ₹20,000 (owner, 2 Dec).
+   Photos: WiWU product photos 606 px, shown at <=560 px (Ken Burns max ~1.06x stays under native). profile-cut.png = PIL cut-out (259x408), shown at native size. */
+const P='../assets/products/wiwu-phantom/';
+const L=studio.logoSvg;
+const mark=()=>`<div class="mark">${L(58)}BizWrap<span> India</span></div>`;
+const set=(k)=>`<div class="set ${k}"><div class="halo"></div><div class="desk"></div></div>`;
+const card=(f,s,top,a='zoom',kb='in')=>`<div data-in="0.12" data-a="${a}" style="position:absolute;inset:0"><div class="card" style="width:${s}px;height:${s}px;margin-left:-${s/2}px;top:${top}px"><img class="kb" data-kb="${kb}" src="${P}${f}"></div></div>`;
+const cut=(bottom)=>`<div data-in="0.1" data-a="zoom" style="position:absolute;inset:0"><div class="cshadow" style="top:${1920-bottom-16}px;width:360px;margin-left:-180px"></div><div class="cut" style="bottom:${bottom}px"><img src="${P}profile-cut.png" style="height:408px"></div></div>`;
+const sc=(d,cls,html)=>({d,hdr:false,foot:false,html:`<div class="${cls}" style="position:absolute;inset:0">${html}</div>`});
+window.DEF={look:'b',tone:'green',
+reel:{scenes:[
+ sc(2.6,'',`${set('s-em')}${mark()}
+  <div class="line" data-in="0" data-a="up">Some things<br>deserve a <i>better lock.</i></div>
+  <div class="ring" style="width:620px;height:620px;margin:-310px 0 0 -310px"></div>
+  ${cut(620)}`),
+ sc(2.0,'lt',`${set('s-iv')}${mark()}
+  <div class="line" data-in="0" data-a="up">Passports.<br><i>Cash. Cards.</i></div>
+  ${card('hero.jpg',560,700,'zoom','left')}`),
+ sc(2.4,'',`${set('s-em')}${mark()}
+  <div class="line" data-in="0" data-a="up">It opens<br><i>only for your face.</i></div>
+  ${card('face-scan.jpg',560,720,'up','in')}
+  <div class="sub" style="top:1330px;text-align:center" data-in="0.5" data-a="up">Scans from 30–50 cm</div>`),
+ sc(2.2,'lt',`${set('s-cr')}${mark()}
+  <div class="line" data-in="0" data-a="up">Green means<br><i>you're in.</i></div>
+  ${card('unlock.jpg',560,700,'zoom','out')}`),
+ sc(2.2,'',`${set('s-em')}${mark()}
+  <div class="line" data-in="0" data-a="up">Share it with<br><i>the faces you trust.</i></div>
+  ${card('multi-face.jpg',540,720,'left','in')}`),
+ sc(2.2,'lt',`${set('s-iv')}${mark()}
+  <div class="line" data-in="0" data-a="up">A backup key,<br><i>just in case.</i></div>
+  ${card('ukey.jpg',540,700,'right','in')}`),
+ sc(2.6,'',`${set('s-em')}${mark()}
+  <div class="line" data-in="0" data-a="up">The gift that<br><i>guards their gifts.</i></div>
+  ${cut(640)}
+  <div class="tag" style="bottom:430px" data-in="0.5" data-a="up"><div class="n"><small>WiWU</small>Phantom Face Recognition Lock Pouch</div><div class="m"><small>MRP</small>₹20,000</div></div>`),
+ sc(3.2,'',`<div class="set s-em" style="background:radial-gradient(110% 70% at 50% 30%,#165E46 0%,#0B4A36 50%,#062B20 100%)"></div>
+  <div class="end">
+   <div data-in="0" data-a="zoom">${L(150)}</div>
+   <div class="w" data-in="0.1" data-a="up">BizWrap<span> India</span></div>
+   <div class="tg" data-in="0.15" data-a="up">Corporate gifting · Pan-India</div>
+   <div class="h" data-in="0.35" data-a="up">Gift your leaders<br><i>a smarter lock.</i></div>
+   <div class="cta" data-in="0.6" data-a="pop">DM "GIFT" for bulk rates</div>
+   <div class="ct" data-in="0.8" data-a="up">WhatsApp <b>+91 91155 13330</b><br>bizwrapindia.com</div>
+  </div>`)
+]}
+};
+window.onSeek=(t)=>{
+  document.querySelectorAll('.ring').forEach(r=>{const k=1+((t*0.6)%1)*0.35;r.style.transform=`scale(${k.toFixed(3)})`;r.style.opacity=(1-((t*0.6)%1)).toFixed(2);});
+};
+studio.mount();
+</script></body></html>

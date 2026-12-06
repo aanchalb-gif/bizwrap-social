@@ -8,7 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/.bizwrap-instagram/media/2026-12-03-insulated-drinkware-eve-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-02T20:16:52+05:30"
+  "staged_at": "2026-12-02T20:16:52+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped",
+  "media_id": "17969408268210149",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4044144148135202637",
+  "published_at": "2026-12-03T23:09:44+05:30"
 }

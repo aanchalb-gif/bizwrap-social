@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:34px;padding-top:22px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 6 Dec 2026 (Sun) slot B 13:00 'Gift idea of the day' (single image), Look B, IVORY. Schedule: personal-care gadget (mini massager).
+   SWAP: Portronics Zeno B mini massager (NE-10664) is RESERVED for 23 Dec; Zeno L photo is a leg compression massager (name mismatch).
+   Used instead: NE-10651 Portronics Zifro High Speed Hair Dryer, MRP 6,999 (top-500, brand CDN photo 1500x1500, checked). No desc in data, so
+   only the name is stated; no specs claimed. */
+const P='../assets/products/portronics-zifro/';
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Gift idea of the day · Personal care</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">A gift they'll use<br><i>every morning.</i></div>
+  <div style="display:flex;gap:44px;margin-top:38px;width:100%">
+   <div class="fplate" style="width:470px;height:600px;padding:30px;flex:none"><img src="${P}zifro.jpg"></div>
+   <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+    <div class="disp" style="font-size:46px;margin-bottom:24px">Portronics Zifro<br><i>hair dryer</i></div>
+    <div class="specs">${['High-speed hair dryer','Personal-care pick','Gift-ready'].map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹6,999</div>
+    <div class="bulk">DM "GIFT" for bulk rates</div>
+   </div>
+  </div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Gift idea of the day</div>
+  <div class="disp" style="font-size:76px;margin-top:16px">A gift they'll use<br><i>every morning.</i></div>
+  <div class="fplate" style="width:520px;height:600px;padding:30px;margin-top:30px"><img src="${P}zifro.jpg"></div>
+  <div class="body" style="font-size:32px;margin-top:24px"><b style="color:var(--t1)">Portronics Zifro high-speed hair dryer</b><br>MRP ₹6,999</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

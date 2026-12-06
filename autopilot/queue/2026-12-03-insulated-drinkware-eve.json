@@ -12,7 +12,16 @@
     "/Users/aanchaljolly/.bizwrap-instagram/media/2026-12-03-insulated-drinkware-eve-1.jpg",
     "/Users/aanchaljolly/.bizwrap-instagram/media/2026-12-03-insulated-drinkware-eve-2.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-02T20:16:52+05:30"
+  "staged_at": "2026-12-02T20:16:52+05:30",
+  "media_id": "17968396941216510",
+  "permalink": "https://www.instagram.com/p/Dgfry5MEa32/",
+  "published_at": "2026-12-03T23:08:43+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122111962953550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122111962953550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7534310213898735616",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534310213898735616/"
 }

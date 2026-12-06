@@ -1,0 +1,122 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.ph{border-radius:2px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.mrpline{display:flex;align-items:baseline;justify-content:space-between;margin-top:30px;padding-top:22px;border-top:1px solid var(--ln);width:100%}
+.mrpline .m{font-family:'Fraunces',serif;font-weight:700;font-size:64px;color:var(--t1);letter-spacing:-.02em}
+.mrpline .m small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.mrpline .b{font-size:28px;font-weight:600;color:var(--accb)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 4 Dec 2026 (Fri) Slot A 07:00 · PRODUCT DEEP-DIVE: WiWU Phantom Face Recognition Lock Pouch. Look B, GREEN tone (6 days after 28 Nov).
+   Facts: src/catalog.json "wiwu-phantom-face-recognition-lock-pouch" (desc, features, specs). MRP ₹20,000 = owner-confirmed 2 Dec 2026
+   (NOT ₹12,999 catalog / ₹11,199 extended data). Photos: public/images/products/wiwu-phantom/*.jpg, 606x606, shown at or below native size.
+   No selling price, no discount, no "quote within 24 hours". */
+const I='../assets/products/wiwu-phantom/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const eye=(t)=>`<div class="eyebrow">${t}</div>`;
+const ph=(f,s)=>`<div class="plate ph" style="width:${s}px;height:${s}px;flex:none"><img src="${I}${f}"></div>`;
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid center">
+  ${eye('Product deep-dive · Executive gift')}
+  <div class="disp" style="font-size:88px;margin-top:20px">The pouch that opens<br><i>only for your face.</i></div>
+  <div style="margin-top:40px">${ph('hero.jpg',540)}</div>
+  <div class="body" style="margin-top:28px;font-size:30px">WiWU Phantom Face Recognition Lock Pouch</div>
+  <div class="eyebrow" style="margin-top:22px;display:flex;gap:12px;align-items:center">Swipe ${arrow}</div>
+ </div>`},
+{html:`<div class="bmid">
+  ${eye('How it works')}
+  <div class="disp" style="font-size:84px;margin-top:18px">Press. Look.<br><i>Unlocked.</i></div>
+  <div style="display:flex;gap:44px;align-items:center;margin-top:50px">
+   ${ph('face-scan.jpg',420)}
+   <ul class="list" style="gap:34px">
+    <li><span class="dot">1</span><span>A <b>short press</b> wakes the camera on the lock.</span></li>
+    <li><span class="dot">2</span><span>Hold it <b>30–50 cm</b> from your face.</span></li>
+    <li><span class="dot">3</span><span>It opens <b>only for a registered face.</b></span></li>
+   </ul>
+  </div>
+  <div class="body" style="margin-top:46px;font-size:30px">The lock is built into the zip, so passports, cash, cards and documents stay locked on the go.</div>
+ </div>`},
+{html:`<div class="bmid">
+  ${eye('Key features')}
+  <div class="disp" style="font-size:80px;margin-top:18px">Smart lock.<br><i>Simple to live with.</i></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px">
+   <div class="tile"><h4>Multiple faces</h4><p>Register more than one face to share access with family or a colleague.</p></div>
+   <div class="tile"><h4>Status light</h4><p>Blue to enrol, white to scan, green for success, red for failure.</p></div>
+   <div class="tile"><h4>Auto sleep</h4><p>Sleeps after a failed attempt, to deter tampering.</p></div>
+   <div class="tile"><h4>UKEY backup</h4><p>Emergency key for backup access and factory reset.</p></div>
+  </div>
+  <div class="tile" style="margin-top:22px;display:flex;gap:28px;align-items:center;padding:20px 24px">
+   ${ph('unlock.jpg',170)}
+   <div><h4>Premium finish</h4><p>Pebble-grain leather with a sturdy metal zip lock.</p></div>
+  </div>
+ </div>`},
+{html:`<div class="bmid">
+  ${eye('Specs')}
+  <div class="disp" style="font-size:80px;margin-top:18px">The details,<br><i>at a glance.</i></div>
+  <div style="display:flex;gap:40px;align-items:flex-start;margin-top:46px">
+   <table class="spec" style="flex:1">
+    <tr><td>Brand</td><td>WiWU</td></tr>
+    <tr><td>Model</td><td>Phantom Face Recognition Lock Pouch</td></tr>
+    <tr><td>Unlock</td><td>Face recognition</td></tr>
+    <tr><td>Scan distance</td><td>30–50 cm</td></tr>
+    <tr><td>Multiple users</td><td>Yes</td></tr>
+    <tr><td>Backup access</td><td>UKEY emergency key</td></tr>
+    <tr><td>Colour</td><td>Black</td></tr>
+   </table>
+   <div style="margin-top:12px">${ph('ukey.jpg',300)}</div>
+  </div>
+ </div>`},
+{html:`<div class="bmid">
+  ${eye('Uses &amp; who it suits')}
+  <div class="disp" style="font-size:80px;margin-top:18px">For people who<br><i>carry what matters.</i></div>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:40px">
+   ${['Passports','Cash','Cards','Documents','Valuables on the go'].map(x=>`<span class="pill" style="font-size:28px">${x}</span>`).join('')}
+  </div>
+  <ul class="list big" style="margin-top:50px;gap:30px">
+   <li><span class="dot">✓</span><span><b>Frequent travellers</b> who keep passports and cash in one place.</span></li>
+   <li><span class="dot">✓</span><span><b>Leadership teams</b> and senior client relationships.</span></li>
+   <li><span class="dot">✓</span><span><b>Anyone carrying papers</b> they can't afford to lose.</span></li>
+  </ul>
+ </div>`},
+{html:`<div class="bmid">
+  ${eye('Why it makes a great corporate gift')}
+  <div class="disp" style="font-size:80px;margin-top:18px">A gift they'll<br><i>show off.</i></div>
+  <div style="display:flex;gap:40px;align-items:center;margin-top:44px">
+   <ul class="list big" style="gap:30px;flex:1">
+    <li><span class="dot">1</span><span><b>A wow moment</b> at handover: it opens with a face scan.</span></li>
+    <li><span class="dot">2</span><span><b>Used every day,</b> not left in a drawer.</span></li>
+    <li><span class="dot">3</span><span><b>Classic black leather</b> that suits any role.</span></li>
+   </ul>
+   ${ph('profile.jpg',300)}
+  </div>
+  <div class="mrpline"><div class="m"><small>MRP</small>₹20,000</div><div class="b">DM us for bulk rates</div></div>
+ </div>`},
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot">✓</span><span><b>${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  ${eye('Gifting your leadership team?')}
+  <div class="disp" style="font-size:92px;margin-top:24px">Make it one they<br><i>won't forget.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Delivery city</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:800px">Send us those three and we'll come back with bulk rates and branding options.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px">New post · Product deep-dive</div>
+  <div class="disp" style="font-size:84px;margin-top:20px">Opens only for<br><i>your face.</i></div>
+  <div style="margin-top:36px">${ph('hero.jpg',520)}</div>
+  <div class="body" style="margin-top:26px;font-size:32px">WiWU Phantom Face Recognition Lock Pouch<br><b style="color:var(--acc)">MRP ₹20,000</b></div>
+  <div class="ctaem" style="margin-top:30px;font-size:30px;padding:22px 44px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

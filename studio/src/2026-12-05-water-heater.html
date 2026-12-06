@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:34px;padding-top:22px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 5 Dec 2026 (Sat) slot C 20:00 (single image, HR/admin tip + 1 product), Look B, IVORY tone. SWAP vs schedule: WiWU fingerprint lock pouches (NE-12476/12477/12478) dropped today: their only photos are 190x144 px and the official WiWU site could not be reached, so they stay unused for a later date. Replacement category not used in the last 7 days and not reserved: water heaters. Product: NE-00017 Bajaj Armor Series Pentacle 25L, MRP 23,420 (top-500). Data has no description, so only name, capacity and MRP are shown. Photo: bajajelectricals.com official 800 px product shot, correct model. (Contempo 25 L is reserved for 31 Dec.) */
+const P='../assets/products/bajaj-pentacle-25/';
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Admin tip · Dealer &amp; partner rewards</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">Reward partners with<br><i>what gets used daily.</i></div>
+  <div style="display:flex;gap:44px;margin-top:38px;width:100%">
+   <div class="fplate" style="width:400px;height:600px;padding:30px;flex:none"><img src="${P}photo.jpg"></div>
+   <div style="flex:1;display:flex;flex-direction:column;justify-content:center">
+    <div class="disp" style="font-size:44px;margin-bottom:24px">Bajaj Armor Series<br><i>Pentacle</i> water heater</div>
+    <div class="specs">${['25 L storage','Armor Series'].map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹23,420</div>
+    <div class="bulk">DM "GIFT" for bulk rates</div>
+   </div>
+  </div>
+  <div class="body" style="margin-top:34px;font-size:28px;max-width:940px"><b style="color:var(--t1)">Tip:</b> for dealer and channel-partner rewards, choose one useful gift for the whole household, and send it with a GST invoice.</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Admin tip</div>
+  <div class="disp" style="font-size:76px;margin-top:16px">Gifts they use<br><i>every winter morning.</i></div>
+  <div class="fplate" style="width:440px;height:600px;padding:30px;margin-top:30px"><img src="${P}photo.jpg"></div>
+  <div class="body" style="font-size:32px;margin-top:24px"><b style="color:var(--t1)">Bajaj Armor Series Pentacle 25 L</b><br>MRP ₹23,420</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

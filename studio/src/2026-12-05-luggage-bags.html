@@ -1,0 +1,83 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.split{display:flex;gap:44px;align-items:stretch;width:100%}
+.split .col{flex:1;display:flex;flex-direction:column;justify-content:center}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:40px;padding-top:24px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:14px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 5 Dec 2026 (Sat) slot A 09:00, Look B, IVORY tone (7 days after 28 Nov: not divisible by 3).
+   Category: Luggage & bags (plan file 2026-12-05).
+   SWAPS vs plan: Safari Ventura 4W Large (NE-11476) and Safari Waltz 4W Large (NE-11470) dropped: data photos are Samsung
+   phone covers and safaribags.com blocks automated fetches, so no correct photo. Replaced with unused top-500 trolleys:
+   NE-11734 Skybags Cityscape Strolly 67 (Medium), MRP 10,198 (spec from data: polypropylene, 8 wheels, TSA lock, USB port, anti-theft zipper)
+   NE-11726 VIP Miro Strolly 66 (Medium), MRP 12,500 (spec from data: polypropylene, dual wheels, fixed combination lock, 3-year warranty)
+   Kept: NE-01542 DailyObjects Pivot Messenger Bag (recycled nylon) 3,999 · NE-01573 DailyObjects Puft Oversized Tote (polyester + polyfill) 3,999
+         NE-11740 Skybags Stratos Laptop Backpack 3,990 (30 L, laptop sleeve, rain cover, 2 compartments, office organiser)
+   Photos: all opened and checked against name/brand. Pivot/Puft from the brand CDN at 1600/1400 px. */
+const P='../assets/products/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(n,brand,name,img,pw,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 5 · ${brand}</div>
+  <div class="disp" style="font-size:64px;margin-top:16px;margin-bottom:34px">${name}</div>
+  <div class="split">
+   <div class="fplate" style="width:${pw}px;height:600px;padding:26px;flex:none"><img src="${P}${img}"></div>
+   <div class="col">
+    <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+    <div class="bulk">DM us for bulk rates</div>
+   </div>
+  </div>
+ </div>`});
+const hero=[['skybags-cityscape-67/photo.jpg',170],['vip-miro-66/photo.png',170],['skybags-stratos/stratos.jpg',190],['dailyobjects-pivot/pivot.png',190],['dailyobjects-puft/puft.png',190]];
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Luggage &amp; bags · Gifts for teams on the move</div>
+  <div class="disp" style="font-size:96px;margin-top:22px">For the team that's<br><i>always on the move.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">Trolleys, totes and laptop bags they'll carry every week.</div>
+  <div style="display:flex;gap:14px;margin-top:40px;align-items:flex-end">
+   ${hero.map(([f,w])=>`<div class="fplate" style="width:${w}px;height:400px;padding:16px"><img src="${P}${f}"></div>`).join('')}
+  </div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Skybags','Skybags Cityscape <i>Strolly 67</i>','skybags-cityscape-67/photo.jpg',330,['Medium · premium polypropylene','8 wheels','TSA lock','USB port','Anti-theft zipper'],'10,198'),
+prod(2,'VIP','VIP Miro <i>Strolly 66</i>','vip-miro-66/photo.png',330,['Medium · premium polypropylene','Dual wheels','Fixed combination lock','3-year warranty','Pista green, turquoise, black'],'12,500'),
+prod(3,'Skybags','Skybags Stratos <i>laptop backpack</i>','skybags-stratos/stratos.jpg',420,['30 L','Laptop sleeve','Rain cover','2 compartments + office organiser'],'3,990'),
+prod(4,'DailyObjects','DailyObjects Pivot <i>messenger bag</i>','dailyobjects-pivot/pivot.png',420,['Recycled nylon','Everyday carry'],'3,999'),
+prod(5,'DailyObjects','DailyObjects Puft <i>oversized tote</i>','dailyobjects-puft/puft.png',420,['Polyester and polyfill','Oversized tote'],'3,999'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the bag:','printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gifting a sales team or travelling managers?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Pick the bag.<br><i>We'll do the rest.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Luggage &amp; bags</div>
+  <div class="disp" style="font-size:74px;margin-top:16px">Trolleys, totes<br><i>and laptop bags.</i></div>
+  <div style="display:flex;gap:18px;margin-top:30px;align-items:flex-end">
+   <div class="fplate" style="width:290px;height:560px;padding:22px"><img src="${P}vip-miro-66/photo.png"></div>
+   <div class="fplate" style="width:290px;height:560px;padding:22px"><img src="${P}skybags-stratos/stratos.jpg"></div>
+  </div>
+  <div class="body" style="font-size:30px;margin-top:24px"><b style="color:var(--t1)">VIP Miro Strolly 66</b> · MRP ₹12,500<br>+ 4 more bags from MRP ₹3,990</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

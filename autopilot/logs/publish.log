@@ -1,0 +1,234 @@
+2026-11-23 19:04:14 IST  Queued 2026-11-24-gurpurab-feed (feed) for 2026-11-24T09:30:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-24-gurpurab-feed-1.jpg
+2026-11-23 19:04:26 IST  Queued 2026-11-24-gurpurab-story (story) for 2026-11-24T09:35:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-24-gurpurab-story-1.jpg
+2026-11-23 21:48:04 IST  No IG_ACCESS_TOKEN in config.env - nothing can be published.
+2026-11-23 21:48:08 IST  No IG_ACCESS_TOKEN in config.env - nothing can be published.
+2026-11-23 21:51:33 IST  No IG_ACCESS_TOKEN in config.env - nothing can be published.
+2026-11-23 21:52:19 IST  No IG_ACCESS_TOKEN in config.env - nothing can be published.
+2026-11-23 22:38:52 IST  Token renewal failed: Invalid OAuth access token - Cannot parse access token (code 190, sub None)
+2026-11-23 23:47:45 IST  Queued 2026-11-25-who-we-are-feed (carousel) for 2026-11-25T13:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-1.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-2.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-3.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-4.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-5.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-6.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-7.jpg
+2026-11-23 23:48:00 IST  Queued 2026-11-25-who-we-are-story (story) for 2026-11-25T13:05:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-story-1.jpg
+2026-11-24 09:35:57 IST  Published 2026-11-24-gurpurab-feed (feed) -> https://www.instagram.com/p/DgHDoQoFH68/
+2026-11-24 09:36:11 IST  Published 2026-11-24-gurpurab-story (story) -> https://www.instagram.com/stories/bizwrapindia/4037211695193824913
+2026-11-24 10:31:52 IST  Queued 2026-11-24-gurpurab-wish-A-feed (feed) for 2026-11-24T12:30:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-24-gurpurab-wish-A-feed-1.jpg
+2026-11-24 10:32:06 IST  Queued 2026-11-24-gurpurab-wish-A-story (story) for 2026-11-24T12:35:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-24-gurpurab-wish-A-story-1.jpg
+2026-11-24 10:32:26 IST  Published 2026-11-24-gurpurab-wish-A-feed (feed) -> https://www.instagram.com/p/DgHKGfslwC7/
+2026-11-24 10:32:39 IST  Published 2026-11-24-gurpurab-wish-A-story (story) -> https://www.instagram.com/stories/bizwrapindia/4037240132575355144
+2026-11-24 14:49:39 IST  Queued 2026-11-25-who-we-are-feed (carousel) for 2026-11-25T07:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-1.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-2.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-3.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-4.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-5.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-6.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-feed-7.jpg
+2026-11-24 14:49:53 IST  Queued 2026-11-25-who-we-are-story (story) for 2026-11-25T07:05:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-25-who-we-are-story-1.jpg
+2026-11-25 07:24:49 IST  Error on 2026-11-25-who-we-are-feed (try 1): API access blocked. (code 200, sub 5258005)
+2026-11-25 07:24:49 IST  Error on 2026-11-25-who-we-are-story (try 1): API access blocked. (code 200, sub 5258005)
+2026-11-25 07:34:51 IST  Error on 2026-11-25-who-we-are-feed (try 2): API access blocked. (code 200, sub 5258005)
+2026-11-25 07:34:51 IST  Error on 2026-11-25-who-we-are-story (try 2): API access blocked. (code 200, sub 5258005)
+2026-11-25 07:44:53 IST  Error on 2026-11-25-who-we-are-feed (try 3): API access blocked. (code 200, sub 5258005)
+2026-11-25 07:44:54 IST  Error on 2026-11-25-who-we-are-story (try 3): API access blocked. (code 200, sub 5258005)
+2026-11-25 09:00:49 IST  Published 2026-11-25-who-we-are-feed (carousel) -> https://www.instagram.com/p/DgJkaOgJYlJ/
+2026-11-25 09:01:00 IST  Published 2026-11-25-who-we-are-story (story) -> https://www.instagram.com/stories/bizwrapindia/4037918791119487884
+2026-11-25 11:17:21 IST  LinkedIn connected for Aanchal . (key valid until 24 Jan 2027).
+2026-11-25 11:17:39 IST  LinkedIn error on 2026-11-25-who-we-are-feed (try 1): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20251001 is not active"}
+2026-11-25 11:18:16 IST  LinkedIn: published 2026-11-25-who-we-are-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7531232267289989120/
+2026-11-25 19:23:08 IST  Queued 2026-11-26-televisions-feed (carousel) for 2026-11-26T07:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-feed-1.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-feed-2.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-feed-3.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-feed-4.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-feed-5.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-feed-6.jpg
+2026-11-25 19:23:42 IST  Queued 2026-11-26-televisions-story (story) for 2026-11-26T07:05:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-26-televisions-story-1.jpg
+2026-11-26 08:04:00 IST  Published 2026-11-26-televisions-feed (carousel) -> https://www.instagram.com/p/DgMCtOPFwMY/
+2026-11-26 08:04:10 IST  Published 2026-11-26-televisions-story (story) -> https://www.instagram.com/stories/bizwrapindia/4038614968803475155
+2026-11-26 08:04:28 IST  LinkedIn: published 2026-11-26-televisions-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7531545881360363520/
+2026-11-26 08:14:40 IST  Facebook: published 2026-11-26-televisions-feed (carousel) -> https://www.facebook.com/1461184173743553_122108778051550471
+2026-11-26 08:14:42 IST  Facebook error on 2026-11-26-televisions-story (try 1): (#3) Application does not have the granular permission to make this API call. (code 3, sub None)
+2026-11-26 08:14:44 IST  Facebook: published 2026-11-26-televisions-feed (carousel) -> https://www.facebook.com/1461184173743553_122108778099550471
+2026-11-26 20:01:47 IST  Queued 2026-11-27-gold-silver-coins-feed (carousel) for 2026-11-27T07:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-1.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-2.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-3.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-4.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-5.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-6.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-feed-7.jpg
+2026-11-26 20:04:13 IST  Queued 2026-11-27-gold-silver-coins-story (story) for 2026-11-27T07:05:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-story-1.jpg
+2026-11-26 20:40:35 IST  Queued 2026-11-27-gold-silver-coins-reel (reel) for 2026-11-27T07:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-reel-1.mp4
+2026-11-26 20:46:53 IST  Queued 2026-11-27-gold-silver-coins-reel (reel) for 2026-11-27T07:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-27-gold-silver-coins-reel-1.mp4
+2026-11-27 07:01:34 IST  Published 2026-11-27-gold-silver-coins-feed (carousel) -> https://www.instagram.com/p/DgOgV2hCByx/
+2026-11-27 07:02:45 IST  Published 2026-11-27-gold-silver-coins-reel (reel) -> https://www.instagram.com/reel/DgOgcmcyrKR/
+2026-11-27 07:03:03 IST  Facebook: published 2026-11-27-gold-silver-coins-feed (carousel) -> https://www.facebook.com/1461184173743553_122109224331550471
+2026-11-27 07:03:07 IST  Facebook: published 2026-11-27-gold-silver-coins-reel (reel) -> https://www.facebook.com/1188019853906032
+2026-11-27 07:03:32 IST  LinkedIn: published 2026-11-27-gold-silver-coins-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7531892936469372928/
+2026-11-27 07:03:51 IST  LinkedIn: published 2026-11-27-gold-silver-coins-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7531893017306292224/
+2026-11-27 07:05:19 IST  Published 2026-11-27-gold-silver-coins-story (story) -> https://www.instagram.com/stories/bizwrapindia/4039310091718492993
+2026-11-27 07:05:23 IST  Facebook error on 2026-11-27-gold-silver-coins-story (try 1): (#3) Application does not have the granular permission to make this API call. (code 3, sub None)
+2026-11-27 22:42:42 IST  Queued 2026-11-28-dinner-sets-feed (carousel) for 2026-11-28T09:00:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-1.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-2.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-3.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-4.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-5.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-6.jpg, https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-feed-7.jpg
+2026-11-27 22:42:55 IST  Queued 2026-11-28-dinner-sets-story (story) for 2026-11-28T09:05:00+05:30: https://bizwrapindia-media.netlify.app/m/2026-11-28-dinner-sets-story-1.jpg
+2026-11-28 09:02:02 IST  Published 2026-11-28-dinner-sets-feed (carousel) -> https://www.instagram.com/p/DgRS7IoCBcK/
+2026-11-28 09:02:32 IST  Facebook: published 2026-11-28-dinner-sets-feed (carousel) -> https://www.facebook.com/1461184173743553_122109694881550471
+2026-11-28 09:02:58 IST  LinkedIn: published 2026-11-28-dinner-sets-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7532285380415483904/
+2026-11-28 09:08:23 IST  Published 2026-11-28-dinner-sets-story (story) -> https://www.instagram.com/stories/bizwrapindia/4040096731781164592
+2026-11-28 09:08:26 IST  Facebook error on 2026-11-28-dinner-sets-story (try 1): (#3) Application does not have the granular permission to make this API call. (code 3, sub None)
+2026-11-28 13:16:48 IST  Queued zz-stage-test (story) for 2030-01-01T07:00:00+05:30: 1 file(s) kept locally
+2026-11-28 16:38:10 IST  WhatsApp kit error on 2026-11-28-dinner-sets-feed (try 1): osascript: 191:253: execution error: Photos got an error: Can’t get POSIX file "/Users/aanchaljolly/.bizwrap-instagram/hosting/m/2026-11-28-dinner-sets-feed-1.jpg". (-1728)
+2026-11-28 16:38:29 IST  WhatsApp kit ready: 2026-11-28-dinner-sets-feed (Photos album 'BizWrap Daily' + Notes caption)
+2026-11-28 16:39:58 IST  WhatsApp kit: background iMessage permission test sent
+2026-11-28 16:40:06 IST  WhatsApp kit: background iMessage permission test sent
+2026-11-28 16:40:17 IST  WhatsApp kit: background iMessage permission test sent
+2026-11-28 19:57:35 IST  Queued 2026-11-29-team-unwrap-poll-feed (feed) for 2026-11-29T09:00:00+05:30: 1 file(s) kept locally
+2026-11-28 19:57:35 IST  Queued 2026-11-29-team-unwrap-poll-story (story) for 2026-11-29T09:05:00+05:30: 1 file(s) kept locally
+2026-11-29 10:38:31 IST  Published 2026-11-29-team-unwrap-poll-feed (feed) -> https://www.instagram.com/p/DgT-heXkZei/
+2026-11-29 10:47:53 IST  Published 2026-11-29-team-unwrap-poll-story (story) -> https://www.instagram.com/stories/bizwrapindia/4040867101342982671
+2026-11-29 10:47:57 IST  Facebook: published 2026-11-29-team-unwrap-poll-feed (feed) -> https://www.facebook.com/1461184173743553_122110127955550471
+2026-11-29 10:47:57 IST  Facebook error on 2026-11-29-team-unwrap-poll-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-11-29 10:53:40 IST  LinkedIn error on 2026-11-29-team-unwrap-poll-feed (try 1): <urlopen error [Errno 54] Connection reset by peer>
+2026-11-29 10:53:45 IST  WhatsApp kit ready: 2026-11-29-team-unwrap-poll-feed (Photos album 'BizWrap Daily' + Notes caption)
+2026-11-29 13:20:58 IST  LinkedIn: published 2026-11-29-team-unwrap-poll-feed -> https://www.linkedin.com/feed/update/urn:li:share:7532712694345265152/
+2026-11-29 22:35:23 IST  Queued 2026-11-30-premium-audio-reel (reel) for 2026-11-30T11:00:00+05:30: 1 file(s) kept locally
+2026-11-29 22:35:23 IST  Queued 2026-11-30-premium-audio-story (story) for 2026-11-30T11:05:00+05:30: 1 file(s) kept locally
+2026-11-30 11:01:36 IST  Published 2026-11-30-premium-audio-reel (reel) -> https://www.instagram.com/reel/DgWqLWmsK63/
+2026-11-30 11:01:42 IST  Facebook: published 2026-11-30-premium-audio-reel (reel) -> https://www.facebook.com/995842409815313
+2026-11-30 11:02:01 IST  LinkedIn: published 2026-11-30-premium-audio-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7533040115972202496/
+2026-11-30 11:02:10 IST  WhatsApp kit ready: 2026-11-30-premium-audio-reel (Photos album 'BizWrap Daily' + Notes caption)
+2026-11-30 11:07:32 IST  Published 2026-11-30-premium-audio-story (story) -> https://www.instagram.com/stories/bizwrapindia/4041606295983043442
+2026-11-30 11:07:32 IST  Facebook error on 2026-11-30-premium-audio-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-11-30 18:09:19 IST  Queued 2026-12-01-mixer-grinders-feed (carousel) for 2026-12-01T07:00:00+05:30: 7 file(s) kept locally
+2026-11-30 18:09:19 IST  Queued 2026-12-01-mixer-grinders-story (story) for 2026-12-01T07:05:00+05:30: 1 file(s) kept locally
+2026-12-01 07:41:57 IST  Error on 2026-12-01-mixer-grinders-feed (try 1): The read operation timed out
+2026-12-01 08:17:45 IST  Error on 2026-12-01-mixer-grinders-story (try 1): <urlopen error [Errno 54] Connection reset by peer>
+2026-12-01 09:03:06 IST  Facebook error on 2026-12-01-mixer-grinders-feed (try 1): The read operation timed out
+2026-12-01 09:03:06 IST  Facebook error on 2026-12-01-mixer-grinders-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-01 10:23:39 IST  LinkedIn error on 2026-12-01-mixer-grinders-feed (try 1): The read operation timed out
+2026-12-01 10:23:41 IST  WhatsApp kit ready: 2026-12-01-mixer-grinders-feed (Photos album 'BizWrap Daily' + Notes caption)
+2026-12-01 11:58:13 IST  Published 2026-12-01-mixer-grinders-feed (carousel) -> https://www.instagram.com/p/DgZVbujDTQn/
+2026-12-01 11:58:29 IST  Published 2026-12-01-mixer-grinders-story (story) -> https://www.instagram.com/stories/bizwrapindia/4042356748421208658
+2026-12-01 11:58:46 IST  Facebook: published 2026-12-01-mixer-grinders-feed (carousel) -> https://www.facebook.com/1461184173743553_122110936329550471
+2026-12-01 11:59:06 IST  LinkedIn: published 2026-12-01-mixer-grinders-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7533416868389310464/
+2026-12-01 18:52:21 IST  Queued 2026-12-02-gift-vouchers-feed (carousel) for 2026-12-02T07:00:00+05:30: 8 file(s) kept locally
+2026-12-01 18:52:22 IST  Queued 2026-12-02-gift-vouchers-story (story) for 2026-12-02T07:05:00+05:30: 1 file(s) kept locally
+2026-12-02 08:58:36 IST  Error on 2026-12-02-gift-vouchers-feed (try 1): The read operation timed out
+2026-12-02 08:58:52 IST  Published 2026-12-02-gift-vouchers-story (story) -> https://www.instagram.com/stories/bizwrapindia/4042991122892034436
+2026-12-02 08:59:08 IST  Facebook: published 2026-12-02-gift-vouchers-feed (carousel) -> https://www.facebook.com/1461184173743553_122111307807550471
+2026-12-02 08:59:08 IST  Facebook error on 2026-12-02-gift-vouchers-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-02 08:59:22 IST  LinkedIn: published 2026-12-02-gift-vouchers-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7533734025253957632/
+2026-12-02 09:01:13 IST  Published 2026-12-02-gift-vouchers-feed (carousel) -> https://www.instagram.com/p/Dgbl9hECa3-/
+2026-12-02 09:02:25 IST  WhatsApp Desktop send failed for 2026-12-02-gift-vouchers-feed: Command '['osascript', '-e', 'tell application "System Events" to keystroke "v" using command down']' timed out after 60 seconds
+2026-12-02 09:02:25 IST  WhatsApp kit ready: 2026-12-02-gift-vouchers-feed (Photos album 'BizWrap Daily' + Notes caption)
+2026-12-02 14:01:07 IST  Queued 2026-12-02-desk-upgrades-eve (carousel) for 2026-12-02T20:00:00+05:30: 4 file(s) kept locally
+2026-12-02 14:09:58 IST  Queued 2026-12-02-charging-gifts-reel (reel) for 2026-12-02T14:11:00+05:30: 1 file(s) kept locally
+2026-12-02 14:11:35 IST  Published 2026-12-02-charging-gifts-reel (reel) -> https://www.instagram.com/reel/DgcJgY2NihD/
+2026-12-02 14:11:40 IST  Facebook: published 2026-12-02-charging-gifts-reel (reel) -> https://www.facebook.com/1870137224177286
+2026-12-02 14:11:58 IST  LinkedIn: published 2026-12-02-charging-gifts-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7533812695939207168/
+2026-12-02 14:12:09 IST  WhatsApp Desktop send failed for 2026-12-02-charging-gifts-reel: 36:68: execution error: System Events got an error: osascript is not allowed to send keystrokes. (1002)
+2026-12-02 14:12:09 IST  WhatsApp kit ready: 2026-12-02-charging-gifts-reel (Photos album 'BizWrap Daily' + Notes caption)
+2026-12-02 14:27:08 IST  Queued 2026-12-02-charging-gifts-story (story) for 2026-12-02T14:29:00+05:30: 1 file(s) kept locally
+2026-12-02 14:27:08 IST  Queued 2026-12-02-desk-upgrades-story (story) for 2026-12-02T20:05:00+05:30: 1 file(s) kept locally
+2026-12-02 14:29:18 IST  Published 2026-12-02-charging-gifts-story (story) -> https://www.instagram.com/stories/bizwrapindia/4043157430912978515
+2026-12-02 14:29:18 IST  Facebook error on 2026-12-02-charging-gifts-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-02 14:43:46 IST  Queued 2026-12-02-charging-gifts-v2-reel (reel) for 2026-12-02T14:45:00+05:30: 1 file(s) kept locally
+2026-12-02 14:43:47 IST  Queued 2026-12-02-charging-gifts-v2-story (story) for 2026-12-02T14:50:00+05:30: 1 file(s) kept locally
+2026-12-02 14:45:57 IST  Published 2026-12-02-charging-gifts-v2-reel (reel) -> https://www.instagram.com/reel/DgcNaHXtU5J/
+2026-12-02 14:46:06 IST  Facebook: published 2026-12-02-charging-gifts-v2-reel (reel) -> https://www.facebook.com/1141509275329865
+2026-12-02 14:46:32 IST  LinkedIn: published 2026-12-02-charging-gifts-v2-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7533821393235296257/
+2026-12-02 14:47:42 IST  WhatsApp Desktop send failed for 2026-12-02-charging-gifts-v2-reel: Command '['osascript', '-e', 'tell application "System Events" to keystroke "v" using command down']' timed out after 60 seconds
+2026-12-02 14:47:42 IST  WhatsApp kit ready: 2026-12-02-charging-gifts-v2-reel (Photos album 'BizWrap Daily' + Notes caption)
+2026-12-02 14:50:22 IST  Published 2026-12-02-charging-gifts-v2-story (story) -> https://www.instagram.com/stories/bizwrapindia/4043168040799037181
+2026-12-02 14:50:22 IST  Facebook error on 2026-12-02-charging-gifts-v2-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-02 20:09:37 IST  Error on 2026-12-02-desk-upgrades-eve (try 1): The read operation timed out
+2026-12-02 20:09:55 IST  Facebook: published 2026-12-02-desk-upgrades-eve (carousel) -> https://www.facebook.com/1461184173743553_122111502285550471
+2026-12-02 20:09:55 IST  Facebook error on 2026-12-02-desk-upgrades-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-02 20:10:02 IST  LinkedIn: published 2026-12-02-desk-upgrades-eve -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7533902804420136960/
+2026-12-02 20:11:30 IST  Published 2026-12-02-desk-upgrades-eve (carousel) -> https://www.instagram.com/p/DgcytCij2Qz/
+2026-12-02 20:11:44 IST  Published 2026-12-02-desk-upgrades-story (story) -> https://www.instagram.com/stories/bizwrapindia/4043329794954247973
+2026-12-02 20:16:51 IST  Queued 2026-12-03-refrigerators-feed (carousel) for 2026-12-03T07:00:00+05:30: 7 file(s) kept locally
+2026-12-02 20:16:52 IST  Queued 2026-12-03-refrigerators-story (story) for 2026-12-03T07:05:00+05:30: 1 file(s) kept locally
+2026-12-02 20:16:52 IST  Queued 2026-12-03-room-heater-noon (feed) for 2026-12-03T13:00:00+05:30: 1 file(s) kept locally
+2026-12-02 20:16:52 IST  Queued 2026-12-03-room-heater-noon-story (story) for 2026-12-03T13:05:00+05:30: 1 file(s) kept locally
+2026-12-02 20:16:52 IST  Queued 2026-12-03-insulated-drinkware-eve (carousel) for 2026-12-03T20:00:00+05:30: 2 file(s) kept locally
+2026-12-02 20:16:52 IST  Queued 2026-12-03-insulated-drinkware-eve-story (story) for 2026-12-03T20:05:00+05:30: 1 file(s) kept locally
+2026-12-03 08:14:41 IST  Error on 2026-12-03-refrigerators-feed (try 1): The read operation timed out
+2026-12-03 08:15:00 IST  Published 2026-12-03-refrigerators-story (story) -> https://www.instagram.com/stories/bizwrapindia/4043693797401185583
+2026-12-03 08:15:17 IST  Facebook: published 2026-12-03-refrigerators-feed (carousel) -> https://www.facebook.com/1461184173743553_122111697927550471
+2026-12-03 08:15:17 IST  Facebook error on 2026-12-03-refrigerators-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-03 08:15:33 IST  LinkedIn: published 2026-12-03-refrigerators-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7534085387007279104/
+2026-12-03 08:22:04 IST  Published 2026-12-03-refrigerators-feed (carousel) -> https://www.instagram.com/p/DgeGQZiCA7A/
+2026-12-03 13:00:27 IST  Published 2026-12-03-room-heater-noon (feed) -> https://www.instagram.com/p/DgemL_IFjzB/
+2026-12-03 13:00:33 IST  Facebook: published 2026-12-03-room-heater-noon (feed) -> https://www.facebook.com/1461184173743553_122111767149550471
+2026-12-03 13:00:35 IST  LinkedIn: published 2026-12-03-room-heater-noon -> https://www.linkedin.com/feed/update/urn:li:share:7534157120544423936/
+2026-12-03 13:05:55 IST  Published 2026-12-03-room-heater-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4043840222375090474
+2026-12-03 13:05:55 IST  Facebook error on 2026-12-03-room-heater-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-03 23:08:43 IST  Published 2026-12-03-insulated-drinkware-eve (carousel) -> https://www.instagram.com/p/Dgfry5MEa32/
+2026-12-03 23:08:43 IST  Facebook error on 2026-12-03-insulated-drinkware-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-03 23:08:51 IST  Facebook: published 2026-12-03-insulated-drinkware-eve (carousel) -> https://www.facebook.com/1461184173743553_122111962953550471
+2026-12-03 23:08:56 IST  LinkedIn: published 2026-12-03-insulated-drinkware-eve -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7534310213898735616/
+2026-12-03 23:09:44 IST  Published 2026-12-03-insulated-drinkware-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4044144148135202637
+2026-12-03 23:10:41 IST  Queued 2026-12-04-wiwu-face-lock-feed (carousel) for 2026-12-04T07:00:00+05:30: 8 file(s) kept locally
+2026-12-03 23:10:41 IST  Queued 2026-12-04-wiwu-face-lock-story (story) for 2026-12-04T07:05:00+05:30: 1 file(s) kept locally
+2026-12-03 23:10:42 IST  Queued 2026-12-04-smartwatches-eve (carousel) for 2026-12-04T20:00:00+05:30: 2 file(s) kept locally
+2026-12-03 23:10:42 IST  Queued 2026-12-04-smartwatches-eve-story (story) for 2026-12-04T20:05:00+05:30: 1 file(s) kept locally
+2026-12-03 23:27:18 IST  Queued 2026-12-04-wiwu-face-lock-reel (reel) for 2026-12-04T13:00:00+05:30: 1 file(s) kept locally
+2026-12-03 23:27:18 IST  Queued 2026-12-04-wiwu-face-lock-reel-story (story) for 2026-12-04T13:05:00+05:30: 1 file(s) kept locally
+2026-12-04 07:39:46 IST  Error on 2026-12-04-wiwu-face-lock-feed (try 1): <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2026-12-04 07:39:46 IST  Error on 2026-12-04-wiwu-face-lock-story (try 1): <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2026-12-04 07:39:46 IST  Facebook error on 2026-12-04-wiwu-face-lock-feed (try 1): <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2026-12-04 07:39:46 IST  Facebook error on 2026-12-04-wiwu-face-lock-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-04 07:39:46 IST  LinkedIn error on 2026-12-04-wiwu-face-lock-feed (try 1): <urlopen error [Errno 8] nodename nor servname provided, or not known>
+2026-12-04 07:47:16 IST  Error on 2026-12-04-wiwu-face-lock-feed (try 2): <urlopen error [Errno 60] Operation timed out>
+2026-12-04 07:49:46 IST  Error on 2026-12-04-wiwu-face-lock-story (try 2): <urlopen error [Errno 60] Operation timed out>
+2026-12-04 07:50:04 IST  Facebook: published 2026-12-04-wiwu-face-lock-feed (carousel) -> https://www.facebook.com/1461184173743553_122112103809550471
+2026-12-04 07:50:22 IST  LinkedIn: published 2026-12-04-wiwu-face-lock-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7534441437837373441/
+2026-12-04 07:52:41 IST  Published 2026-12-04-wiwu-face-lock-feed (carousel) -> https://www.instagram.com/p/DggnteVjShT/
+2026-12-04 07:53:08 IST  Published 2026-12-04-wiwu-face-lock-story (story) -> https://www.instagram.com/stories/bizwrapindia/4044407507451292514
+2026-12-04 13:00:46 IST  Published 2026-12-04-wiwu-face-lock-reel (reel) -> https://www.instagram.com/reel/DghK-2apAPI/
+2026-12-04 13:00:52 IST  Facebook: published 2026-12-04-wiwu-face-lock-reel (reel) -> https://www.facebook.com/1674133420822753
+2026-12-04 13:01:13 IST  LinkedIn: published 2026-12-04-wiwu-face-lock-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7534519666552225792/
+2026-12-04 13:06:35 IST  Published 2026-12-04-wiwu-face-lock-reel-story (story) -> https://www.instagram.com/stories/bizwrapindia/4044565308719280490
+2026-12-04 13:06:35 IST  Facebook error on 2026-12-04-wiwu-face-lock-reel-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-04 20:00:38 IST  Error on 2026-12-04-smartwatches-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-04 20:00:45 IST  Facebook: published 2026-12-04-smartwatches-eve (carousel) -> https://www.facebook.com/1461184173743553_122112342567550471
+2026-12-04 20:00:50 IST  LinkedIn: published 2026-12-04-smartwatches-eve -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7534625267940638720/
+2026-12-04 20:06:21 IST  Error on 2026-12-04-smartwatches-eve (try 2): Application request limit reached (code 4, sub 2207051)
+2026-12-04 20:06:50 IST  Published 2026-12-04-smartwatches-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4044776766392545351
+2026-12-04 20:06:50 IST  Facebook error on 2026-12-04-smartwatches-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-04 20:12:20 IST  Error on 2026-12-04-smartwatches-eve (try 3): Application request limit reached (code 4, sub 2207051)
+2026-12-05 00:18:04 IST  Queued 2026-12-05-luggage-bags-feed (carousel) for 2026-12-05T09:00:00+05:30: 8 file(s) kept locally
+2026-12-05 00:18:04 IST  Queued 2026-12-05-luggage-bags-story (story) for 2026-12-05T09:05:00+05:30: 1 file(s) kept locally
+2026-12-05 00:18:04 IST  Queued 2026-12-05-copper-bottle-noon (feed) for 2026-12-05T13:00:00+05:30: 1 file(s) kept locally
+2026-12-05 00:18:04 IST  Queued 2026-12-05-copper-bottle-noon-story (story) for 2026-12-05T13:05:00+05:30: 1 file(s) kept locally
+2026-12-05 00:18:04 IST  Queued 2026-12-05-water-heater-eve (feed) for 2026-12-05T20:00:00+05:30: 1 file(s) kept locally
+2026-12-05 00:18:04 IST  Queued 2026-12-05-water-heater-eve-story (story) for 2026-12-05T20:05:00+05:30: 1 file(s) kept locally
+2026-12-05 09:02:18 IST  Error on 2026-12-05-luggage-bags-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-05 09:02:48 IST  Facebook: published 2026-12-05-luggage-bags-feed (carousel) -> https://www.facebook.com/1461184173743553_122112544809550471
+2026-12-05 09:03:02 IST  LinkedIn: published 2026-12-05-luggage-bags-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7534822112138792960/
+2026-12-05 09:10:13 IST  Error on 2026-12-05-luggage-bags-feed (try 2): Application request limit reached (code 4, sub 2207051)
+2026-12-05 09:10:29 IST  Published 2026-12-05-luggage-bags-story (story) -> https://www.instagram.com/stories/bizwrapindia/4045171291275244339
+2026-12-05 09:10:29 IST  Facebook error on 2026-12-05-luggage-bags-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-05 09:17:08 IST  Error on 2026-12-05-luggage-bags-feed (try 3): Application request limit reached (code 4, sub 2207051)
+2026-12-05 13:00:21 IST  Error on 2026-12-05-copper-bottle-noon (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-05 13:00:25 IST  Facebook: published 2026-12-05-copper-bottle-noon (feed) -> https://www.facebook.com/1461184173743553_122112597819550471
+2026-12-05 13:00:28 IST  LinkedIn: published 2026-12-05-copper-bottle-noon -> https://www.linkedin.com/feed/update/urn:li:share:7534881864809984000/
+2026-12-05 13:05:48 IST  Error on 2026-12-05-copper-bottle-noon (try 2): Application request limit reached (code 4, sub 2207051)
+2026-12-05 13:06:04 IST  Published 2026-12-05-copper-bottle-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4045289875699445148
+2026-12-05 13:06:04 IST  Facebook error on 2026-12-05-copper-bottle-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-05 13:11:23 IST  Error on 2026-12-05-copper-bottle-noon (try 3): Application request limit reached (code 4, sub 2207051)
+2026-12-05 20:00:22 IST  Error on 2026-12-05-water-heater-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-05 20:00:26 IST  Facebook: published 2026-12-05-water-heater-eve (feed) -> https://www.facebook.com/1461184173743553_122112731943550471
+2026-12-05 20:00:29 IST  LinkedIn: published 2026-12-05-water-heater-eve -> https://www.linkedin.com/feed/update/urn:li:share:7534987565012172800/
+2026-12-05 20:05:46 IST  Error on 2026-12-05-water-heater-eve (try 2): Application request limit reached (code 4, sub 2207051)
+2026-12-05 20:06:04 IST  Published 2026-12-05-water-heater-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4045501243875273359
+2026-12-05 20:06:05 IST  Facebook error on 2026-12-05-water-heater-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-05 20:11:21 IST  Error on 2026-12-05-water-heater-eve (try 3): Application request limit reached (code 4, sub 2207051)
+2026-12-05 20:52:32 IST  Corrected 2026-12-04-smartwatches-eve: was live on Instagram despite the error (https://www.instagram.com/p/Dgh7ESbCaiZ/)
+2026-12-05 20:52:33 IST  Corrected 2026-12-05-luggage-bags-feed: was live on Instagram despite the error (https://www.instagram.com/p/DgjWLOYj3_5/)
+2026-12-05 20:52:34 IST  Corrected 2026-12-05-copper-bottle-noon: was live on Instagram despite the error (https://www.instagram.com/p/DgjwYyvIM4F/)
+2026-12-05 20:52:35 IST  Corrected 2026-12-05-water-heater-eve: was live on Instagram despite the error (https://www.instagram.com/p/DgkhGD1FCVB/)
+2026-12-06 00:17:30 IST  Queued 2026-12-06-winter-bedding-feed (carousel) for 2026-12-06T09:00:00+05:30: 6 file(s) kept locally
+2026-12-06 00:17:30 IST  Queued 2026-12-06-winter-bedding-story (story) for 2026-12-06T09:05:00+05:30: 1 file(s) kept locally
+2026-12-06 00:17:30 IST  Queued 2026-12-06-hair-dryer-noon (feed) for 2026-12-06T13:00:00+05:30: 1 file(s) kept locally
+2026-12-06 00:17:31 IST  Queued 2026-12-06-hair-dryer-noon-story (story) for 2026-12-06T13:05:00+05:30: 1 file(s) kept locally
+2026-12-06 00:17:31 IST  Queued 2026-12-06-team-gift-poll-eve (feed) for 2026-12-06T20:00:00+05:30: 1 file(s) kept locally
+2026-12-06 00:17:31 IST  Queued 2026-12-06-team-gift-poll-eve-story (story) for 2026-12-06T20:05:00+05:30: 1 file(s) kept locally
+2026-12-06 09:01:06 IST  media_publish answered with an error for container 17957001912054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-06 09:01:29 IST  Error on 2026-12-06-winter-bedding-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-06 09:01:46 IST  Facebook: published 2026-12-06-winter-bedding-feed (carousel) -> https://www.facebook.com/1461184173743553_122112900129550471
+2026-12-06 09:01:58 IST  LinkedIn: published 2026-12-06-winter-bedding-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7535184231396970496/
+2026-12-06 09:07:00 IST  2026-12-06-winter-bedding-feed is already live on Instagram (https://www.instagram.com/p/Dgl5Mhul987/) - marked published, not posting again
+2026-12-06 09:07:15 IST  Published 2026-12-06-winter-bedding-story (story) -> https://www.instagram.com/stories/bizwrapindia/4045894448878286466
+2026-12-06 09:07:15 IST  Facebook error on 2026-12-06-winter-bedding-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-06 13:00:26 IST  media_publish answered with an error for container 17957037702054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-06 13:00:30 IST  Error on 2026-12-06-hair-dryer-noon (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-06 13:00:34 IST  Facebook: published 2026-12-06-hair-dryer-noon (feed) -> https://www.facebook.com/1461184173743553_122112944817550471
+2026-12-06 13:00:37 IST  LinkedIn: published 2026-12-06-hair-dryer-noon -> https://www.linkedin.com/feed/update/urn:li:share:7535244291451813888/
+2026-12-06 13:05:38 IST  2026-12-06-hair-dryer-noon is already live on Instagram (https://www.instagram.com/p/DgmUk3oj65G/) - marked published, not posting again
+2026-12-06 13:05:54 IST  Published 2026-12-06-hair-dryer-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4046014565549126327
+2026-12-06 13:05:54 IST  Facebook error on 2026-12-06-hair-dryer-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-06 23:29:11 IST  media_publish answered with an error for container 17957156016054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-06 23:29:16 IST  Error on 2026-12-06-team-gift-poll-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-06 23:29:16 IST  Facebook error on 2026-12-06-team-gift-poll-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-06 23:29:21 IST  Facebook: published 2026-12-06-team-gift-poll-eve (feed) -> https://www.facebook.com/1461184173743553_122113119177550471
+2026-12-06 23:29:24 IST  LinkedIn: published 2026-12-06-team-gift-poll-eve -> https://www.linkedin.com/feed/update/urn:li:share:7535402529975795712/
+2026-12-06 23:30:20 IST  Published 2026-12-06-team-gift-poll-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4046328825889626443

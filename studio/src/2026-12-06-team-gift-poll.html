@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.opts{display:flex;flex-direction:column;width:100%}
+.opt{display:flex;align-items:center;gap:30px;background:#fff;border:1px solid var(--ln);border-radius:4px;box-shadow:0 10px 30px rgba(10,63,46,.07)}
+.opt .k{font-family:'Fraunces',serif;font-weight:700;color:var(--t1);background:var(--ivory,#FBF7EF);border:1.5px solid var(--acc);border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.opt .t{font-weight:600;color:var(--t1);text-align:left}
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.vk{font-family:'Fraunces',serif;font-weight:700;color:var(--t1);border:1.5px solid var(--acc);border-radius:50%;width:70px;height:70px;font-size:36px;display:flex;align-items:center;justify-content:center;background:#FBF7EF}
+.vcard{display:flex;flex-direction:column;align-items:center;gap:18px;flex:1}
+.vname{font-weight:600;color:var(--t1);text-align:center;line-height:1.25}
+.vmrp{font-family:'Fraunces',serif;font-weight:700;color:var(--t1)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 6 Dec 2026 (Sun) slot C 20:00 poll card, Look B IVORY. Schedule: Poll "What should this year's team gift be?".
+   Third category: Dinnerware (last used 28 Nov, 8 days ago). Products (unused, not reserved):
+   NE-00822 La Opala Dinner Set 61 Pcs, MRP 6,495 (photo 2560 px, checked: yellow floral opalware set)
+   NE-14250 Larah Kohinoor 67-Piece Opalware Dinner Set, MRP 9,380 (own-site photo 830x589, shown below native size)
+   Swaps: Echo Dot / Fire TV Stick reserved for later in Dec; fitness items reserved for 9 Dec. */
+const P='../assets/products/';
+const card=(k,img,name,mrp,h,fs)=>`<div class="vcard"><div class="fplate" style="width:100%;height:${h}px;padding:20px"><img src="${P}${img}"></div>
+ <div style="display:flex;align-items:center;gap:18px"><span class="vk">${k}</span><div style="text-align:left"><div class="vname" style="font-size:${fs}px;text-align:left">${name}</div><div class="vmrp" style="font-size:${fs+4}px">MRP ₹${mrp}</div></div></div></div>`;
+const two=(h,fs)=>`<div style="display:flex;gap:36px;width:100%">${card('A','laopala-61/photo.jpg','La Opala<br>61-pc dinner set','6,495',h,fs)}${card('B','larah-kohinoor-67/photo.jpg','Larah Kohinoor<br>67-pc dinner set','9,380',h,fs)}</div>`;
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Sunday vote · Dinnerware</div>
+  <div class="disp" style="font-size:72px;margin-top:16px">What should this year's<br><i>team gift be?</i></div>
+  <div style="margin-top:36px;width:100%">${two(380,28)}</div>
+  <div class="body" style="margin-top:30px">Vote A or B in the comments. DM "GIFT" for bulk rates.</div>
+ </div>`}],
+story:{html:`<div class="bsmid center" style="top:420px;bottom:300px">
+  <div class="eyebrow" style="font-size:26px">Sunday vote · New post</div>
+  <div class="disp" style="font-size:80px;margin-top:20px">What should this year's<br><i>team gift be?</i></div>
+  <div style="margin-top:40px;width:100%">${two(440,30)}</div>
+  <div class="ctaem" style="margin-top:40px;font-size:30px;padding:20px 42px">Reply A or B · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

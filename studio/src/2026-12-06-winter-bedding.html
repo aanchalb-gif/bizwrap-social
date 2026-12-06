@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.split{display:flex;gap:44px;align-items:stretch;width:100%}
+.split .col{flex:1;display:flex;flex-direction:column;justify-content:center}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:40px;padding-top:24px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:14px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 6 Dec 2026 (Sun) slot A 09:00, Look B, IVORY tone (8 days after 28 Nov: not divisible by 3).
+   Category: Bedsheets & comforters (schedule 6 Dec).
+   SWAPS vs plan file: NE-01102 Classic Corner quilt and NE-01100 Crowning Touch BIAB are RESERVED for 27 Dec, NE-00251 Rangana Gold
+   blanket and NE-00224 Embrace comforter are RESERVED for 20 Dec, so none is used here. Replaced with unused Welspun items:
+   NE-01098 Ultima Ensemble: Double Dohar & Bedsheet Set (Geo Indigo), MRP 4,299 (photo tatacliq 1500x2000, checked)
+   NE-01091 Hygrocotton Double Bedsheet Set (Ornate White), MRP 3,499 (photo 1920x2560, checked)
+   NE-00160 Neo-Soft Double Bedsheet (Floral Multi), MRP 2,499 (photo 500x500, shown at about native size)
+   Dropped: Ultima BIAB / Ultima Dohar (data photo is a generic flipkart bedsheet shared by both), Soft Scape blanket (photo colour does not match, 480 px).
+   Facts only from data name/desc (HygroCotton technology; dohar + bedsheet gift set). */
+const P='../assets/products/welspun-2026-12-06/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(n,brand,name,img,pw,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 3 · ${brand}</div>
+  <div class="disp" style="font-size:64px;margin-top:16px;margin-bottom:34px">${name}</div>
+  <div class="split">
+   <div class="fplate" style="width:${pw}px;height:600px;padding:26px;flex:none"><img src="${P}${img}"></div>
+   <div class="col">
+    <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+    <div class="bulk">DM us for bulk rates</div>
+   </div>
+  </div>
+ </div>`});
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Bedsheets &amp; dohars · Winter gifting</div>
+  <div class="disp" style="font-size:96px;margin-top:22px">Warm wishes,<br><i>literally.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">Welspun bedding your team will use every single night.</div>
+  <div style="display:flex;gap:16px;margin-top:40px;align-items:flex-end">
+   ${['ensemble.jpg','hygro.jpg','neosoft.jpg'].map(f=>`<div class="fplate" style="width:290px;height:400px;padding:16px"><img src="${P}${f}"></div>`).join('')}
+  </div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Welspun','Welspun Ultima <i>Ensemble</i>','ensemble.jpg',420,['Double dohar + bedsheet','Gift set','Geo Indigo print'],'4,299'),
+prod(2,'Welspun','Welspun <i>Hygrocotton</i> bedsheet set','hygro.jpg',420,['Double bedsheet set','HygroCotton technology','Ornate White'],'3,499'),
+prod(3,'Welspun','Welspun <i>Neo-Soft</i> double bedsheet','neosoft.jpg',420,['Double bedsheet','Floral Multi'],'2,499'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning a winter thank-you?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Pick the set.<br><i>We'll do the rest.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Winter bedding</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Warm wishes,<br><i>literally.</i></div>
+  <div style="display:flex;gap:18px;margin-top:30px;align-items:flex-end">
+   <div class="fplate" style="width:290px;height:540px;padding:22px"><img src="${P}ensemble.jpg"></div>
+   <div class="fplate" style="width:290px;height:540px;padding:22px"><img src="${P}hygro.jpg"></div>
+  </div>
+  <div class="body" style="font-size:30px;margin-top:24px"><b style="color:var(--t1)">Welspun Ultima Ensemble</b> · MRP ₹4,299<br>+ 2 more sets from MRP ₹2,499</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
