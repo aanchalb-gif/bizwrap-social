@@ -38,7 +38,8 @@ jobs:
         run: |
           git config user.name "bizwrap-autopilot"
           git config user.email "autopilot@users.noreply.github.com"
-          git add autopilot/queue autopilot/logs
+          git add -A autopilot/queue
+          [ -d autopilot/logs ] && git add -A autopilot/logs || true
           git diff --cached --quiet && exit 0
           git commit -m "Publisher: update queue status" -q
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
