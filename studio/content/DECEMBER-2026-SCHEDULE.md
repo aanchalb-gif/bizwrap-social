@@ -25,7 +25,7 @@ Rules:
 | 5 Dec | Sat | ⏳ Luggage & bags (Safari trolleys swapped for Skybags Cityscape + VIP Miro: no correct Safari photo) (queued) | ⏳ Gift idea: Borosil Eco Colour copper bottle set (queued) | ⏳ Admin tip + Bajaj Pentacle 25 L water heater (swapped in: WiWU fingerprint pouch photos only 190 px; pouches still unused) (queued) |
 | 6 Dec | Sun | ⏳ Bedsheets & dohars: Welspun Ultima Ensemble, Hygrocotton, Neo-Soft (plan items reserved for 20/27 Dec) (queued) | ⏳ Gift idea: Portronics Zifro hair dryer (Zeno B reserved for 23 Dec) (queued) | ⏳ Poll card "What should this year's team gift be?": La Opala 61-pc vs Larah Kohinoor 67-pc dinner sets (queued) |
 | 7 Dec | Mon | Ovens & air fryers | 🎬 Budget picks ₹1,000–₹2,000 | HR tip: client gifts vs employee gifts |
-| 8 Dec | Tue | Soundbars | Gift idea: glass lunch-box set | Reminder: plan New Year orders early |
+| 8 Dec | Tue | ❌ Soundbars (not built: photo hosts blocked in cloud; retry) | ❌ Gift idea: glass lunch-box set (not built) | ⏳ Reminder: plan New Year orders early (queued) |
 | 9 Dec | Wed | Cookware & casseroles | 🎬 Wireless earbuds & headphones | Fitness gifts (gym bag, shaker, bottle) |
 | 10 Dec | Thu | Washing machines | Gift idea: Borosil Chai Time set (coins were already posted on 27 Nov, never repeat) | Premium hamper tiers (₹3k / ₹5k from catalogue) |
 | 11 Dec | Fri | Air purifiers | 🎬 Portable speakers | Tea & coffee sets |

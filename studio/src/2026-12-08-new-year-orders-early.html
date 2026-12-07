@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.steps{display:flex;flex-direction:column;gap:22px;width:100%;margin-top:40px;text-align:left}
+.step{display:flex;gap:26px;align-items:center;background:#fff;border:1.5px solid var(--acc);border-radius:6px;padding:26px 32px;box-shadow:0 20px 40px rgba(28,43,38,.08)}
+.step .n{font-family:'Fraunces',serif;font-weight:700;font-size:62px;color:var(--acc);line-height:1;min-width:60px}
+.step .t{font-size:31px;line-height:1.25;color:var(--t2)}
+.step .t b{color:var(--t1);display:block;font-family:'Fraunces',serif;font-size:38px;margin-bottom:2px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 8 Dec 2026 (Tue) slot C 20:00, Look B IVORY (10 days after 28 Nov). Schedule: "Reminder: plan New Year orders early".
+   Text-only, no products, no figures, no date or delivery promise (15 Dec cut-off not yet given by owner).
+   Slots A (soundbars) and B (lunch boxes) NOT built: cloud proxy blocks product-photo hosts. */
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">HR tip · Save this</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Plan New Year gifts<br><i>early.</i></div>
+  <div class="body" style="margin-top:14px">Three things to settle before you place the order.</div>
+  <div class="steps">
+   <div class="step"><div class="n">1</div><div class="t"><b>How many gifts</b>Clients, teams and every office location.</div></div>
+   <div class="step"><div class="n">2</div><div class="t"><b>Budget per gift</b>Set it for each list: clients and employees.</div></div>
+   <div class="step"><div class="n">3</div><div class="t"><b>Logo and delivery</b>Branding choice and addresses, city by city.</div></div>
+  </div>
+  <div class="body" style="margin-top:30px">Send us these three. DM "GIFT" for bulk rates.</div>
+ </div>`}],
+story:{html:`<div class="bsmid center" style="top:380px;bottom:300px">
+  <div class="eyebrow" style="font-size:26px">HR tip · New post</div>
+  <div class="disp" style="font-size:86px;margin-top:20px">Plan New Year<br><i>gifts early</i></div>
+  <div class="body" style="font-size:36px;margin-top:30px;max-width:860px"><b style="color:var(--t1)">1.</b> How many gifts<br><b style="color:var(--t1)">2.</b> Budget per gift<br><b style="color:var(--t1)">3.</b> Logo and delivery</div>
+  <div class="ctaem" style="margin-top:46px;font-size:30px;padding:20px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
