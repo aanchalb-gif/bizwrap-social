@@ -1,8 +1,11 @@
 name: Publish due posts
-# On-time trigger: cron-job.org calls workflow_dispatch at 07:00, 09:00, 13:00 and 20:00 IST.
-# The schedule lines below are a safety net (10 minutes later) in case a trigger is missed.
+# Runs on GitHub's own timer (below), by hand (workflow_dispatch), and whenever new queue items are pushed
+# to main (so "post now" = stage with publish_at a few minutes ahead and push). It only posts items that are due.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["autopilot/queue/**"]
   schedule:
     # GitHub starts these a few minutes late at most; the job then waits and posts exactly on time.
     - cron: "22 1 * * 1-5"   # 06:52 IST Mon-Fri  -> 07:00 post
