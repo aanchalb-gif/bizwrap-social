@@ -1,0 +1,76 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.split{display:flex;gap:44px;align-items:stretch;width:100%}
+.split .col{flex:1;display:flex;flex-direction:column;justify-content:center}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:40px;padding-top:24px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:14px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 7 Dec 2026 (Mon) slot A, built by hand at 10:10 IST (the 00:05 cloud run could not download photos). Look B, GREEN tone.
+   Ovens & air fryers. Plan products NE-14439 + NE-14452 kept; Prestige Air Flip (NE-02701) and Digioven (NE-02697) swapped out
+   (advert photo with printed text / interior-only photo) for NE-14440 Havells Bake Smart 28 L and NE-14443 Havells Stellar Chef 5.5 L. MRPs from data. */
+const P='../assets/products/airfryers/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(n,brand,name,img,pw,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 4 · ${brand}</div>
+  <div class="disp" style="font-size:64px;margin-top:16px;margin-bottom:34px">${name}</div>
+  <div class="split">
+   <div class="fplate" style="width:${pw}px;height:600px;padding:26px;flex:none"><img src="${P}${img}"></div>
+   <div class="col">
+    <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+    <div class="bulk">DM us for bulk rates</div>
+   </div>
+  </div>
+ </div>`});
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Year-end employee gifts · Ovens &amp; air fryers</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">Healthy snacks,<br><i>zero guilt.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">Kitchen gifts the whole family will use.</div>
+  <div style="display:flex;gap:18px;margin-top:40px;align-items:flex-end">
+   <div class="fplate" style="width:260px;height:300px;padding:18px"><img src="${P}havells-delicia.jpg"></div>
+   <div class="fplate" style="width:210px;height:300px;padding:18px"><img src="${P}havells-avanza.jpg"></div>
+   <div class="fplate" style="width:210px;height:300px;padding:18px"><img src="${P}havells-stellar-chef.jpg"></div>
+   <div class="fplate" style="width:240px;height:300px;padding:18px"><img src="${P}havells-bake-smart.jpg"></div>
+  </div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Havells','Prolife Delicia <i>dual air fryer</i>','havells-delicia.jpg',420,['10.5 L','Two baskets, two dishes','Digital controls'],'20,495'),
+prod(2,'Havells','Air Oven Avanza <i>6-in-1</i>','havells-avanza.jpg',400,['15 L','6-in-1 cooking','Digital controls'],'16,495'),
+prod(3,'Havells','Bake Smart <i>28 L OTG</i>','havells-bake-smart.jpg',420,['28 L oven toaster griller','1500 W','Bake, toast and grill'],'13,295'),
+prod(4,'Havells','Prolife Stellar Chef <i>air fryer</i>','havells-stellar-chef.jpg',380,['5.5 L','See-through window','Digital controls'],'10,695'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning year-end gifts?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">A gift the family<br><i>uses every day.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Ovens &amp; air fryers</div>
+  <div class="disp" style="font-size:74px;margin-top:16px">Healthy snacks,<br><i>zero guilt.</i></div>
+  <div class="body" style="font-size:34px;margin-top:12px">Kitchen gifts for the whole family.</div>
+  <div class="fplate" style="width:560px;height:520px;padding:22px;margin-top:26px"><img src="${P}havells-delicia.jpg"></div>
+  <div class="body" style="font-size:30px;margin-top:22px"><b style="color:var(--t1)">Havells Prolife Delicia dual air fryer</b> · MRP ₹20,495<br>+ 3 more Havells picks from MRP ₹10,695</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
