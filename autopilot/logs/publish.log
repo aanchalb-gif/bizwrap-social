@@ -236,3 +236,10 @@
 2026-12-07 00:07:16 IST  Queued 2026-12-07-client-vs-employee-eve-story (story) for 2026-12-07T20:05:00+05:30: 1 file(s) kept locally
 2026-12-07 10:04:59 IST  Queued 2026-12-07-ovens-airfryers-feed (carousel) for 2026-12-07T10:07:00+05:30: 7 file(s) kept locally
 2026-12-07 10:04:59 IST  Queued 2026-12-07-ovens-airfryers-story (story) for 2026-12-07T10:12:00+05:30: 1 file(s) kept locally
+2026-12-07 10:08:11 IST  media_publish answered with an error for container 17957240169054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-07 10:08:39 IST  Error on 2026-12-07-ovens-airfryers-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-07 10:08:53 IST  Facebook: published 2026-12-07-ovens-airfryers-feed (carousel) -> https://www.facebook.com/1461184173743553_122113258743550471
+2026-12-07 10:08:58 IST  LinkedIn: published 2026-12-07-ovens-airfryers-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7535563479949250560/
+2026-12-07 10:12:04 IST  2026-12-07-ovens-airfryers-feed is already live on Instagram (https://www.instagram.com/p/Dgolp8Pl9Rw/) - marked published, not posting again
+2026-12-07 10:12:23 IST  Published 2026-12-07-ovens-airfryers-story (story) -> https://www.instagram.com/stories/bizwrapindia/4046651967426489415
+2026-12-07 10:12:23 IST  Facebook error on 2026-12-07-ovens-airfryers-story (try 1): Facebook Page stories are not permitted for this app (skipped)

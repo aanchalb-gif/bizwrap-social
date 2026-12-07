@@ -22,7 +22,17 @@
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-07-ovens-airfryers-feed-6.jpg",
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-07-ovens-airfryers-feed-7.jpg"
   ],
-  "status": "queued",
-  "tries": 0,
-  "staged_at": "2026-12-07T10:04:59+05:30"
+  "status": "published",
+  "tries": 1,
+  "staged_at": "2026-12-07T10:04:59+05:30",
+  "last_error": "Application request limit reached (code 4, sub 2207051)",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122113258743550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122113258743550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7535563479949250560",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535563479949250560/",
+  "media_id": "17883365094632651",
+  "permalink": "https://www.instagram.com/p/Dgolp8Pl9Rw/",
+  "published_at": "2026-12-07T10:12:04+05:30"
 }

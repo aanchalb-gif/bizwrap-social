@@ -8,7 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-07-ovens-airfryers-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-07T10:04:59+05:30"
+  "staged_at": "2026-12-07T10:04:59+05:30",
+  "media_id": "18136629829882078",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4046651967426489415",
+  "published_at": "2026-12-07T10:12:23+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
