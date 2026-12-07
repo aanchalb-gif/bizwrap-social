@@ -248,3 +248,9 @@
 2026-12-07 13:43:40 IST  Facebook error on 2026-12-07-budget-picks-reel-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2026-12-07 13:43:46 IST  Facebook: published 2026-12-07-budget-picks-reel (reel) -> https://www.facebook.com/1679681900313783
 2026-12-07 13:43:58 IST  LinkedIn: published 2026-12-07-budget-picks-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7535617589302112256/
+2026-12-07 20:11:42 IST  media_publish answered with an error for container 17957341005054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-07 20:11:47 IST  Error on 2026-12-07-client-vs-employee-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-07 20:12:04 IST  Published 2026-12-07-client-vs-employee-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4046953808123131028
+2026-12-07 20:12:04 IST  Facebook error on 2026-12-07-client-vs-employee-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-07 20:12:09 IST  Facebook: published 2026-12-07-client-vs-employee-eve (feed) -> https://www.facebook.com/1461184173743553_122113449501550471
+2026-12-07 20:12:10 IST  LinkedIn: published 2026-12-07-client-vs-employee-eve -> https://www.linkedin.com/feed/update/urn:li:share:7535715282842165249/
