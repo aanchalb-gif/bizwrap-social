@@ -8,7 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-07-budget-picks-reel-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-07T10:21:44+05:30"
+  "staged_at": "2026-12-07T10:21:44+05:30",
+  "media_id": "17918617110489636",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4046758312461475850",
+  "published_at": "2026-12-07T13:43:40+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }

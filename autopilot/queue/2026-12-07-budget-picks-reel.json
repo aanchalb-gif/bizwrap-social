@@ -12,7 +12,16 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-07-budget-picks-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-07T10:21:44+05:30"
+  "staged_at": "2026-12-07T10:21:44+05:30",
+  "media_id": "17953471104358406",
+  "permalink": "https://www.instagram.com/reel/Dgo-N1AsJhG/",
+  "published_at": "2026-12-07T13:43:21+05:30",
+  "fb_status": "published",
+  "fb_id": "1679681900313783",
+  "fb_link": "https://www.facebook.com/1679681900313783",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7535617589302112256",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535617589302112256/"
 }
