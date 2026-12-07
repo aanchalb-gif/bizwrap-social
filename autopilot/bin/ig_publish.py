@@ -737,7 +737,7 @@ def run_facebook():
             json.dump(item, open(path, "w"), indent=2, ensure_ascii=False)
             continue
         try:
-            found = fb_already_live(item, page, ptok) if item.get("fb_tries") else None
+            found = fb_already_live(item, page, ptok)
             fid, link = found or fb_publish(item, page, ptok)
             item.update({"fb_status": "published", "fb_id": fid, "fb_link": link})
             log(f"Facebook: published {item['id']} ({item['type']}) -> {link or fid}")
