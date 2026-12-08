@@ -23,3 +23,4 @@
 | 2026-12-06 | A · Bedsheets & dohars | Carousel (6) + story | Welspun Ultima Ensemble ₹4,299, Hygrocotton bedsheet set ₹3,499, Neo-Soft bedsheet ₹2,499 | content/2026-12-06/ | queued for 09:00 / story 09:05 IST |
 | 2026-12-06 | B · Gift idea of the day (personal care) | Single image + story | Portronics Zifro high-speed hair dryer ₹6,999 | content/2026-12-06/ | queued for 13:00 / story 13:05 IST |
 | 2026-12-06 | C · Sunday poll | Single image + story | La Opala 61-pc ₹6,495 vs Larah Kohinoor 67-pc ₹9,380 dinner sets | content/2026-12-06/ | queued for 20:00 / story 20:05 IST |
+| 2026-12-09 | Wed | C only: fitness gifts queued 20:00 (+story 20:05); A cookware and B earbuds reel not built (no photo access) |

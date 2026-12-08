@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.pc{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.pc .nm{font-family:'Fraunces',serif;font-weight:700;font-size:38px;line-height:1.1;color:var(--t1);margin-top:22px}
+.pc .pm{font-family:'Fraunces',serif;font-weight:700;font-size:50px;color:var(--t1);margin-top:12px}
+.pc .pm small{font:600 22px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;color:var(--acc);margin-right:10px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 9 Dec 2026 (Wed) slot C 20:00, Look B IVORY (11 days after 28 Nov, not divisible by 3). Schedule: "Fitness gifts (gym bag, shaker, bottle)".
+   Built from local photos only (cloud cannot reach photo hosts). Products: NE-06603 Lifelong gym bag + towel, MRP 3,999; NE-06600 Lifelong Gym Gallon Bottle 1,800 ml, MRP 1,299. The shaker photo shows a real person, so the shaker stays unused. Photos 1500 px, shown far below native size. */
+const A='../assets/products/';
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Fitness gifts · Save this</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Gifts for the team<br><i>that never skips a workout.</i></div>
+  <div style="display:flex;gap:36px;margin-top:40px;width:100%">
+   <div class="pc"><div class="fplate" style="width:450px;height:450px;padding:20px"><img src="${A}lifelong-gym-bag/photo.jpg"></div>
+    <div class="nm">Lifelong gym bag<br><i>with towel</i></div><div class="pm"><small>MRP</small>₹3,999</div></div>
+   <div class="pc"><div class="fplate" style="width:450px;height:450px;padding:0"><img src="${A}lifelong-gallon-bottle/photo.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+    <div class="nm">Lifelong gym<br><i>gallon bottle</i>, 1,800 ml</div><div class="pm"><small>MRP</small>₹1,299</div></div>
+  </div>
+  <div class="body" style="margin-top:34px;font-size:28px">Your logo on the gift · GST invoicing · PAN-India delivery<br><b style="color:var(--t1)">DM "GIFT" for bulk rates</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Fitness gifts</div>
+  <div class="disp" style="font-size:76px;margin-top:16px">Gifts for the team<br><i>that never skips a workout.</i></div>
+  <div style="display:flex;gap:26px;margin-top:34px">
+   <div class="fplate" style="width:410px;height:410px;padding:16px"><img src="${A}lifelong-gym-bag/photo.jpg"></div>
+   <div class="fplate" style="width:410px;height:410px"><img src="${A}lifelong-gallon-bottle/photo.jpg" style="width:100%;height:100%;object-fit:cover"></div>
+  </div>
+  <div class="body" style="font-size:30px;margin-top:26px"><b style="color:var(--t1)">Gym bag + towel</b> MRP ₹3,999 · <b style="color:var(--t1)">Gallon bottle</b> MRP ₹1,299</div>
+  <div class="ctaem" style="margin-top:26px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
