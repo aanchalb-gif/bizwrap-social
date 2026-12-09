@@ -561,50 +561,24 @@
   {
    "date": "2026-12-09",
    "post": "2026-12-09-cookware-feed",
-   "model": null,
-   "ids": null
-  },
-  {
-   "date": "2026-12-09",
-   "post": "2026-12-09-cookware-feed",
-   "model": null,
-   "ids": null
-  },
-  {
-   "date": "2026-12-09",
-   "post": "2026-12-09-cookware-feed",
-   "model": null,
-   "ids": null
-  },
-  {
-   "date": "2026-12-09",
-   "post": "2026-12-09-cookware-feed",
-   "model": null,
-   "ids": null
+   "model": "Bonjour Grandeur casseroles, Kraft Futuretec Pro set, Skyline 5 L cooker, Cello Velvetto casseroles",
+   "ids": [
+    "NE-13481",
+    "NE-14132",
+    "NE-11651",
+    "NE-01203"
+   ]
   },
   {
    "date": "2026-12-09",
    "post": "2026-12-09-earbuds-reel",
-   "model": null,
-   "ids": null
-  },
-  {
-   "date": "2026-12-09",
-   "post": "2026-12-09-earbuds-reel",
-   "model": null,
-   "ids": null
-  },
-  {
-   "date": "2026-12-09",
-   "post": "2026-12-09-earbuds-reel",
-   "model": null,
-   "ids": null
-  },
-  {
-   "date": "2026-12-09",
-   "post": "2026-12-09-earbuds-reel",
-   "model": null,
-   "ids": null
+   "model": "Noise Pure Pods, Mivi DuoPods i7, Noise Aura Buds, Mivi DuoPods K6",
+   "ids": [
+    "BW-noise-pure-pods-wireless-open-ear-earbuds-with-airwave-techn",
+    "BW-mivi-duopods-i7-in-ear-ear-buds-wireless-the-3rd-dimension-o",
+    "BW-noise-aura-buds-in-ear-truly-wireless-earbuds-with-60h-of-pl",
+    "BW-mivi-duopods-vibe-earbuds-new-launch-60-hours-playtime-ai-en"
+   ]
   }
  ]
 }
