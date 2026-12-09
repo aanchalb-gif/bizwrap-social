@@ -8,10 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-09-cookware-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
   "staged_at": "2026-12-09T12:07:22+05:30",
   "fb_tries": 1,
   "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
-  "fb_status": "skipped"
+  "fb_status": "skipped",
+  "media_id": "18653971123061829",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4048162767370111237",
+  "published_at": "2026-12-09T12:14:08+05:30"
 }
