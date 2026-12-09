@@ -22,7 +22,7 @@
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-09-cookware-feed-6.jpg",
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-09-cookware-feed-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-09T12:07:22+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -31,5 +31,7 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122114049099550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7536319072767098881",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536319072767098881/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536319072767098881/",
+  "permalink": "https://www.instagram.com/p/Dgt9QNpjl8M/",
+  "published_at": "2026-12-09T12:10:28+05:30"
 }
