@@ -265,3 +265,8 @@
 2026-12-08 21:12:22 IST  2026-12-08-new-year-orders-eve is already live on Instagram (https://www.instagram.com/p/DgsUqeaIVf7/) - marked published, not posting again
 2026-12-09 00:07:08 IST  Queued 2026-12-09-fitness-gifts-eve (feed) for 2026-12-09T20:00:00+05:30: 1 file(s) kept locally
 2026-12-09 00:07:08 IST  Queued 2026-12-09-fitness-gifts-eve-story (story) for 2026-12-09T20:05:00+05:30: 1 file(s) kept locally
+2026-12-09 12:10:32 IST  media_publish answered with an error for container 17957742369054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-09 12:11:01 IST  Error on 2026-12-09-cookware-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-09 12:11:21 IST  Facebook: published 2026-12-09-cookware-feed (carousel) -> https://www.facebook.com/1461184173743553_122114049099550471
+2026-12-09 12:11:21 IST  Facebook error on 2026-12-09-cookware-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-09 12:11:25 IST  LinkedIn: published 2026-12-09-cookware-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7536319072767098881/

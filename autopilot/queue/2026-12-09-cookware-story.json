@@ -10,5 +10,8 @@
   ],
   "status": "queued",
   "tries": 0,
-  "staged_at": "2026-12-09T12:07:22+05:30"
+  "staged_at": "2026-12-09T12:07:22+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
