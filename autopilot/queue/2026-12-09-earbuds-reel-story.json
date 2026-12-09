@@ -8,7 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-09-earbuds-reel-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-09T12:25:35+05:30"
+  "staged_at": "2026-12-09T12:25:35+05:30",
+  "media_id": "18110861006196585",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4048188609492639600",
+  "published_at": "2026-12-09T13:05:26+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }

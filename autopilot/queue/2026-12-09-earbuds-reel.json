@@ -11,7 +11,16 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2026-12-09-earbuds-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-09T12:25:34+05:30"
+  "staged_at": "2026-12-09T12:25:34+05:30",
+  "media_id": "18079928786765575",
+  "permalink": "https://www.instagram.com/reel/DguDBZky4_y/",
+  "published_at": "2026-12-09T13:01:22+05:30",
+  "fb_status": "published",
+  "fb_id": "1785868002495855",
+  "fb_link": "https://www.facebook.com/1785868002495855",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7536331716009930752",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536331716009930752/"
 }
