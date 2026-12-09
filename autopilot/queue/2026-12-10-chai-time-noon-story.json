@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-10-chai-time-noon-story",
+  "type": "story",
+  "publish_at": "2026-12-10T13:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-10/2026-12-10-chai-time-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-10-chai-time-noon-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-10T00:07:47+05:30"
+}

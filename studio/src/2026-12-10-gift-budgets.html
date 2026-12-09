@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.tier{display:flex;gap:30px;align-items:center;width:100%;background:rgba(255,255,255,.08);border:1px solid var(--ln);border-radius:26px;padding:26px 34px;text-align:left}
+.tier .amt{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--acc);min-width:290px;white-space:nowrap}
+.tier .tx{font-size:30px;line-height:1.3;color:var(--t2)}
+.tier .tx b{color:var(--t1)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 10 Dec 2026 (Thu) slot C 20:00, GREEN tone. Designed gift-budget guide card (saveable). Schedule row: "Premium hamper tiers". Only product shown: NE-01625 DailyObjects Loop Universal Power Bank 10000 mAh, MRP 2,999 (photo 533x659, shown at 330 high). */
+const A='../assets/products/gifts-2026-12-10/';
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gift budget guide · Save this</div>
+  <div class="disp" style="font-size:78px;margin-top:16px">Pick the gift<br><i>by the budget.</i></div>
+  <div style="display:flex;flex-direction:column;gap:22px;margin-top:38px;width:100%">
+   <div class="tier"><div class="amt">₹1,000</div><div class="tx"><b>Everyday desk and kitchen gifts</b><br>Easy to brand, easy to send in bulk.</div></div>
+   <div class="tier"><div class="amt">₹3,000</div><div class="tx"><b>Useful tech</b>, for example the DailyObjects Loop power bank, 10000 mAh, MRP ₹2,999.</div><div class="fplate" style="width:220px;height:260px;padding:14px;flex:none"><img src="${A}loop-powerbank.jpg"></div></div>
+   <div class="tier"><div class="amt">₹5,000+</div><div class="tx"><b>Premium and appliance gifts</b><br>For long-service awards and client thank-yous.</div></div>
+  </div>
+  <div class="body" style="margin-top:30px;font-size:28px">Your logo on the gift · GST invoicing · PAN-India delivery<br><b style="color:var(--t1)">DM "GIFT" for bulk rates</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Save this</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Pick the gift<br><i>by the budget.</i></div>
+  <div style="display:flex;flex-direction:column;gap:22px;margin-top:40px;width:100%">
+   <div class="tier"><div class="amt" style="font-size:56px;min-width:200px">₹1,000</div><div class="tx"><b>Desk and kitchen gifts</b></div></div>
+   <div class="tier"><div class="amt" style="font-size:56px;min-width:200px">₹3,000</div><div class="tx"><b>Useful tech</b>, e.g. power bank MRP ₹2,999</div></div>
+   <div class="tier"><div class="amt" style="font-size:56px;min-width:200px">₹5,000+</div><div class="tx"><b>Premium and appliance gifts</b></div></div>
+  </div>
+  <div class="ctaem" style="margin-top:34px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
