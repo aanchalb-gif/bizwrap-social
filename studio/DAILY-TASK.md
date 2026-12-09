@@ -20,6 +20,13 @@ You run in Anthropic's cloud in a fresh checkout of the private repo github.com/
 - GitHub posts at 07:00 Mon-Fri / 09:00 Sat-Sun, 13:00 and 20:00 IST (it starts ~8 min early and waits). If you build a slot whose time has already passed, set publish_at to the next full quarter hour; a backup posting run happens 17 min after each slot.
 - Never write keys, tokens or passwords anywhere in the repo.
 
+## NEVER SKIP A SLOT + PHOTO CACHE (owner, 9 Dec 2026: "Nothing went live yesterday except HR Tip". Read first, overrides everything below)
+- On 7, 8 and 9 Dec this run built only slot C, because the cloud can't download product photos. That is NEVER acceptable. Every day MUST end with slots A, B and C (plus their stories) queued.
+- PHOTOS: do NOT download anything. Every unused top-500 product photo is already in the repo: studio/assets/cache/INDEX.json maps product id -> local JPEG (max 1400 px, white background). Pick products ONLY from ids that are in INDEX.json, and use those files (copy to assets/products/<slug>/ if you like). Still open each one (one contact sheet) to confirm it shows that exact product.
+- If the schedule row's products/category can't be filled from the cache, keep the slot and swap to another category that has cached, unused, correct photos (not used in the last 7 days). Say so in the summary. A slot may never be dropped because of photos.
+- If a slot still fails for any reason, stage a designed text card for that slot (tip, checklist, poll or "gift idea" using one cached product) so nothing is ever left empty, and put "SLOT FALLBACK" in the commit message.
+- The publish workflow checks at 06:45 IST that today's A, B and C are queued and fails (GitHub e-mails the owner) if any is missing.
+
 ## MIDNIGHT RUN + CREDIT BUDGET (owner, 4 Dec 2026; read first, overrides "evening" and "tomorrow" wording below)
 - This task now runs at about 00:05 IST. Everywhere below, "tomorrow" means THE IST DATE THAT HAS JUST STARTED (today's date when you run). Build that day's 2–3 slots (A 07:00/09:00, B 13:00, C 20:00) plus their stories in ONE batch, stage them all, and stop. Publishing happens later on its own at the slot times.
 - If the run starts late (the Mac was asleep) and a slot's time has already passed, build and stage it with publish_at set 2 minutes from now, then do the later slots as normal.

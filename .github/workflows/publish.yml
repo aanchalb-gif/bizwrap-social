@@ -17,6 +17,7 @@ on:
     - cron: "47 3 * * 0,6"   # 09:17 IST
     - cron: "47 7 * * *"     # 13:17 IST
     - cron: "47 14 * * *"    # 20:17 IST
+    - cron: "15 1 * * *"     # 06:45 IST daily: check today's 3 slots are queued
 concurrency:
   group: publish
   cancel-in-progress: false
@@ -29,6 +30,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet pillow
+      - name: Check today's 3 posts are queued (owner, 9 Dec 2026)
+        if: github.event_name == 'schedule' && github.event.schedule == '15 1 * * *'
+        run: |
+          python3 - <<'PY'
+          import json, glob, datetime, sys
+          today = (datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)).date().isoformat()
+          have = {"A": False, "B": False, "C": False}
+          for f in glob.glob(f"autopilot/queue/{today}-*.json"):
+              d = json.load(open(f))
+              if d.get("type") == "story": continue
+              i = d["id"]
+              if i.endswith("-eve"): have["C"] = True
+              elif i.endswith("-noon") or i.endswith("-reel"): have["B"] = True
+              else: have["A"] = True
+          missing = [k for k, v in have.items() if not v]
+          if missing:
+              print(f"::error::{today}: slot(s) {', '.join(missing)} NOT queued. Build them now (07:00/09:00 = A, 13:00 = B, 20:00 = C).")
+              sys.exit(1)
+          print(f"{today}: all 3 slots queued")
+          PY
       - name: Post to Instagram, Facebook Page and LinkedIn
         env:
           BIZWRAP_CLOUD: "1"
