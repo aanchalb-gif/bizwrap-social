@@ -22,7 +22,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-10-soundbars-feed-6.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-10-soundbars-feed-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-10T00:07:46+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -31,5 +31,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122114364957550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7536627943440220160",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536627943440220160/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536627943440220160/",
+  "media_id": "17920627350542472",
+  "permalink": "https://www.instagram.com/p/DgwJsl5FPAh/",
+  "published_at": "2026-12-10T08:55:24+05:30"
 }
