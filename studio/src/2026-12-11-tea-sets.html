@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{width:100%;height:100%;object-fit:contain;display:block}
+.row{display:flex;gap:30px;margin-top:40px;width:100%;justify-content:center}
+.it{width:300px;text-align:center}
+.it .n{font:700 26px 'Plus Jakarta Sans',sans-serif;color:var(--t1);margin-top:18px;line-height:1.25}
+.it .m{font-family:'Fraunces',serif;font-weight:700;font-size:48px;color:var(--t1);margin-top:8px}
+.it .m small{font:600 20px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;color:var(--acc);margin-right:8px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 11 Dec 2026 (Fri) slot C 20:00, IVORY. 3 Borosil tea sets under 2,000: Prime NE-14340 1,895, Lumina Gift NE-14339 1,845, Vista NE-13112 1,405. Photos shown at/below native. */
+const P='../assets/products/gifts-2026-12-11/';
+const it=(img,n,m,h=300)=>`<div class="it"><div class="fplate" style="width:300px;height:${h}px"><img src="${P}${img}"></div><div class="n">${n}</div><div class="m"><small>MRP</small>₹${m}</div></div>`;
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Save this · Gifts under ₹2,000</div>
+  <div class="disp" style="font-size:88px;margin-top:18px">Three tea sets<br><i>worth gifting.</i></div>
+  <div class="row">
+   ${it('borosil-prime.jpg','Borosil Prime<br>1 L kettle + 6 mugs','1,895')}
+   ${it('borosil-lumina.jpg','Borosil Lumina Gift Set<br>1 L kettle + 6 mugs','1,845')}
+   ${it('borosil-vista.jpg','Borosil Vista<br>1 L kettle + 4 mugs','1,405')}
+  </div>
+  <div class="body" style="margin-top:40px;font-size:28px">Your logo on the gift · GST invoicing · PAN-India delivery<br><b style="color:var(--t1)">DM "GIFT" for bulk rates</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Gifts under ₹2,000</div>
+  <div class="disp" style="font-size:78px;margin-top:16px">Three tea sets<br><i>worth gifting.</i></div>
+  <div class="fplate" style="width:640px;height:520px;margin-top:34px"><img src="${P}borosil-prime.jpg"></div>
+  <div class="body" style="font-size:32px;margin-top:26px"><b style="color:var(--t1)">Borosil Prime tea set</b> · MRP ₹1,895<br>+ 2 more from MRP ₹1,405</div>
+  <div class="ctaem" style="margin-top:26px;font-size:30px;padding:18px 42px">Save the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

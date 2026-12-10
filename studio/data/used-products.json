@@ -627,6 +627,78 @@
    "ids": [
     "NE-01625"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-air-purifiers",
+   "model": "Havells AP 400 air purifier",
+   "ids": [
+    "NE-14491"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-air-purifiers",
+   "model": "Qubo Q600 air purifier",
+   "ids": [
+    "NE-00163"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-air-purifiers",
+   "model": "Portronics Air X air purifier",
+   "ids": [
+    "NE-10684"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-speakers-reel",
+   "model": "Bose SoundLink Plus",
+   "ids": [
+    "NE-00045"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-speakers-reel",
+   "model": "Bose SoundLink Home",
+   "ids": [
+    "NE-00046"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-speakers-reel",
+   "model": "Bose SoundLink Max",
+   "ids": [
+    "NE-00047"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-tea-sets",
+   "model": "Borosil Prime tea set",
+   "ids": [
+    "NE-14340"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-tea-sets",
+   "model": "Borosil Lumina Gift Set",
+   "ids": [
+    "NE-14339"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "post": "2026-12-11-tea-sets",
+   "model": "Borosil Vista tea set",
+   "ids": [
+    "NE-13112"
+   ]
   }
  ]
 }

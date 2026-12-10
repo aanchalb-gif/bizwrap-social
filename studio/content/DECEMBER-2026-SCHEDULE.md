@@ -28,7 +28,7 @@ Rules:
 | 8 Dec | Tue | ❌ Soundbars (not built: photo hosts blocked in cloud; retry) | ❌ Gift idea: glass lunch-box set (not built) | ⏳ Reminder: plan New Year orders early (queued) |
 | 9 Dec | Wed | ❌ Cookware (not built: photo hosts blocked) | ❌ Earbuds reel (not built) | ⏳ Fitness gifts: Lifelong gym bag + gallon bottle (queued) |
 | 10 Dec | Thu | ⏳ Soundbars (swapped from washing machines: bad photos) | ⏳ Gift idea: Borosil Chai Time set | ⏳ Gift budget guide (₹1k/₹3k/₹5k+) |
-| 11 Dec | Fri | Air purifiers | 🎬 Portable speakers | Tea & coffee sets |
+| 11 Dec | Fri | ⏳ Air purifiers (queued) | ⏳ 🎬 Bose portable speakers reel (queued) | ⏳ Borosil tea sets under ₹2,000 (queued) |
 | 12 Dec | Sat | Year-end gift guide by budget | Gift idea: dinner set | Quiz: "Guess the gift" from a close-up |
 | 13 Dec | Sun | Kitchen appliances (kettles, toasters, induction) | Gift idea: insulated flask | Answer to the quiz + gifts for remote teams |
 | 14 Dec | Mon | Smartwatches & fitness bands | 🎬 Secret Santa gifts under ₹500 | Drinkware sets |
