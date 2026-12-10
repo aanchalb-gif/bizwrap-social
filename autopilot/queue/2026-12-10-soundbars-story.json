@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-10-soundbars-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-10T00:07:47+05:30"
+  "staged_at": "2026-12-10T00:07:47+05:30",
+  "media_id": "18232875553328095",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4048779048729760700",
+  "published_at": "2026-12-10T08:38:28+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }

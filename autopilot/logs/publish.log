@@ -289,3 +289,9 @@
 2026-12-10 00:07:47 IST  Queued 2026-12-10-chai-time-noon-story (story) for 2026-12-10T13:05:00+05:30: 1 file(s) kept locally
 2026-12-10 00:07:48 IST  Queued 2026-12-10-gift-budgets-eve (feed) for 2026-12-10T20:00:00+05:30: 1 file(s) kept locally
 2026-12-10 00:07:48 IST  Queued 2026-12-10-gift-budgets-eve-story (story) for 2026-12-10T20:05:00+05:30: 1 file(s) kept locally
+2026-12-10 08:37:48 IST  media_publish answered with an error for container 17957982054054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-10 08:38:13 IST  Error on 2026-12-10-soundbars-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-10 08:38:28 IST  Published 2026-12-10-soundbars-story (story) -> https://www.instagram.com/stories/bizwrapindia/4048779048729760700
+2026-12-10 08:38:41 IST  Facebook: published 2026-12-10-soundbars-feed (carousel) -> https://www.facebook.com/1461184173743553_122114364957550471
+2026-12-10 08:38:41 IST  Facebook error on 2026-12-10-soundbars-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-10 08:38:45 IST  LinkedIn: published 2026-12-10-soundbars-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7536627943440220160/
