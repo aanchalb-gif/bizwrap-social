@@ -10,7 +10,7 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-10-gift-budgets-eve-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-10T00:07:48+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -19,5 +19,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122114542347550471",
   "li_status": "published",
   "li_id": "urn:li:share:7536822713428934656",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7536822713428934656/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7536822713428934656/",
+  "media_id": "18653264827053447",
+  "permalink": "https://www.instagram.com/p/DgxiVYplBLb/",
+  "published_at": "2026-12-10T21:49:47+05:30"
 }
