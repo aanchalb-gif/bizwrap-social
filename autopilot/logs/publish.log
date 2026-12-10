@@ -303,3 +303,9 @@
 2026-12-10 14:59:11 IST  Facebook: published 2026-12-10-chai-time-noon (feed) -> https://www.facebook.com/1461184173743553_122114440611550471
 2026-12-10 14:59:12 IST  LinkedIn: published 2026-12-10-chai-time-noon -> https://www.linkedin.com/feed/update/urn:li:share:7536723684632449025/
 2026-12-10 14:59:56 IST  2026-12-10-chai-time-noon is already live on Instagram (https://www.instagram.com/p/Dgw1T5sFPTK/) - marked published, not posting again
+2026-12-10 21:32:17 IST  media_publish answered with an error for container 17958129342054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-10 21:32:22 IST  Error on 2026-12-10-gift-budgets-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-10 21:32:37 IST  Published 2026-12-10-gift-budgets-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4049168688154423009
+2026-12-10 21:32:37 IST  Facebook error on 2026-12-10-gift-budgets-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-10 21:32:41 IST  Facebook: published 2026-12-10-gift-budgets-eve (feed) -> https://www.facebook.com/1461184173743553_122114542347550471
+2026-12-10 21:32:42 IST  LinkedIn: published 2026-12-10-gift-budgets-eve -> https://www.linkedin.com/feed/update/urn:li:share:7536822713428934656/
