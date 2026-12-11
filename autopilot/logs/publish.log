@@ -316,3 +316,9 @@
 2026-12-11 00:11:20 IST  Queued 2026-12-11-speakers-reel-story (story) for 2026-12-11T13:05:00+05:30: 1 file(s) kept locally
 2026-12-11 00:11:20 IST  Queued 2026-12-11-tea-sets-eve (feed) for 2026-12-11T20:00:00+05:30: 1 file(s) kept locally
 2026-12-11 00:11:21 IST  Queued 2026-12-11-tea-sets-eve-story (story) for 2026-12-11T20:05:00+05:30: 1 file(s) kept locally
+2026-12-11 08:31:04 IST  media_publish answered with an error for container 17958233787054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-11 08:31:26 IST  Error on 2026-12-11-air-purifiers-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-11 08:31:47 IST  Published 2026-12-11-air-purifiers-story (story) -> https://www.instagram.com/stories/bizwrapindia/4049500433089747375
+2026-12-11 08:32:01 IST  Facebook: published 2026-12-11-air-purifiers-feed (carousel) -> https://www.facebook.com/1461184173743553_122114688681550471
+2026-12-11 08:32:01 IST  Facebook error on 2026-12-11-air-purifiers-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-11 08:32:07 IST  LinkedIn: published 2026-12-11-air-purifiers-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7536988658894209024/
