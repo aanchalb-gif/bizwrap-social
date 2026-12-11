@@ -1,0 +1,59 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:64px;color:var(--t1);margin-top:22px}
+.mrp2 small{font:600 24px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;color:var(--acc);margin-right:12px}
+.tier{display:flex;gap:30px;align-items:center;width:100%;background:#fff;border:1px solid var(--ln);border-radius:26px;padding:26px 34px;text-align:left}
+.tier .amt{font-family:'Fraunces',serif;font-weight:700;font-size:46px;color:var(--acc);min-width:300px;white-space:nowrap}
+.tier .tx{font-size:28px;line-height:1.3;color:var(--t2)}
+.tier .tx b{color:var(--t1)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 12 Dec 2026 (Sat) slot A 09:00, IVORY. Year-end gift guide by budget. Products: Bonjour Pristine flask 2000 ml NE-13695 MRP 1,715; Portronics Decibel 20 soundbar BW-decibel-20 MRP 2,999; Amazon Fire TV Stick BW-amazon-fire-tv-stick-alexa MRP 5,499. Photos 1000-1200 px shown <=620. */
+const P='../assets/products/gifts-2026-12-12/';
+const prod=(eb,hd,img,name,sub,mrp)=>({html:`<div class="bmid center">
+  <div class="eyebrow">${eb}</div>
+  <div class="disp" style="font-size:80px;margin-top:14px">${hd}</div>
+  <div class="fplate" style="width:640px;height:520px;padding:18px;margin-top:34px"><img src="${P}${img}"></div>
+  <div class="disp" style="font-size:44px;margin-top:26px">${name}</div>
+  <div class="body" style="font-size:27px;margin-top:6px">${sub}</div>
+  <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+ </div>`});
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Year-end gift guide · Save this</div>
+  <div class="disp" style="font-size:84px;margin-top:16px">Pick the gift<br><i>by the budget.</i></div>
+  <div style="display:flex;flex-direction:column;gap:24px;margin-top:44px;width:100%">
+   <div class="tier"><div class="amt">Up to ₹2,000</div><div class="tx"><b>A flask that gets used daily</b><br>Easy to brand, easy to send in bulk.</div></div>
+   <div class="tier"><div class="amt">Up to ₹3,000</div><div class="tx"><b>Useful tech</b> for a desk or a living room.</div></div>
+   <div class="tier"><div class="amt">₹5,000+</div><div class="tx"><b>A premium pick</b> for long-service awards and client thank-yous.</div></div>
+  </div>
+  <div class="body" style="margin-top:34px;font-size:28px">Swipe for one real pick in each budget →</div>
+ </div>`},
+prod('Up to ₹2,000','The flask<br><i>everyone uses.</i>','NE-13695.jpg','Bonjour Pristine Platinium','S.S. double wall insulated flask, 2000 ml','1,715'),
+prod('Up to ₹3,000','Sound for<br><i>any desk.</i>','BW-decibel-20.jpg','Portronics Decibel 20','16W wireless Bluetooth soundbar, 3.5 mm aux slot','2,999'),
+prod('₹5,000 and above','Make the<br><i>TV smarter.</i>','BW-amazon-fire-tv-stick-alexa.jpg','Amazon Fire TV Stick','With Alexa Voice Remote','5,499'),
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning year-end gifts?</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Your budget,<br><i>our range.</i></div>
+  <div class="body" style="font-size:32px;line-height:1.7;margin-top:40px;text-align:left;display:inline-block">✓ GST invoicing with input credit<br>✓ Logo branding: laser, UV, printing, embroidery<br>✓ One dedicated account manager, quote to delivery<br>✓ PAN-India and multi-location delivery<br>✓ Bulk orders from 50 to 50,000 units</div>
+  <div class="ctaem" style="margin-top:44px;font-size:34px;padding:20px 48px">DM "GIFT" for bulk rates</div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Save this</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Pick the gift<br><i>by the budget.</i></div>
+  <div style="display:flex;flex-direction:column;gap:22px;margin-top:40px;width:100%">
+   <div class="tier"><div class="amt" style="font-size:44px;min-width:250px">≤ ₹2,000</div><div class="tx"><b>Bonjour flask</b> · MRP ₹1,715</div></div>
+   <div class="tier"><div class="amt" style="font-size:44px;min-width:250px">≤ ₹3,000</div><div class="tx"><b>Portronics Decibel 20</b> · MRP ₹2,999</div></div>
+   <div class="tier"><div class="amt" style="font-size:44px;min-width:250px">₹5,000+</div><div class="tx"><b>Amazon Fire TV Stick</b> · MRP ₹5,499</div></div>
+  </div>
+  <div class="ctaem" style="margin-top:36px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

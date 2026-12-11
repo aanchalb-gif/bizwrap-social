@@ -25,3 +25,4 @@
 | 2026-12-06 | C · Sunday poll | Single image + story | La Opala 61-pc ₹6,495 vs Larah Kohinoor 67-pc ₹9,380 dinner sets | content/2026-12-06/ | queued for 20:00 / story 20:05 IST |
 | 2026-12-09 | Wed | C only: fitness gifts queued 20:00 (+story 20:05); A cookware and B earbuds reel not built (no photo access) |
 - 2026-12-10 | Thu | slots A soundbars carousel 07:00, B Borosil Chai Time 13:00, C gift budget guide 20:00 (+stories) | queued
+- 2026-12-12 | Sat | A gift guide by budget 09:00, B Larah dinner set 13:00, C guess-the-gift quiz 20:00 (+stories) | queued
