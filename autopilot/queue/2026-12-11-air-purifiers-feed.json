@@ -20,7 +20,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-11-air-purifiers-feed-5.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-11-air-purifiers-feed-6.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-11T00:11:20+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -29,5 +29,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122114688681550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7536988658894209024",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536988658894209024/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536988658894209024/",
+  "media_id": "18143184073729260",
+  "permalink": "https://www.instagram.com/p/DgytuQXIQt1/",
+  "published_at": "2026-12-11T08:34:36+05:30"
 }
