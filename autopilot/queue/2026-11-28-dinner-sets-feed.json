@@ -34,5 +34,6 @@
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7532285380415483904",
   "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532285380415483904/",
-  "wa_status": "ready"
+  "wa_status": "ready",
+  "lip_status": "skipped"
 }

@@ -16,5 +16,6 @@
   "published_at": "2026-11-26T08:04:10+05:30",
   "fb_tries": 1,
   "fb_last_error": "(#3) Application does not have the granular permission to make this API call. (code 3, sub None)",
-  "fb_status": "skipped"
+  "fb_status": "skipped",
+  "lip_status": "skipped"
 }

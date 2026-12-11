@@ -22,5 +22,6 @@
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7531893017306292224",
   "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531893017306292224/",
-  "wa_status": "skipped"
+  "wa_status": "skipped",
+  "lip_status": "skipped"
 }

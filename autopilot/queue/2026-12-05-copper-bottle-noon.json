@@ -22,5 +22,6 @@
   "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7534881864809984000/",
   "media_id": "17924331147241652",
   "permalink": "https://www.instagram.com/p/DgjwYyvIM4F/",
-  "note": "5 Dec fix: was live despite API error"
+  "note": "5 Dec fix: was live despite API error",
+  "lip_status": "skipped"
 }

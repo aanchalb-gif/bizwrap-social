@@ -50,7 +50,7 @@ jobs:
               sys.exit(1)
           print(f"{today}: all 3 slots queued")
           PY
-      - name: Post to Instagram, Facebook Page and LinkedIn
+      - name: Post to Instagram, Facebook Page, LinkedIn profile and LinkedIn Page
         env:
           BIZWRAP_CLOUD: "1"
           BIZWRAP_HOME: ${{ github.workspace }}/autopilot
@@ -62,6 +62,9 @@ jobs:
           LI_ACCESS_TOKEN: ${{ secrets.LI_ACCESS_TOKEN }}
           LI_MEMBER_URN: ${{ secrets.LI_MEMBER_URN }}
           LI_EXPIRES_AT: ${{ secrets.LI_EXPIRES_AT }}
+          LIP_ACCESS_TOKEN: ${{ secrets.LIP_ACCESS_TOKEN }}
+          LIP_ORG_URN: ${{ secrets.LIP_ORG_URN }}
+          LIP_EXPIRES_AT: ${{ secrets.LIP_EXPIRES_AT }}
         run: autopilot/bin/cloud_run.sh
       - name: Save queue status back to the repo
         if: always()

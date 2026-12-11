@@ -24,5 +24,6 @@
   "wa_status": "ready",
   "li_status": "published",
   "li_id": "urn:li:share:7532712694345265152",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7532712694345265152/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7532712694345265152/",
+  "lip_status": "skipped"
 }

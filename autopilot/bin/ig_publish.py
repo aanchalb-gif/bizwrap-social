@@ -26,7 +26,8 @@ HOME = os.environ.get("BIZWRAP_HOME") or os.path.expanduser("~/.bizwrap-instagra
 CLOUD = bool(os.environ.get("BIZWRAP_CLOUD"))
 ALERTS = []
 SECRET_KEYS = ("IG_ACCESS_TOKEN", "IG_USER_ID", "API_BASE", "FB_PAGE_ID", "FB_PAGE_TOKEN",
-               "LI_ACCESS_TOKEN", "LI_MEMBER_URN", "LI_EXPIRES_AT", "TOKEN_REFRESHED_AT")
+               "LI_ACCESS_TOKEN", "LI_MEMBER_URN", "LI_EXPIRES_AT", "TOKEN_REFRESHED_AT",
+               "LIP_ACCESS_TOKEN", "LIP_ORG_URN", "LIP_EXPIRES_AT")
 CFG = os.path.join(HOME, "config.env")
 QUEUE = os.path.join(HOME, "queue")
 HOST_DIR = os.path.join(HOME, "hosting")
@@ -857,16 +858,22 @@ def li_publish(item, owner, tok):
 
 
 def run_linkedin():
+    """Post to the owner's LinkedIn profile (li_*) and, once connected, the company Page (lip_*)."""
     cfg = load_cfg()
-    tok, owner = cfg.get("LI_ACCESS_TOKEN"), cfg.get("LI_MEMBER_URN")
+    run_linkedin_target(cfg.get("LI_ACCESS_TOKEN"), cfg.get("LI_MEMBER_URN"), cfg.get("LI_EXPIRES_AT"),
+                        "li", "LinkedIn", "Ask Claude to reconnect LinkedIn.")
+    run_linkedin_target(cfg.get("LIP_ACCESS_TOKEN"), cfg.get("LIP_ORG_URN"), cfg.get("LIP_EXPIRES_AT"),
+                        "lip", "LinkedIn Page", "Ask Claude to reconnect the LinkedIn Page.")
+
+
+def run_linkedin_target(tok, owner, exp, pre, label, fix):
     if not tok or not owner or not os.path.isdir(QUEUE):
         return
     now = datetime.datetime.now(IST)
-    exp = cfg.get("LI_EXPIRES_AT")
     if exp:
         left = (datetime.datetime.fromisoformat(exp) - now).days
         if left <= 7 and now.hour == 10 and now.minute < 10:
-            notify("BizWrap LinkedIn", f"LinkedIn connection expires in {left} days - ask Claude to reconnect LinkedIn.")
+            notify(f"BizWrap {label}", f"{label} connection expires in {left} days - {fix}")
         if left < 0:
             return
     for fn in sorted(os.listdir(QUEUE)):
@@ -878,26 +885,26 @@ def run_linkedin():
         except ValueError:
             continue
         if item.get("type") in ("story",) or item.get("status") in ("hold", "skipped_late") \
-                or item.get("li_status") in ("published", "failed", "skipped"):
+                or item.get(f"{pre}_status") in ("published", "failed", "skipped"):
             continue
         when = datetime.datetime.fromisoformat(item["publish_at"])
         if when > now:
             continue
         if (now - when).total_seconds() > 12 * 3600 or not item.get("media_urls"):
-            item["li_status"] = "skipped"
+            item[f"{pre}_status"] = "skipped"
             json.dump(item, open(path, "w"), indent=2, ensure_ascii=False)
             continue
         try:
             pid, link = li_publish(item, owner, tok)
-            item.update({"li_status": "published", "li_id": pid, "li_link": link})
-            log(f"LinkedIn: published {item['id']} -> {link or pid}")
+            item.update({f"{pre}_status": "published", f"{pre}_id": pid, f"{pre}_link": link})
+            log(f"{label}: published {item['id']} -> {link or pid}")
         except Exception as e:  # noqa: BLE001
-            item["li_tries"] = item.get("li_tries", 0) + 1
-            item["li_last_error"] = str(e)
-            if item["li_tries"] >= MAX_TRIES:
-                item["li_status"] = "failed"
-                notify("BizWrap LinkedIn", f"Could not post {item['id']} to LinkedIn: {str(e)[:120]}")
-            log(f"LinkedIn error on {item['id']} (try {item['li_tries']}): {e}")
+            item[f"{pre}_tries"] = item.get(f"{pre}_tries", 0) + 1
+            item[f"{pre}_last_error"] = str(e)
+            if item[f"{pre}_tries"] >= MAX_TRIES:
+                item[f"{pre}_status"] = "failed"
+                notify(f"BizWrap {label}", f"Could not post {item['id']} to {label}: {str(e)[:120]}")
+            log(f"{label} error on {item['id']} (try {item[f'{pre}_tries']}): {e}")
         json.dump(item, open(path, "w"), indent=2, ensure_ascii=False)
 
 
