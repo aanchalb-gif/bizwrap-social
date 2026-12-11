@@ -11,7 +11,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-11-speakers-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-11T00:11:20+05:30"
+  "staged_at": "2026-12-11T00:11:20+05:30",
+  "media_id": "18104487701538248",
+  "permalink": "https://www.instagram.com/reel/DgzTNEgNgOH/",
+  "published_at": "2026-12-11T13:59:03+05:30",
+  "fb_status": "published",
+  "fb_id": "1190382606976243",
+  "fb_link": "https://www.facebook.com/1190382606976243",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7537071089118785536",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537071089118785536/"
 }
