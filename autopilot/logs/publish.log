@@ -328,3 +328,9 @@
 2026-12-11 13:59:23 IST  Facebook error on 2026-12-11-speakers-reel-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2026-12-11 13:59:28 IST  Facebook: published 2026-12-11-speakers-reel (reel) -> https://www.facebook.com/1190382606976243
 2026-12-11 13:59:40 IST  LinkedIn: published 2026-12-11-speakers-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7537071089118785536/
+2026-12-11 21:24:33 IST  media_publish answered with an error for container 17958373587054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-11 21:24:37 IST  Error on 2026-12-11-tea-sets-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-11 21:24:53 IST  Published 2026-12-11-tea-sets-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4049889589481322655
+2026-12-11 21:24:53 IST  Facebook error on 2026-12-11-tea-sets-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-11 21:24:58 IST  Facebook: published 2026-12-11-tea-sets-eve (feed) -> https://www.facebook.com/1461184173743553_122114866587550471
+2026-12-11 21:24:59 IST  LinkedIn: published 2026-12-11-tea-sets-eve -> https://www.linkedin.com/feed/update/urn:li:share:7537183159583604736/
