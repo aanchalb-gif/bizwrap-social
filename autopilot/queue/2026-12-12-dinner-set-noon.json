@@ -10,7 +10,7 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-12-dinner-set-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-12T00:07:56+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -19,5 +19,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122115069441550471",
   "li_status": "published",
   "li_id": "urn:li:share:7537440575063748608",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7537440575063748608/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7537440575063748608/",
+  "media_id": "17917440399664447",
+  "permalink": "https://www.instagram.com/p/Dg17Ud6ESOZ/",
+  "published_at": "2026-12-12T14:37:44+05:30"
 }
