@@ -341,3 +341,9 @@
 2026-12-12 00:07:56 IST  Queued 2026-12-12-dinner-set-noon-story (story) for 2026-12-12T13:05:00+05:30: 1 file(s) kept locally
 2026-12-12 00:07:56 IST  Queued 2026-12-12-guess-gift-eve (feed) for 2026-12-12T20:00:00+05:30: 1 file(s) kept locally
 2026-12-12 00:07:56 IST  Queued 2026-12-12-guess-gift-eve-story (story) for 2026-12-12T20:05:00+05:30: 1 file(s) kept locally
+2026-12-12 10:24:15 IST  media_publish answered with an error for container 17958513600054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-12 10:24:32 IST  Error on 2026-12-12-gift-guide-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-12 10:24:45 IST  Published 2026-12-12-gift-guide-story (story) -> https://www.instagram.com/stories/bizwrapindia/4050282120383458379
+2026-12-12 10:24:54 IST  Facebook: published 2026-12-12-gift-guide-feed (carousel) -> https://www.facebook.com/1461184173743553_122115018315550471
+2026-12-12 10:24:54 IST  Facebook error on 2026-12-12-gift-guide-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-12 10:24:57 IST  LinkedIn: published 2026-12-12-gift-guide-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7537379444538187777/
