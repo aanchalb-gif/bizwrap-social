@@ -30,7 +30,7 @@ Rules:
 | 10 Dec | Thu | ⏳ Soundbars (swapped from washing machines: bad photos) | ⏳ Gift idea: Borosil Chai Time set | ⏳ Gift budget guide (₹1k/₹3k/₹5k+) |
 | 11 Dec | Fri | ⏳ Air purifiers (queued) | ⏳ 🎬 Bose portable speakers reel (queued) | ⏳ Borosil tea sets under ₹2,000 (queued) |
 | 12 Dec | Sat | ✅ Year-end gift guide by budget | ✅ Gift idea: Larah Kohinoor dinner set | ✅ Quiz: "Guess the gift" (Bonjour Regalia casserole; answer 13 Dec) |
-| 13 Dec | Sun | Kitchen appliances (kettles, toasters, induction) | Gift idea: insulated flask | Answer to the quiz + gifts for remote teams |
+| 13 Dec | Sun | ⏳ Kitchen appliances: Havells kettle + toaster, Prestige induction (queued) | ⏳ Gift idea: Noise Airwave Max 6 headphones (swapped from flask: no matching photo) (queued) | ⏳ Quiz answer + remote-team gift: Swiss Military power bank (queued) |
 | 14 Dec | Mon | Smartwatches & fitness bands | 🎬 Secret Santa gifts under ₹500 | Drinkware sets |
 | 15 Dec | Tue | Mobile phones & tablets | Gift idea: wireless charger stand | "Last call" for New Year orders (**owner to confirm the cut-off date**) |
 | 16 Dec | Wed | Home & party audio | 🎬 How your order is made (designed, no fake footage) | Lunch boxes & tiffins |
