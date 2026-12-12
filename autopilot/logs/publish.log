@@ -348,3 +348,9 @@
 2026-12-12 10:24:54 IST  Facebook error on 2026-12-12-gift-guide-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2026-12-12 10:24:57 IST  LinkedIn: published 2026-12-12-gift-guide-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7537379444538187777/
 2026-12-12 10:33:02 IST  2026-12-12-gift-guide-feed is already live on Instagram (https://www.instagram.com/p/Dg1feh5l4qm/) - marked published, not posting again
+2026-12-12 14:27:31 IST  media_publish answered with an error for container 17958562275054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-12 14:27:35 IST  Error on 2026-12-12-dinner-set-noon (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-12 14:27:47 IST  Published 2026-12-12-dinner-set-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4050404438955466821
+2026-12-12 14:27:47 IST  Facebook error on 2026-12-12-dinner-set-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-12 14:27:50 IST  Facebook: published 2026-12-12-dinner-set-noon (feed) -> https://www.facebook.com/1461184173743553_122115069441550471
+2026-12-12 14:27:52 IST  LinkedIn: published 2026-12-12-dinner-set-noon -> https://www.linkedin.com/feed/update/urn:li:share:7537440575063748608/
