@@ -54,3 +54,4 @@ One real product explained in detail: a 7-slide carousel (hero, how it works/fea
 - Product photos: `assets/products/<product>/`, downloaded at the largest size the CDN offers. Never upscaled, never stock photos.
 - Queue files: `queue-src/<date>-<slug>-feed|reel|story.json`, staged with `ig_publish.py stage`.
 | 2026-12-12 | Sat | A gift guide 09:00 (+story 09:05) · B dinner set 13:00 (+13:05) · C quiz 20:00 (+20:05) | queued |
+| 2026-12-14 | Mon | A Titan smartwatches 07:00 · B Secret Santa under ₹1,000 reel 13:00 · C drinkware 20:00 (+ stories) | queued |

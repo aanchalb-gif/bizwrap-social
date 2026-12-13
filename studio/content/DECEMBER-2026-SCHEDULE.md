@@ -31,7 +31,7 @@ Rules:
 | 11 Dec | Fri | ⏳ Air purifiers (queued) | ⏳ 🎬 Bose portable speakers reel (queued) | ⏳ Borosil tea sets under ₹2,000 (queued) |
 | 12 Dec | Sat | ✅ Year-end gift guide by budget | ✅ Gift idea: Larah Kohinoor dinner set | ✅ Quiz: "Guess the gift" (Bonjour Regalia casserole; answer 13 Dec) |
 | 13 Dec | Sun | ⏳ Kitchen appliances: Havells kettle + toaster, Prestige induction (queued) | ⏳ Gift idea: Noise Airwave Max 6 headphones (swapped from flask: no matching photo) (queued) | ⏳ Quiz answer + remote-team gift: Swiss Military power bank (queued) |
-| 14 Dec | Mon | Smartwatches & fitness bands | 🎬 Secret Santa gifts under ₹500 | Drinkware sets |
+| 14 Dec | Mon | ⏳ Titan smartwatches (queued) | ⏳ 🎬 Secret Santa gifts under ₹1,000 (swapped from ₹500: no cached photos) (queued) | ⏳ Drinkware: Hydra + Borosil (queued) |
 | 15 Dec | Tue | Mobile phones & tablets | Gift idea: wireless charger stand | "Last call" for New Year orders (**owner to confirm the cut-off date**) |
 | 16 Dec | Wed | Home & party audio | 🎬 How your order is made (designed, no fake footage) | Lunch boxes & tiffins |
 | 17 Dec | Thu | Audiophile headphones (Sennheiser HD 650 / IE 600 class; coins already posted 27 Nov) | Gift idea: Havells sandwich maker | HR tip: gifting for multi-city teams |

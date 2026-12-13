@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{width:100%;height:100%;object-fit:contain;display:block}
+.row{display:flex;gap:30px;margin-top:40px;width:100%;justify-content:center}
+.it{width:300px;text-align:center}
+.it .n{font:700 26px 'Plus Jakarta Sans',sans-serif;color:var(--t1);margin-top:18px;line-height:1.25}
+.it .m{font-family:'Fraunces',serif;font-weight:700;font-size:48px;color:var(--t1);margin-top:8px}
+.it .m small{font:600 20px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;color:var(--acc);margin-right:8px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 14 Dec 2026 (Mon) slot C 20:00, IVORY. Drinkware: Borosil Hydra Apex set of 3 NE-12888 1,475; Hydra Cafetime insulated mug 400 ml NE-12788 1,195; Borosil Casa Spirit copper bottle + glass set NE-12685 3,175. Photos shown below native. */
+const P='../assets/products/gifts-2026-12-14/';
+const it=(img,n,m,h=300)=>`<div class="it"><div class="fplate" style="width:300px;height:${h}px"><img src="${P}${img}"></div><div class="n">${n}</div><div class="m"><small>MRP</small>₹${m}</div></div>`;
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Save this · Drinkware for gifting</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">Drinkware<br><i>they will use daily.</i></div>
+  <div class="row">
+   ${it('apex.jpg','Hydra Apex<br>Water Bottle, set of 3','1,475')}
+   ${it('cafetime.jpg','Hydra Cafetime<br>Insulated Mug, 400 ml','1,195')}
+   ${it('copperset.jpg','Casa Spirit Copper<br>Bottle with Glass Set','3,175').replace('<img ','<img style="object-fit:cover" ')}
+  </div>
+  <div class="body" style="margin-top:40px;font-size:28px">Your logo on the gift · GST invoicing · PAN-India delivery<br><b style="color:var(--t1)">DM "GIFT" for bulk rates</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Drinkware gifts</div>
+  <div class="disp" style="font-size:78px;margin-top:16px">Drinkware<br><i>they will use daily.</i></div>
+  <div class="fplate" style="width:640px;height:520px;margin-top:34px"><img src="${P}apex.jpg"></div>
+  <div class="body" style="font-size:32px;margin-top:26px"><b style="color:var(--t1)">Hydra Apex bottles, set of 3</b> · MRP ₹1,475<br>+ 2 more from MRP ₹1,195</div>
+  <div class="ctaem" style="margin-top:26px;font-size:30px;padding:18px 42px">Save the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
