@@ -375,3 +375,9 @@
 2026-12-13 10:57:42 IST  Facebook error on 2026-12-13-kitchen-appliances-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2026-12-13 10:57:45 IST  LinkedIn: published 2026-12-13-kitchen-appliances-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7537750084357120000/
 2026-12-13 11:18:01 IST  2026-12-13-kitchen-appliances-feed is already live on Instagram (https://www.instagram.com/p/Dg4IACcDal4/) - marked published, not posting again
+2026-12-13 14:43:38 IST  media_publish answered with an error for container 17958830763054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-13 14:43:41 IST  Error on 2026-12-13-headphones-noon (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-13 14:43:52 IST  Published 2026-12-13-headphones-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4051137322191247781
+2026-12-13 14:43:52 IST  Facebook error on 2026-12-13-headphones-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-13 14:43:56 IST  Facebook: published 2026-12-13-headphones-noon (feed) -> https://www.facebook.com/1461184173743553_122115416835550471
+2026-12-13 14:43:57 IST  LinkedIn: published 2026-12-13-headphones-noon -> https://www.linkedin.com/feed/update/urn:li:share:7537807012441645056/
