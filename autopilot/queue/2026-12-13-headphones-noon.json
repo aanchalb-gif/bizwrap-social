@@ -10,7 +10,7 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-13-headphones-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-13T00:07:56+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -19,5 +19,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122115416835550471",
   "li_status": "published",
   "li_id": "urn:li:share:7537807012441645056",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7537807012441645056/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7537807012441645056/",
+  "media_id": "18124298756057372",
+  "permalink": "https://www.instagram.com/p/Dg4h9duHBGM/",
+  "published_at": "2026-12-13T14:57:56+05:30"
 }
