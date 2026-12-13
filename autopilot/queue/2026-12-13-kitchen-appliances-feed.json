@@ -18,7 +18,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-13-kitchen-appliances-feed-4.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-13-kitchen-appliances-feed-5.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-13T00:07:56+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -27,5 +27,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122115364857550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7537750084357120000",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537750084357120000/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537750084357120000/",
+  "media_id": "18022430486744804",
+  "permalink": "https://www.instagram.com/p/Dg4IACcDal4/",
+  "published_at": "2026-12-13T11:18:01+05:30"
 }
