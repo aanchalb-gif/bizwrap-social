@@ -56,11 +56,11 @@ Rules:
 - Behind-the-scenes posts are designed graphics, since nobody films.
 
 ## 18–31 Dec in detail (owner asked 2 Dec 2026)
-🎄 = Christmas look, 🎆 = New Year look. Green-tone days: 19, 22, 25, 28 and 31 Dec. All other days are ivory.
+🎄 = Christmas look, 🎆 = New Year look. Green-tone days (owner, 14 Dec: green only on Fridays): 18 and 25 Dec. All other days are ivory.
 
 **Reserved products:** products named below are held for that date. Earlier days must not use them. The 6 PM task still opens every photo before use. If a photo is wrong or poor, it swaps in another unused product of the same type and says so. Prices are MRPs from data/top-500.json.
 
-### Fri 18 Dec 🎄 (ivory)
+### Fri 18 Dec 🎄 (green)
 - **A 07:00 carousel + story:** "Warm kitchens, happy teams". Winter kitchen appliances, all Havells:
   - Prolife Neo Air Fryer 4.5 L: MRP ₹9,995
   - Bake Smart 28 L OTG: MRP ₹13,295
@@ -76,7 +76,7 @@ Rules:
   - Samsung Wireless Charger Duo: MRP ₹5,199
   - DailyObjects Cirque Phone & Pen Stand: MRP ₹2,999. Its photo is small, so fetch a larger one or swap.
 
-### Sat 19 Dec 🎄 (green)
+### Sat 19 Dec 🎄 (ivory)
 - **A 09:00 carousel + story:** "Gifting for every industry". One slide per sector, with suitable categories for each:
   - IT: tech
   - Pharma & healthcare: wellness
@@ -109,7 +109,7 @@ Rules:
   - Lifelong 1.6 L Gallon Bottle: MRP ₹1,999
 - **C 20:00:** "Last-minute gifting checklist", a saveable post with 5 steps: headcount, budget, logo, addresses, delivery window.
 
-### Tue 22 Dec 🎄 (green)
+### Tue 22 Dec 🎄 (ivory)
 - **A 07:00 carousel + story:** "Plan 2027 gifting now". A calendar card by month:
   - Jan: Lohri, Sankranti and Pongal; Republic Day
   - Mar: Women's Day, Holi
@@ -171,7 +171,7 @@ Rules:
   - DailyObjects Loop 10,000 mAh power bank: MRP ₹2,999
   - Hydra Adventure 560 ml bottle: MRP ₹1,395
 
-### Mon 28 Dec 🎆 (green)
+### Mon 28 Dec 🎆 (ivory)
 - **A 07:00 carousel + story:** "The 2027 work-tech kit":
   - Mivi AI Buds: MRP ₹19,999
   - Belkin BoostCharge Pro Magnetic Power Bank 10K: MRP ₹10,999
@@ -210,7 +210,7 @@ Rules:
   - Mivi Fort H30: MRP ₹5,999
 - **C 20:00:** "2 days to 2027", a countdown card with no products.
 
-### Thu 31 Dec 🎆 (green)
+### Thu 31 Dec 🎆 (ivory)
 - **A 07:00 carousel + story:** "Thank you, 2026". A thank-you to clients and teams covering what we do: GST invoicing, logo branding, one account manager, PAN-India delivery, 50–50,000 units. Soft CTA: "Plan your 2027 gifting with us". No invented numbers.
 - **B 13:00 gift idea:** Sennheiser IE 300 in-ear monitors: MRP ₹32,990. Coins can't be used here because they were already posted.
 - **C 20:00:** "Happy New Year 2027" greeting, in the full New Year look. No prices.
