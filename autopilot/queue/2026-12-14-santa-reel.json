@@ -11,7 +11,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-14-santa-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-14T00:11:57+05:30"
+  "staged_at": "2026-12-14T00:11:57+05:30",
+  "media_id": "18124797524586786",
+  "permalink": "https://www.instagram.com/reel/Dg68CA8JYvT/",
+  "published_at": "2026-12-14T13:10:27+05:30",
+  "fb_status": "published",
+  "fb_id": "1691007836088241",
+  "fb_link": "https://www.facebook.com/1691007836088241",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7538146035681067008",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538146035681067008/"
 }

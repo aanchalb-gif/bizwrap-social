@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-14-santa-reel-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-14T00:11:57+05:30"
+  "staged_at": "2026-12-14T00:11:57+05:30",
+  "media_id": "18073534553518903",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4051815186847168224",
+  "published_at": "2026-12-14T13:10:49+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
