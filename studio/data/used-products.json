@@ -853,6 +853,46 @@
    "ids": [
     "NE-12685"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "post": "2026-12-15-phones-tablets",
+   "model": "Nothing Phone (4a) Pro",
+   "ids": [
+    "NE-10800"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "post": "2026-12-15-phones-tablets",
+   "model": "Nothing Phone (4a)",
+   "ids": [
+    "NE-10793"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "post": "2026-12-15-phones-tablets",
+   "model": "Nothing Phone (3a) Lite",
+   "ids": [
+    "NE-10802"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "post": "2026-12-15-phones-tablets",
+   "model": "Samsung Galaxy Flip 8",
+   "ids": [
+    "NE-10988"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "post": "2026-12-15-charger-noon",
+   "model": "Samsung Wireless Charger Duo",
+   "ids": [
+    "NE-11113"
+   ]
   }
  ]
 }

@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.steps{display:flex;flex-direction:column;gap:26px;margin-top:44px;width:100%}
+.st{display:flex;gap:28px;align-items:center;background:#fff;border-radius:22px;padding:28px 34px;box-shadow:0 1px 0 #e6dcc6,0 24px 50px rgba(28,43,38,.10);text-align:left}
+.st .n{font-family:'Fraunces',serif;font-weight:700;font-size:64px;color:var(--acc);min-width:70px}
+.st .t{font:700 34px 'Plus Jakarta Sans',sans-serif;color:var(--t1);line-height:1.2}
+.st .t span{display:block;font:500 26px 'Plus Jakarta Sans',sans-serif;color:var(--t2);margin-top:4px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 15 Dec 2026 (Tue) slot C 20:00, IVORY. Designed checklist "Order early" (slot-fallback style text card): no cut-off date and no delivery promise (owner has not given one). No product photos. Claims only from bizwrapindia.com list. */
+const steps=[['1','Pick your budget and headcount','Per person, across every city.'],['2','Tell us where the gifts go','One office or many locations.'],['3','Share your logo for branding','Laser, UV, printing or embroidery.'],['4','Get one account manager','Quote to delivery, with GST invoicing.']];
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Save this · Year-end gifting checklist</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">Order early.<br><i>Gift without the rush.</i></div>
+  <div class="steps">${steps.map(([n,t,s])=>`<div class="st"><div class="n">${n}</div><div class="t">${t}<span>${s}</span></div></div>`).join('')}</div>
+  <div class="body" style="margin-top:34px;font-size:28px">Bulk orders from 50 to 50,000 units · PAN-India delivery<br><b style="color:var(--t1)">DM "GIFT" to start your order</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Year-end checklist</div>
+  <div class="disp" style="font-size:84px;margin-top:16px">Order early.<br><i>Gift without the rush.</i></div>
+  <div class="steps" style="margin-top:40px">${steps.map(([n,t,s])=>`<div class="st"><div class="n">${n}</div><div class="t" style="font-size:32px">${t}</div></div>`).join('')}</div>
+  <div class="ctaem" style="margin-top:34px;font-size:30px;padding:18px 42px">Save the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

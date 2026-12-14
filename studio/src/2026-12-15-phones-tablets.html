@@ -1,0 +1,56 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:34px;width:100%}
+.wp{width:100%;height:400px;display:flex;align-items:center;justify-content:center;padding:26px}
+.wp img{width:100%;height:100%;object-fit:contain}
+.tier{font:700 22px "Plus Jakarta Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-top:18px}
+.nm{font-family:'Fraunces',serif;font-weight:700;font-size:38px;line-height:1.08;color:var(--t1);margin-top:8px}
+.nm small{display:block;font:600 22px 'Plus Jakarta Sans',sans-serif;letter-spacing:.14em;color:var(--t2);text-transform:uppercase;margin-bottom:6px}
+.mm{font-family:'Fraunces',serif;font-weight:700;font-size:48px;color:var(--t1);margin-top:12px}
+.mm small{font:600 20px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;color:var(--acc);margin-right:10px}
+.emcard .list b{color:#E4C97A}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 15 Dec 2026 (Tue) slot A 07:00, IVORY. Phones from photo cache (all unused): Nothing Phone (4a) Pro NE-10800 59,999; Nothing Phone (4a) NE-10793 50,999; Nothing Phone (3a) Lite NE-10802 29,999 (printed tagline cropped off); Samsung Galaxy Flip 8 NE-10988 174,999. Tablets skipped: cached tablet photos carry marketing text. Names + MRP only. */
+const P='../assets/products/gifts-2026-12-15/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const w=(img,tier,b,n,m)=>`<div><div class="plate wp"><img src="${P}${img}"></div><div class="tier">${tier}</div><div class="nm"><small>${b}</small>${n}</div><div class="mm"><small>MRP</small>₹${m}</div></div>`;
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid">
+  <div class="eyebrow">Phone gifts · Save this</div>
+  <div class="disp" style="font-size:70px;margin-top:14px">A phone for the<br><i>people who lead.</i></div>
+  <div class="duo">${w('NE-10800.jpg','Top pick','Nothing','Phone (4a) Pro','59,999')}${w('NE-10793.jpg','Smart pick','Nothing','Phone (4a)','50,999')}</div>
+  <div class="eyebrow" style="margin-top:30px;display:flex;gap:12px;align-items:center">DM us for bulk rates · Swipe ${arrow}</div>
+ </div>`},
+{html:`<div class="bmid">
+  <div class="eyebrow">Phone gifts · Two more</div>
+  <div class="disp" style="font-size:70px;margin-top:14px">Two more ways<br><i>to say thank you.</i></div>
+  <div class="duo">${w('NE-10802.jpg','Team pick','Nothing','Phone (3a) Lite','29,999')}${w('NE-10988.jpg','Premium pick','Samsung','Galaxy Flip 8','1,74,999')}</div>
+  <div class="eyebrow" style="margin-top:30px;display:flex;gap:12px;align-items:center">DM us for bulk rates · Swipe ${arrow}</div>
+ </div>`},
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:64px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Order early for year-end</div>
+  <div class="disp" style="font-size:72px;margin-top:18px">We pack, brand<br><i>and deliver.</i></div>
+  <ul class="list big" style="margin-top:42px;gap:26px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul>
+  <div class="ctaem" style="margin-top:46px;align-self:flex-start">DM "GIFT" · WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid">
+  <div class="eyebrow" style="font-size:26px">New post · Phone gifts</div>
+  <div class="disp" style="font-size:80px;margin-top:18px">A phone for the<br><i>people who lead.</i></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;width:100%">
+   <div><div class="plate wp" style="height:420px"><img src="${P}NE-10800.jpg"></div><div class="nm" style="font-size:34px;margin-top:16px"><small>Nothing</small>Phone (4a) Pro</div><div class="mm" style="font-size:40px"><small>MRP</small>₹59,999</div></div>
+   <div><div class="plate wp" style="height:420px"><img src="${P}NE-10793.jpg"></div><div class="nm" style="font-size:34px;margin-top:16px"><small>Nothing</small>Phone (4a)</div><div class="mm" style="font-size:40px"><small>MRP</small>₹50,999</div></div>
+  </div>
+  <div class="body" style="font-size:28px;margin-top:26px">+ Phone (3a) Lite ₹29,999 · Galaxy Flip 8 ₹1,74,999</div>
+  <div class="ctaem" style="margin-top:26px;font-size:30px;padding:22px 44px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

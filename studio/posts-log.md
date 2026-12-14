@@ -27,3 +27,4 @@
 - 2026-12-10 | Thu | slots A soundbars carousel 07:00, B Borosil Chai Time 13:00, C gift budget guide 20:00 (+stories) | queued
 - 2026-12-12 | Sat | A gift guide by budget 09:00, B Larah dinner set 13:00, C guess-the-gift quiz 20:00 (+stories) | queued
 - 2026-12-14 | Mon | A Titan smartwatches carousel 07:00, B Secret Santa reel 13:00, C drinkware 20:00 (+stories) | queued
+- 2026-12-15 | Tue | A phones carousel 07:00, B Samsung Wireless Charger Duo 13:00 (duo pad, not stand), C order-early checklist 20:00, no cut-off date (+stories) | queued
