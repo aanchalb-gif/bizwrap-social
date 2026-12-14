@@ -99,5 +99,5 @@ jobs:
           [ -d autopilot/logs ] && git add -A autopilot/logs || true
           git diff --cached --quiet && exit 0
           git commit -m "Publisher: update queue status" -q
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
           exit 1

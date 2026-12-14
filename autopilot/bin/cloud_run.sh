@@ -15,12 +15,17 @@ save() {
   git add -A ../queue ../logs 2>/dev/null
   git diff --cached --quiet && return 0
   git commit -q -m "Publisher: update queue status"
-  for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && return 0; sleep 5; done
+  # -X theirs (during rebase) keeps THIS run's fresh status if both sides touched a queue file
+  for i in 1 2 3 4 5; do
+    git pull --rebase -X theirs -q && git push -q && return 0
+    git rebase --abort 2>/dev/null; sleep 5
+  done
   echo "::warning::could not push queue status"
 }
 
-sync() {  # pick up items added since checkout (tree is clean after save)
-  git pull --rebase -q || echo "::warning::git pull failed"
+sync() {  # actions/checkout gives the commit from when the run was QUEUED, which can be hours old;
+          # always pull the latest queue (incl. what an earlier run just published) before posting
+  git pull --rebase -X theirs -q || { git rebase --abort 2>/dev/null; echo "::warning::git pull failed"; }
 }
 
 next_wait() {
@@ -38,6 +43,7 @@ print(int(best) if best else 0)
 PY
 }
 
+sync
 python3 ig_publish.py run || rc=$?
 save
 while :; do
@@ -50,6 +56,7 @@ while :; do
     echo "Next item due in ${wait}s - checking again in 10 min"; sleep 600; continue
   fi
   echo "Next item due in ${wait}s - waiting"; sleep $(( wait + 3 ))
+  sync
   python3 ig_publish.py run || rc=$?
   save
 done
