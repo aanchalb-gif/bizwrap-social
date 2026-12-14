@@ -407,3 +407,7 @@
 2026-12-14 13:10:49 IST  Facebook error on 2026-12-14-santa-reel-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2026-12-14 13:10:55 IST  Facebook: published 2026-12-14-santa-reel (reel) -> https://www.facebook.com/1691007836088241
 2026-12-14 13:11:07 IST  LinkedIn: published 2026-12-14-santa-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7538146035681067008/
+2026-12-14 20:00:15 IST  media_publish answered with an error for container 17959185873054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-14 20:00:19 IST  Error on 2026-12-14-drinkware-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-14 20:00:23 IST  Facebook: published 2026-12-14-drinkware-eve (feed) -> https://www.facebook.com/1461184173743553_122115792699550471
+2026-12-14 20:00:24 IST  LinkedIn: published 2026-12-14-drinkware-eve -> https://www.linkedin.com/feed/update/urn:li:share:7538249034537279488/
