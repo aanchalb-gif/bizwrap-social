@@ -10,7 +10,7 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-14-drinkware-eve-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-14T00:11:56+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -19,5 +19,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122115792699550471",
   "li_status": "published",
   "li_id": "urn:li:share:7538249034537279488",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7538249034537279488/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7538249034537279488/",
+  "media_id": "17909696739355763",
+  "permalink": "https://www.instagram.com/p/Dg7q_BsDkG9/",
+  "published_at": "2026-12-14T20:05:02+05:30"
 }
