@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-14-smartwatches-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-14T00:11:58+05:30"
+  "staged_at": "2026-12-14T00:11:58+05:30",
+  "media_id": "18096343145292179",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4051674980325367041",
+  "published_at": "2026-12-14T08:32:08+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
