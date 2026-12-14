@@ -7,31 +7,41 @@ on:
     branches: [main]
     paths: ["autopilot/queue/**"]
   schedule:
-    # GitHub starts these a few minutes late at most; the job then waits and posts exactly on time.
-    - cron: "22 1 * * 1-5"   # 06:52 IST Mon-Fri  -> 07:00 post
-    - cron: "22 3 * * 0,6"   # 08:52 IST Sat/Sun  -> 09:00 post
-    - cron: "22 7 * * *"     # 12:52 IST daily    -> 13:00 post
-    - cron: "22 14 * * *"    # 19:52 IST daily    -> 20:00 post
-    # backups in case GitHub skipped a start
-    - cron: "47 1 * * 1-5"   # 07:17 IST
-    - cron: "47 3 * * 0,6"   # 09:17 IST
-    - cron: "47 7 * * *"     # 13:17 IST
-    - cron: "47 14 * * *"    # 20:17 IST
-    - cron: "15 1 * * *"     # 06:45 IST daily: check today's 3 slots are queued
-concurrency:
-  group: publish
-  cancel-in-progress: false
+    # GitHub's timer starts runs 1-2 hours late (seen 1-14 Dec), so runs start 3+ hours EARLY and wait
+    # for the exact minute (repo is public = unlimited free minutes). Times below are UTC (IST - 5:30).
+    # 07:00 IST (Mon-Fri) / 09:00 IST (Sat-Sun) post
+    - cron: "37 22 * * *"    # 04:07 IST
+    - cron: "37 23 * * *"    # 05:07 IST
+    - cron: "37 0 * * *"     # 06:07 IST
+    - cron: "7 1 * * *"      # 06:37 IST
+    - cron: "37 1 * * *"     # 07:07 IST (weekend 09:00 + backup)
+    - cron: "37 2 * * *"     # 08:07 IST
+    - cron: "7 3 * * *"      # 08:37 IST
+    - cron: "47 3 * * *"     # 09:17 IST backup
+    # 13:00 IST post
+    - cron: "37 4 * * *"     # 10:07 IST
+    - cron: "37 5 * * *"     # 11:07 IST
+    - cron: "37 6 * * *"     # 12:07 IST
+    - cron: "7 7 * * *"      # 12:37 IST
+    - cron: "47 7 * * *"     # 13:17 IST backup
+    # 20:00 IST post
+    - cron: "37 11 * * *"    # 17:07 IST
+    - cron: "37 12 * * *"    # 18:07 IST
+    - cron: "37 13 * * *"    # 19:07 IST
+    - cron: "7 14 * * *"     # 19:37 IST
+    - cron: "47 14 * * *"    # 20:17 IST backup
+    # daily check that today's 3 posts are queued (e-mails the owner if not)
+    - cron: "15 23 * * *"    # 04:45 IST
 permissions:
   contents: write
 jobs:
-  publish:
+  check:
+    if: github.event.schedule == '15 23 * * *'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: pip install --quiet pillow
       - name: Check today's 3 posts are queued (owner, 9 Dec 2026)
-        if: github.event_name == 'schedule' && github.event.schedule == '15 1 * * *'
         run: |
           python3 - <<'PY'
           import json, glob, datetime, sys
@@ -50,6 +60,20 @@ jobs:
               sys.exit(1)
           print(f"{today}: all 3 slots queued")
           PY
+  publish:
+    if: github.event.schedule != '15 23 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    concurrency:
+      group: publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
+      - name: Git identity
+        run: |
+          git config user.name "bizwrap-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
       - name: Post to Instagram, Facebook Page, LinkedIn profile and LinkedIn Page
         env:
           BIZWRAP_CLOUD: "1"
