@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-15-phones-tablets-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-15T00:07:38+05:30"
+  "staged_at": "2026-12-15T00:07:38+05:30",
+  "media_id": "18017323811989748",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4052356037013543070",
+  "published_at": "2026-12-15T07:05:21+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
