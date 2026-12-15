@@ -33,7 +33,7 @@ Rules:
 | 13 Dec | Sun | ⏳ Kitchen appliances: Havells kettle + toaster, Prestige induction (queued) | ⏳ Gift idea: Noise Airwave Max 6 headphones (swapped from flask: no matching photo) (queued) | ⏳ Quiz answer + remote-team gift: Swiss Military power bank (queued) |
 | 14 Dec | Mon | ⏳ Titan smartwatches (queued) | ⏳ 🎬 Secret Santa gifts under ₹1,000 (swapped from ₹500: no cached photos) (queued) | ⏳ Drinkware: Hydra + Borosil (queued) |
 | 15 Dec | Tue | ⏳ Phones (tablet photos unusable) (queued) | ⏳ Gift idea: Samsung charger duo (queued) | "Last call" for New Year orders (**owner to confirm the cut-off date**) |
-| 16 Dec | Wed | Home & party audio | 🎬 How your order is made (designed, no fake footage) | Lunch boxes & tiffins |
+| 16 Dec | Wed | ⏳ Home & party audio: Portronics Dash 8, Harmony II, Noise Sound Master (queued) | ⏳ 🎬 How your order is made (designed, music only) (queued) | ⏳ Lunch boxes: Borosil Colors, Borosil Pro, Cello Mega Hot 5 (queued) |
 | 17 Dec | Thu | Audiophile headphones (Sennheiser HD 650 / IE 600 class; coins already posted 27 Nov) | Gift idea: Havells sandwich maker | HR tip: gifting for multi-city teams |
 | 18 Dec | Fri | 🎄 Winter kitchen appliances (Havells) | 🎬 Smart home & security | Desk & WFH tech |
 | 19 Dec | Sat | 🎄 Industries we gift for (sectors only) | Gift idea: DailyObjects Pivot Ambit Messenger | Poll: "Hamper or one big gift?" |
