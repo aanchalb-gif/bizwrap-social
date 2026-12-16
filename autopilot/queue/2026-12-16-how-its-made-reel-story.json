@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-16-how-its-made-reel-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-16T00:11:06+05:30"
+  "staged_at": "2026-12-16T00:11:06+05:30",
+  "media_id": "18082568825730695",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4053262003532241179",
+  "published_at": "2026-12-16T13:05:22+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
