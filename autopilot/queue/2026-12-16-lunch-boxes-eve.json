@@ -12,7 +12,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-16-lunch-boxes-eve-1.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-16-lunch-boxes-eve-2.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-16T00:11:07+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -21,5 +21,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122116385631550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7538973866241732608",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538973866241732608/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538973866241732608/",
+  "media_id": "17997723051067626",
+  "permalink": "https://www.instagram.com/p/DhA0l5-lUFe/",
+  "published_at": "2026-12-16T20:05:03+05:30"
 }
