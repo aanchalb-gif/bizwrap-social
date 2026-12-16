@@ -11,7 +11,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-16-how-its-made-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-16T00:11:06+05:30"
+  "staged_at": "2026-12-16T00:11:06+05:30",
+  "media_id": "17925237015533014",
+  "permalink": "https://www.instagram.com/reel/DhAEhnZCmx6/",
+  "published_at": "2026-12-16T13:00:53+05:30",
+  "fb_status": "published",
+  "fb_id": "2097650504244738",
+  "fb_link": "https://www.facebook.com/2097650504244738",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7538868314446651392",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538868314446651392/"
 }
