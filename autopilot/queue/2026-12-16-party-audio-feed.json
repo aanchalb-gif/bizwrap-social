@@ -19,6 +19,13 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-16-party-audio-feed-5.jpg"
   ],
   "status": "queued",
-  "tries": 0,
-  "staged_at": "2026-12-16T00:11:06+05:30"
+  "tries": 1,
+  "staged_at": "2026-12-16T00:11:06+05:30",
+  "last_error": "Application request limit reached (code 4, sub 2207051)",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122116219407550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122116219407550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7538777887324246016",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538777887324246016/"
 }

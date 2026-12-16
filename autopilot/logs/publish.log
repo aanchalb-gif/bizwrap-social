@@ -447,3 +447,7 @@
 2026-12-16 00:11:06 IST  Queued 2026-12-16-how-its-made-reel-story (story) for 2026-12-16T13:05:00+05:30: 1 file(s) kept locally
 2026-12-16 00:11:07 IST  Queued 2026-12-16-lunch-boxes-eve (carousel) for 2026-12-16T20:00:00+05:30: 2 file(s) kept locally
 2026-12-16 00:11:07 IST  Queued 2026-12-16-lunch-boxes-eve-story (story) for 2026-12-16T20:05:00+05:30: 1 file(s) kept locally
+2026-12-16 07:01:14 IST  media_publish answered with an error for container 17959582059054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-16 07:01:34 IST  Error on 2026-12-16-party-audio-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-16 07:01:48 IST  Facebook: published 2026-12-16-party-audio-feed (carousel) -> https://www.facebook.com/1461184173743553_122116219407550471
+2026-12-16 07:01:52 IST  LinkedIn: published 2026-12-16-party-audio-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7538777887324246016/
