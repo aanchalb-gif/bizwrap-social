@@ -29,3 +29,4 @@
 - 2026-12-14 | Mon | A Titan smartwatches carousel 07:00, B Secret Santa reel 13:00, C drinkware 20:00 (+stories) | queued
 - 2026-12-15 | Tue | A phones carousel 07:00, B Samsung Wireless Charger Duo 13:00 (duo pad, not stand), C order-early checklist 20:00, no cut-off date (+stories) | queued
 - 2026-12-16 | Wed | A party audio carousel 07:00, B reel How your order is made (music only) 13:00, C lunch boxes 20:00 (+stories) | queued
+2026-12-17: A audiophile carousel 07:00, B sandwich maker 13:00, C multi-city HR tip 20:00 queued

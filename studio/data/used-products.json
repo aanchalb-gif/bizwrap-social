@@ -942,6 +942,24 @@
    "ids": [
     "NE-01295"
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "post": "2026-12-17-audiophile",
+   "model": "Sennheiser HD 650 / IE 600 / IE 300",
+   "ids": [
+    "NE-00687",
+    "NE-00695",
+    "NE-00696"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "post": "2026-12-17-sandwich-noon",
+   "model": "Havells Hexo Big Fill sandwich maker",
+   "ids": [
+    "NE-14489"
+   ]
   }
  ]
 }
