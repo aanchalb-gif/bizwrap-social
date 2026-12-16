@@ -451,3 +451,6 @@
 2026-12-16 07:01:34 IST  Error on 2026-12-16-party-audio-feed (try 1): Application request limit reached (code 4, sub 2207051)
 2026-12-16 07:01:48 IST  Facebook: published 2026-12-16-party-audio-feed (carousel) -> https://www.facebook.com/1461184173743553_122116219407550471
 2026-12-16 07:01:52 IST  LinkedIn: published 2026-12-16-party-audio-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7538777887324246016/
+2026-12-16 07:05:03 IST  2026-12-16-party-audio-feed is already live on Instagram (https://www.instagram.com/p/Dg_bbPUGqhq/) - marked published, not posting again
+2026-12-16 07:05:17 IST  Published 2026-12-16-party-audio-story (story) -> https://www.instagram.com/stories/bizwrapindia/4053080818783475698
+2026-12-16 07:05:17 IST  Facebook error on 2026-12-16-party-audio-story (try 1): Facebook Page stories are not permitted for this app (skipped)

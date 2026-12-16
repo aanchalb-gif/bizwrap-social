@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-16-party-audio-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-16T00:11:06+05:30"
+  "staged_at": "2026-12-16T00:11:06+05:30",
+  "media_id": "18134078236830392",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4053080818783475698",
+  "published_at": "2026-12-16T07:05:17+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
