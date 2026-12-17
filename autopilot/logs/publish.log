@@ -472,3 +472,7 @@
 2026-12-17 00:07:04 IST  Queued 2026-12-17-sandwich-noon-story (story) for 2026-12-17T13:05:00+05:30: 1 file(s) kept locally
 2026-12-17 00:07:05 IST  Queued 2026-12-17-multicity-eve (feed) for 2026-12-17T20:00:00+05:30: 1 file(s) kept locally
 2026-12-17 00:07:05 IST  Queued 2026-12-17-multicity-eve-story (story) for 2026-12-17T20:05:00+05:30: 1 file(s) kept locally
+2026-12-17 07:00:43 IST  media_publish answered with an error for container 17959829448054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-17 07:01:01 IST  Error on 2026-12-17-audiophile-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-17 07:01:12 IST  Facebook: published 2026-12-17-audiophile-feed (carousel) -> https://www.facebook.com/1461184173743553_122116516053550471
+2026-12-17 07:01:16 IST  LinkedIn: published 2026-12-17-audiophile-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7539140125142929408/
