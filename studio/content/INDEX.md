@@ -58,3 +58,4 @@ One real product explained in detail: a 7-slide carousel (hero, how it works/fea
 | 2026-12-15 | Tue | A phones carousel 07:00 · B Samsung wireless charger duo 13:00 · C order-early checklist 20:00 (+ stories) | queued |
 | 2026-12-16 | Wed | A party audio carousel 07:00 · B reel "How your order is made" 13:00 · C lunch boxes 20:00 (+ stories) | queued |
 | 2026-12-17 | Thu | A Sennheiser audiophile carousel 07:00 · B Havells sandwich maker 13:00 · C HR tip multi-city gifting 20:00 (+ stories) | queued |
+| 2026-12-18 | Fri | A Havells winter kitchen carousel 07:00 · B wellness gifts reel 13:00 (music only) · C desk tech 20:00 (+ stories) | queued |
