@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-17-audiophile-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-17T00:07:04+05:30"
+  "staged_at": "2026-12-17T00:07:04+05:30",
+  "media_id": "18149525455599439",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4053805591578825299",
+  "published_at": "2026-12-17T07:05:15+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
