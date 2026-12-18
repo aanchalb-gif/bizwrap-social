@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.sec{display:flex;flex-direction:column;align-items:center;text-align:center;width:100%}
+.big2{font-family:'Fraunces',serif;font-weight:700;font-size:150px;color:var(--acc);line-height:1}
+.chips{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:44px;max-width:860px}
+.row5{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px;max-width:900px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 19 Dec 2026 (Sat) slot A 09:00, IVORY + xmas. Sectors only, no client names, no numbers. */
+const S=[['IT & technology','Tech gifts','Earbuds, speakers, smartwatches, chargers and desk tech for teams that live on screens.'],
+['Pharma & healthcare','Wellness gifts','Fitness, personal care and wellness picks that say "look after yourself".'],
+['BFSI','Premium gifts','Considered, premium gifts for clients and leadership: audio, watches and more.'],
+['Auto & manufacturing','Bulk-utility gifts','Practical, useful gifts that suit large plants and many locations, in bulk.'],
+['Real estate','Home gifts','Home and kitchen gifts for new owners and long-term partners.']];
+const slide=(i)=>{const [a,b,c]=S[i];return {html:`<div class="bmid center"><div class="sec">
+  <div class="eyebrow">Sector ${i+1} of 5</div>
+  <div class="disp" style="font-size:96px;margin-top:22px">${a}</div>
+  <div class="chips"><span class="pill" style="font-size:34px;padding:16px 34px">${b}</span></div>
+  <div class="body" style="margin-top:48px;max-width:800px;font-size:36px">${c}</div>
+ </div></div>`}};
+window.DEF={look:'b',festive:'xmas',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Corporate gifts across India</div>
+  <div class="disp" style="font-size:104px;margin-top:22px">Gifting for<br><i>every industry.</i></div>
+  <div class="body" style="margin-top:26px;max-width:820px">The right gift depends on who you are thanking.</div>
+  <div class="row5">${S.map(s=>`<span class="pill">${s[0]}</span>`).join('')}</div>
+  <div class="eyebrow" style="margin-top:44px;color:var(--accb)">Swipe →</div>
+ </div>`},
+slide(0),slide(1),slide(2),slide(3),slide(4),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Which sector are you in?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Tell us who<br><i>you are thanking.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Corporate gifting</div>
+  <div class="disp" style="font-size:92px;margin-top:16px">Gifting for<br><i>every industry.</i></div>
+  <div class="body" style="font-size:34px;margin-top:16px">IT · Pharma · BFSI · Auto · Real estate</div>
+  <div class="row5" style="margin-top:44px">${S.map(s=>`<span class="pill" style="font-size:28px">${s[1]}</span>`).join('')}</div>
+  <div class="ctaem" style="margin-top:50px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

@@ -36,7 +36,7 @@ Rules:
 | 16 Dec | Wed | ⏳ Home & party audio: Portronics Dash 8, Harmony II, Noise Sound Master (queued) | ⏳ 🎬 How your order is made (designed, music only) (queued) | ⏳ Lunch boxes: Borosil Colors, Borosil Pro, Cello Mega Hot 5 (queued) |
 | 17 Dec | Thu | Audiophile headphones (Sennheiser HD 650 / IE 600 class; coins already posted 27 Nov) | Gift idea: Havells sandwich maker | HR tip: gifting for multi-city teams |
 | 18 Dec | Fri | 🎄 Winter kitchen appliances (Havells) | 🎬 Smart home & security | Desk & WFH tech |
-| 19 Dec | Sat | 🎄 Industries we gift for (sectors only) | Gift idea: DailyObjects Pivot Ambit Messenger | Poll: "Hamper or one big gift?" |
+| 19 Dec | Sat | ⏳ 🎄 Industries we gift for (sectors only) | Gift idea: DailyObjects Pivot Ambit Messenger | Poll: "Hamper or one big gift?" |
 | 20 Dec | Sun | 🎄 Winter warmers (blanket, comforter, heater, flask) | Gift idea: Borosil copper bottle + glasses | Logo branding & gift-wrapping options |
 | 21 Dec | Mon | 🎄 Televisions | 🎬 Gifts under ₹3,000 | Last-minute gifting checklist |
 | 22 Dec | Tue | 🎄 Plan 2027 gifting calendar | Gift idea: Bonjour Emperor casserole set | Kitchen gifts (Kraft, Prestige) |
