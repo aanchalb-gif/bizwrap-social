@@ -22,7 +22,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-18-winter-kitchen-feed-6.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-18-winter-kitchen-feed-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-18T00:16:58+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -31,5 +31,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122116787853550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7539502733435772928",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539502733435772928/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539502733435772928/",
+  "media_id": "18145287895627045",
+  "permalink": "https://www.instagram.com/p/DhElB22lAwp/",
+  "published_at": "2026-12-18T07:05:03+05:30"
 }
