@@ -24,7 +24,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-19-industries-feed-7.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-19-industries-feed-8.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-19T00:07:20+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -33,5 +33,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122117073447550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7539895271837761536",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539895271837761536/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539895271837761536/",
+  "media_id": "17920054581560977",
+  "permalink": "https://www.instagram.com/p/DhHXhfRDnih/",
+  "published_at": "2026-12-19T09:05:04+05:30"
 }
