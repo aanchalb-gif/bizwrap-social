@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-20-copper-noon-story",
+  "type": "story",
+  "publish_at": "2026-12-20T13:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-20/2026-12-20-copper-noon-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-20-copper-noon-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-20T00:07:35+05:30"
+}

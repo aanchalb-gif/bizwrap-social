@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12)}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.split{display:flex;gap:44px;align-items:stretch;width:100%}
+.split .col{flex:1;display:flex;flex-direction:column;justify-content:center}
+.specs{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.specs .pill{font-size:25px;padding:12px 22px}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--t1);letter-spacing:-.02em;margin-top:40px;padding-top:24px;border-top:1px solid var(--ln)}
+.mrp2 small{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:.12em;color:var(--acc);margin-bottom:6px}
+.bulk{font-size:26px;font-weight:600;color:var(--accb);margin-top:14px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 20 Dec 2026 (Sun) slot A 09:00, IVORY + xmas. Winter warmers: Welspun Rangana Gold Double Blanket 3 KG NE-00251 5,499; Welspun Embrace Double Bed Reversible Comforter NE-00224 3,999; Havells Hestio 11 Wave Fins 2900 W Oil Filled Room Heater NE-14484 24,799 (swapped in for Bajaj Thermocore NE-00431: its photo shows a Morphy Richards heater); Welspun Classic Corner Double Bed Quilt NE-01102 9,999 (swapped in for the Bonjour flask NE-13677: photo shows 4 bottles, not a 2.2 L flask). MRPs from top-500.json. Photos shown below native size. */
+const P='../assets/products/gifts-2026-12-20/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(n,brand,name,img,pw,specs,mrp)=>({html:`<div class="bmid">
+  <div class="eyebrow">${n} of 4 · ${brand}</div>
+  <div class="disp" style="font-size:62px;margin-top:16px;margin-bottom:30px">${name}</div>
+  <div class="split">
+   <div class="fplate" style="width:${pw}px;height:600px;padding:22px;flex:none"><img src="${P}${img}"></div>
+   <div class="col">
+    <div class="specs">${specs.map(s=>`<span class="pill">${s}</span>`).join('')}</div>
+    <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+    <div class="bulk">DM us for bulk rates</div>
+   </div>
+  </div>
+ </div>`});
+window.DEF={look:'b',festive:'xmas',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Year-end gifts · Winter warmers</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">Winter warmers,<br><i>wrapped up.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">Gifts that keep the whole family cosy.</div>
+  <div style="display:flex;gap:14px;margin-top:40px;align-items:flex-end">
+   <div class="fplate" style="width:240px;height:330px;padding:14px"><img src="${P}NE-00251.jpg"></div>
+   <div class="fplate" style="width:240px;height:330px;padding:14px"><img src="${P}NE-00224.jpg"></div>
+   <div class="fplate" style="width:200px;height:330px;padding:14px"><img src="${P}NE-14484.jpg"></div>
+   <div class="fplate" style="width:240px;height:330px;padding:14px"><img src="${P}NE-01102.jpg"></div>
+  </div>
+  <div class="eyebrow" style="margin-top:32px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod(1,'Welspun','Rangana Gold <i>Double Blanket</i>','NE-00251.jpg',487,['Double bed','3 kg'],'5,499'),
+prod(2,'Welspun','Embrace Reversible <i>Comforter</i>','NE-00224.jpg',560,['Double bed','Reversible'],'3,999'),
+prod(3,'Havells','Hestio 11 Wave Fins <i>Room Heater</i>','NE-14484.jpg',340,['Oil-filled heater','11 wave fins','2900 W'],'24,799'),
+prod(4,'Welspun','Classic Corner <i>Double Bed Quilt</i>','NE-01102.jpg',440,['Double bed','Quilt'],'9,999'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Planning year-end gifts?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Give them<br><i>a warm hug.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Winter warmers</div>
+  <div class="disp" style="font-size:74px;margin-top:16px">Winter warmers,<br><i>wrapped up.</i></div>
+  <div class="body" style="font-size:34px;margin-top:12px">Gifts that keep the whole family cosy.</div>
+  <div class="fplate" style="width:440px;height:520px;padding:22px;margin-top:26px"><img src="${P}NE-00224.jpg"></div>
+  <div class="body" style="font-size:30px;margin-top:22px"><b style="color:var(--t1)">Welspun Embrace Reversible Comforter</b> · MRP ₹3,999<br>+ blanket, quilt and room heater</div>
+  <div class="ctaem" style="margin-top:24px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
