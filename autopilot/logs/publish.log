@@ -524,3 +524,7 @@
 2026-12-19 00:07:21 IST  Queued 2026-12-19-industries-story (story) for 2026-12-19T09:05:00+05:30: 1 file(s) kept locally
 2026-12-19 00:07:21 IST  Queued 2026-12-19-poll-eve-story (story) for 2026-12-19T20:05:00+05:30: 1 file(s) kept locally
 2026-12-19 00:07:21 IST  Queued 2026-12-19-poll-eve (feed) for 2026-12-19T20:00:00+05:30: 1 file(s) kept locally
+2026-12-19 09:01:07 IST  media_publish answered with an error for container 17960383086054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-19 09:01:37 IST  Error on 2026-12-19-industries-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-19 09:01:52 IST  Facebook: published 2026-12-19-industries-feed (carousel) -> https://www.facebook.com/1461184173743553_122117073447550471
+2026-12-19 09:01:57 IST  LinkedIn: published 2026-12-19-industries-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7539895271837761536/
