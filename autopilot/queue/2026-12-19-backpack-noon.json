@@ -10,7 +10,7 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-19-backpack-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-19T00:07:19+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -19,5 +19,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122117120601550471",
   "li_status": "published",
   "li_id": "urn:li:share:7539955311693164545",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7539955311693164545/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7539955311693164545/",
+  "media_id": "18224444869349143",
+  "permalink": "https://www.instagram.com/p/DhHy5Y5Dajv/",
+  "published_at": "2026-12-19T13:05:03+05:30"
 }
