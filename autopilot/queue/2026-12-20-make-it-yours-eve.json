@@ -14,7 +14,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-20-make-it-yours-eve-2.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-20-make-it-yours-eve-3.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-20T00:07:36+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -23,5 +23,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122117470563550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7540423521525542912",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540423521525542912/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540423521525542912/",
+  "media_id": "18137076814790843",
+  "permalink": "https://www.instagram.com/p/DhLHy9cD0Vi/",
+  "published_at": "2026-12-20T20:05:03+05:30"
 }

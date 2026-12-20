@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-20-make-it-yours-eve-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-20T00:07:36+05:30"
+  "staged_at": "2026-12-20T00:07:36+05:30",
+  "media_id": "18116773883221740",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4056372509502568136",
+  "published_at": "2026-12-20T20:05:22+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
