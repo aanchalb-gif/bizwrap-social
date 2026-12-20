@@ -23,6 +23,13 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-20-winter-warmers-feed-7.jpg"
   ],
   "status": "queued",
-  "tries": 0,
-  "staged_at": "2026-12-20T00:07:34+05:30"
+  "tries": 1,
+  "staged_at": "2026-12-20T00:07:34+05:30",
+  "last_error": "An unexpected error has occurred. Please retry your request later. (code 2, sub None)",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122117341563550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122117341563550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7540258125015347200",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540258125015347200/"
 }
