@@ -10,7 +10,7 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-20-copper-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-20T00:07:35+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -19,5 +19,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122117377281550471",
   "li_status": "published",
   "li_id": "urn:li:share:7540317657946861568",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7540317657946861568/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7540317657946861568/",
+  "media_id": "18102180548110235",
+  "permalink": "https://www.instagram.com/p/DhKXr_WjbFX/",
+  "published_at": "2026-12-20T13:05:03+05:30"
 }
