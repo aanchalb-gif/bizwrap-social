@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-20-winter-warmers-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-20T00:07:35+05:30"
+  "staged_at": "2026-12-20T00:07:35+05:30",
+  "media_id": "17890062891511165",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4056040314510303543",
+  "published_at": "2026-12-20T09:05:16+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
