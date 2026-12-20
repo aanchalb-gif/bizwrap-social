@@ -38,7 +38,7 @@ Rules:
 | 18 Dec | Fri | 🎄 Winter kitchen appliances (Havells) | 🎬 Smart home & security | Desk & WFH tech |
 | 19 Dec | Sat | ⏳ 🎄 Industries we gift for (sectors only) | Gift idea: DailyObjects Pivot Ambit Messenger | Poll: "Hamper or one big gift?" |
 | 20 Dec | Sun | 🎄 Winter warmers (blanket, comforter, heater, flask) | Gift idea: Borosil copper bottle + glasses | Logo branding & gift-wrapping options |
-| 21 Dec | Mon | 🎄 Televisions | 🎬 Gifts under ₹3,000 | Last-minute gifting checklist |
+| 21 Dec | Mon | ⏳ 🎄 Televisions (Sony swapped in for OnePlus: bad photo) (queued) | ⏳ 🎬 Gifts under ₹3,000 (Philips speaker swapped in for Estella brush) (queued) | ⏳ Last-minute gifting checklist (queued) |
 | 22 Dec | Tue | 🎄 Plan 2027 gifting calendar | Gift idea: Bonjour Emperor casserole set | Kitchen gifts (Kraft, Prestige) |
 | 23 Dec | Wed | 🎄 Christmas gift guide by budget | 🎬 Secret Santa: 5 picks under ₹2,000 | Speakers (Marshall, Noise, Portronics) |
 | 24 Dec | Thu | 🎄 Christmas Eve: personal audio | Gift idea: Larah Premia 51-pc dinner set | Christmas Eve greeting (no prices) |

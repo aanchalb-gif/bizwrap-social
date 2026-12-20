@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.opts{display:flex;flex-direction:column;gap:18px;margin-top:30px;width:100%}
+.opt{display:flex;gap:28px;align-items:center;background:#fff;border-radius:24px;padding:22px 38px;box-shadow:0 1px 0 #e6dcc6,0 24px 50px rgba(28,43,38,.10);text-align:left}
+.opt .n{font-family:'Fraunces',serif;font-weight:700;font-size:60px;color:var(--acc);min-width:60px}
+.opt .t{font:700 36px 'Plus Jakarta Sans',sans-serif;color:var(--t1);line-height:1.2}
+.opt .t span{display:block;font:500 25px 'Plus Jakarta Sans',sans-serif;color:var(--t2);margin-top:4px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 21 Dec 2026 (Mon) slot C 20:00, IVORY + xmas. "Last-minute gifting checklist": saveable 5-step text post, no products, no cut-off date or delivery guarantee. Claims only from bizwrapindia.com. */
+const O=[['1','Headcount','How many people are you gifting?'],['2','Budget','Set a per-gift budget, so options fit.'],['3','Logo','Pick laser, UV, printing or embroidery.'],['4','Addresses','One office, or many cities across India.'],['5','Delivery window','Tell us when gifts need to arrive.']];
+window.DEF={look:'b',festive:'xmas',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Save this for later</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">The last-minute<br><i>gifting checklist.</i></div>
+  <div class="body" style="margin-top:30px;max-width:820px">Five things to sort before you order gifts for your team or clients.</div>
+  <div style="display:flex;gap:14px;margin-top:44px;flex-wrap:wrap;justify-content:center;max-width:900px"><span class="pill">Headcount</span><span class="pill">Budget</span><span class="pill">Logo</span><span class="pill">Addresses</span><span class="pill">Delivery window</span></div>
+  <div class="eyebrow" style="margin-top:44px;color:var(--accb)">Swipe →</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">5 steps</div>
+  <div class="opts">${O.map(([n,t,s])=>`<div class="opt"><div class="n">${n}</div><div class="t">${t}<span>${s}</span></div></div>`).join('')}</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Got your five answers?</div>
+  <div class="disp" style="font-size:96px;margin-top:22px">Send them<br><i>our way.</i></div>
+  <div class="body" style="margin-top:30px;max-width:800px">We'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+  <div class="body" style="margin-top:26px;font-size:28px">GST invoicing · PAN-India delivery · Bulk 50 to 50,000 units</div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px;margin-top:60px">New post · Gifting checklist</div>
+  <div class="disp" style="font-size:84px;margin-top:16px">Last-minute<br><i>gifting checklist.</i></div>
+  <div class="opts" style="margin-top:40px">${O.map(([n,t])=>`<div class="opt"><div class="n">${n}</div><div class="t">${t}</div></div>`).join('')}</div>
+  <div class="ctaem" style="margin-top:34px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

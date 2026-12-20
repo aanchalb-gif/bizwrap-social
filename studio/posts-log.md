@@ -32,3 +32,4 @@
 2026-12-17: A audiophile carousel 07:00, B sandwich maker 13:00, C multi-city HR tip 20:00 queued
 2026-12-18 | Fri | winter kitchen carousel 07:00, wellness reel 13:00, desk tech eve 20:00 | queued
 2026-12-20 | Sun | A 09:00 winter-warmers carousel, B 13:00 copper-noon gift idea, C 20:00 make-it-yours service post (+stories) | queued
+- 2026-12-21 Mon: TVs carousel 07:00, gifts-under-3000 reel 13:00 (story-lines, music only), gifting checklist 20:00, queued with stories.
