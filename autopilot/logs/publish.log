@@ -582,3 +582,6 @@
 2026-12-21 07:01:59 IST  Error on 2026-12-21-big-screen-feed (try 1): Application request limit reached (code 4, sub 2207051)
 2026-12-21 07:02:13 IST  Facebook: published 2026-12-21-big-screen-feed (carousel) -> https://www.facebook.com/1461184173743553_122117584371550471
 2026-12-21 07:02:18 IST  LinkedIn: published 2026-12-21-big-screen-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7540589937784500224/
+2026-12-21 07:05:04 IST  2026-12-21-big-screen-feed is already live on Instagram (https://www.instagram.com/p/DhMTbyxGk2g/) - marked published, not posting again
+2026-12-21 07:05:26 IST  Published 2026-12-21-big-screen-story (story) -> https://www.instagram.com/stories/bizwrapindia/4056704714242942649
+2026-12-21 07:05:26 IST  Facebook error on 2026-12-21-big-screen-story (try 1): Facebook Page stories are not permitted for this app (skipped)
