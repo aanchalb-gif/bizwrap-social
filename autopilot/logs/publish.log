@@ -590,3 +590,7 @@
 2026-12-21 13:01:04 IST  LinkedIn: published 2026-12-21-under-3000-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7540680222178820097/
 2026-12-21 13:05:17 IST  Published 2026-12-21-under-3000-reel-story (story) -> https://www.instagram.com/stories/bizwrapindia/4056885876734364956
 2026-12-21 13:05:17 IST  Facebook error on 2026-12-21-under-3000-reel-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-21 20:00:42 IST  media_publish answered with an error for container 17961083562054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-21 20:00:54 IST  Error on 2026-12-21-checklist-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-21 20:01:00 IST  Facebook: published 2026-12-21-checklist-eve (carousel) -> https://www.facebook.com/1461184173743553_122117737527550471
+2026-12-21 20:01:03 IST  LinkedIn: published 2026-12-21-checklist-eve -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7540785916357877760/
