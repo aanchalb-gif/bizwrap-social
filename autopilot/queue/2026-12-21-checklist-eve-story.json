@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-21-checklist-eve-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-21T00:10:59+05:30"
+  "staged_at": "2026-12-21T00:10:59+05:30",
+  "media_id": "18130458880905423",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4057097280821339636",
+  "published_at": "2026-12-21T20:05:16+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
