@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-22-casserole-noon-story",
+  "type": "story",
+  "publish_at": "2026-12-22T13:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-22/2026-12-22-casserole-noon-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-22-casserole-noon-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-22T00:07:28+05:30"
+}
