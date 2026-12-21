@@ -578,3 +578,7 @@
 2026-12-21 00:10:58 IST  Queued 2026-12-21-under-3000-reel-story (story) for 2026-12-21T13:05:00+05:30: 1 file(s) kept locally
 2026-12-21 00:10:58 IST  Queued 2026-12-21-checklist-eve (carousel) for 2026-12-21T20:00:00+05:30: 3 file(s) kept locally
 2026-12-21 00:10:59 IST  Queued 2026-12-21-checklist-eve-story (story) for 2026-12-21T20:05:00+05:30: 1 file(s) kept locally
+2026-12-21 07:01:32 IST  media_publish answered with an error for container 17960934714054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-21 07:01:59 IST  Error on 2026-12-21-big-screen-feed (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-21 07:02:13 IST  Facebook: published 2026-12-21-big-screen-feed (carousel) -> https://www.facebook.com/1461184173743553_122117584371550471
+2026-12-21 07:02:18 IST  LinkedIn: published 2026-12-21-big-screen-feed -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7540589937784500224/
