@@ -15,6 +15,13 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-22-plan-2027-feed-3.jpg"
   ],
   "status": "queued",
-  "tries": 0,
-  "staged_at": "2026-12-22T00:07:28+05:30"
+  "tries": 1,
+  "staged_at": "2026-12-22T00:07:28+05:30",
+  "last_error": "Application request limit reached (code 4, sub 2207051)",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122117866161550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122117866161550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7540951981327077376",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540951981327077376/"
 }
