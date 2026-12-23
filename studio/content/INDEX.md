@@ -62,3 +62,4 @@ One real product explained in detail: a 7-slide carousel (hero, how it works/fea
 | 2026-12-20 | Sun | A winter warmers carousel 09:00 · B Borosil copper set gift idea 13:00 · C make it yours service post 20:00 (+ stories) | queued |
 | 2026-12-21 | Mon | A big-screen TVs carousel 07:00 · B gifts under ₹3,000 reel 13:00 · C last-minute gifting checklist 20:00 (+ stories) | queued |
 | 2026-12-23 | Wed | A Christmas gift guide by budget 07:00 · B Secret Santa reel (music only, story-lines style) 13:00 · C Marshall speakers 20:00 (+ stories) | queued |
+| 2026-12-24 | Thu | A Christmas Eve personal-audio carousel 07:00 · B Larah Premia dinner set gift idea 13:00 · C Christmas Eve greeting 20:00 (+ stories) | queued |

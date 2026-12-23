@@ -35,3 +35,4 @@
 - 2026-12-21 Mon: TVs carousel 07:00, gifts-under-3000 reel 13:00 (story-lines, music only), gifting checklist 20:00, queued with stories.
 - 2026-12-22: A plan-2027 carousel 07:00, B casserole noon 13:00, C kitchen-eve 20:00 (+stories): queued
 2026-12-23: queued A carousel 07:00, B reel 13:00, C carousel 20:00 (+stories)
+2026-12-24 | Christmas Eve | A audio carousel 07:00, B Larah Premia dinner set 13:00, C greeting 20:00 | queued

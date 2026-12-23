@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-24-eve-greeting-story",
+  "type": "story",
+  "publish_at": "2026-12-24T20:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-24/2026-12-24-eve-greeting-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-24-eve-greeting-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-24T00:07:16+05:30"
+}

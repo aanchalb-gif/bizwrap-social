@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-24-eve-audio-story",
+  "type": "story",
+  "publish_at": "2026-12-24T07:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-24/2026-12-24-eve-audio-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-24-eve-audio-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-24T00:07:15+05:30"
+}

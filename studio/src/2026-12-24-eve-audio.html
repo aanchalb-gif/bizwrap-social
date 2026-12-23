@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:72px;color:var(--t1);letter-spacing:-.02em;margin-top:34px}
+.mrp2 small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:26px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.bulk{font-size:28px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 24 Dec 2026 (Thu) slot A 07:00, IVORY + xmas. "Christmas Eve: gifts they'll keep close". Reserved Sennheiser Momentum TW4 / Accentum Plus / Noise Master Buds 2 have no cached photo, swapped for cached unused audio: Bose QC Ultra 2nd Gen NE-00040 49,900; boAt Nirvana Ivy Pro NE-04245 17,990; Philips Wireless Headphones NE-07472 5,499; Noise TWO NE-04509 4,999. Photos shown at/below native size. */
+const P='../assets/products/gifts-2026-12-24/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(band,brand,name,img,w,h,mrp)=>({html:`<div class="bmid center">
+  <div class="eyebrow">${band} · ${brand}</div>
+  <div class="disp" style="font-size:66px;margin-top:16px;margin-bottom:30px">${name}</div>
+  <div class="fplate" style="width:660px;height:${h}px;padding:20px"><img src="${P}${img}" style="width:${w}px"></div>
+  <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+  <div class="bulk">DM us for bulk rates</div>
+ </div>`});
+window.DEF={look:'b',festive:'xmas',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Christmas Eve gift ideas</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">Gifts they'll<br><i>keep close.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">Four personal-audio picks, from ₹4,999 to ₹49,900.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px;width:760px">
+   ${['NE-00040','NE-04245','NE-07472','NE-04509'].map(k=>`<div class="fplate" style="height:230px;padding:12px"><img src="${P}${k}.jpg" style="height:200px"></div>`).join('')}
+  </div>
+  <div class="eyebrow" style="margin-top:30px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod('Premium','Bose','QuietComfort Ultra <i>Headphones</i>, 2nd Gen','NE-00040.jpg',600,420,'49,900'),
+prod('₹10,000 +','boAt','Nirvana Ivy Pro <i>Earbuds</i>','NE-04245.jpg',460,460,'17,990'),
+prod('₹5,000 +','Philips','Wireless <i>Headphones</i>, 26 hrs, 4-mic ENC','NE-07472.jpg',460,460,'5,499'),
+prod('Under ₹5,000','Noise','TWO Wireless <i>Headphones</i>','NE-04509.jpg',460,460,'4,999'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gifting your team this season?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Pick a budget.<br><i>We'll do the rest.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Christmas Eve gift ideas</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Gifts they'll<br><i>keep close.</i></div>
+  <div class="fplate" style="width:600px;height:420px;padding:16px;margin-top:34px"><img src="${P}NE-00040.jpg" style="width:560px"></div>
+  <div class="body" style="font-size:30px;margin-top:26px"><b style="color:var(--t1)">Bose QC Ultra Headphones</b> · MRP ₹49,900<br><b style="color:var(--t1)">boAt Nirvana Ivy Pro</b> · MRP ₹17,990<br><b style="color:var(--t1)">Philips Wireless Headphones</b> · MRP ₹5,499<br><b style="color:var(--t1)">Noise TWO</b> · MRP ₹4,999</div>
+  <div class="ctaem" style="margin-top:28px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
