@@ -22,7 +22,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-23-xmas-guide-feed-6.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-23-xmas-guide-feed-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-23T00:13:05+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -31,5 +31,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122118117993550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7541314641784909824",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541314641784909824/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541314641784909824/",
+  "media_id": "18002535603050634",
+  "permalink": "https://www.instagram.com/p/DhRc_PPjeN5/",
+  "published_at": "2026-12-23T07:05:03+05:30"
 }
