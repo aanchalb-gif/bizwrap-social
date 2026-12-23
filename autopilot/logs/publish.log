@@ -642,3 +642,7 @@
 2026-12-23 13:01:03 IST  LinkedIn: published 2026-12-23-secret-santa-reel -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7541404993103233024/
 2026-12-23 13:05:21 IST  Published 2026-12-23-secret-santa-reel-story (story) -> https://www.instagram.com/stories/bizwrapindia/4058335436870601093
 2026-12-23 13:05:21 IST  Facebook error on 2026-12-23-secret-santa-reel-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2026-12-23 20:00:46 IST  media_publish answered with an error for container 17961634056054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-23 20:01:05 IST  Error on 2026-12-23-speakers-eve (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-23 20:01:15 IST  Facebook: published 2026-12-23-speakers-eve (carousel) -> https://www.facebook.com/1461184173743553_122118262881550471
+2026-12-23 20:01:19 IST  LinkedIn: published 2026-12-23-speakers-eve -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7541510759097204736/
