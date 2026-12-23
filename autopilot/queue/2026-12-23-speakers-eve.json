@@ -18,7 +18,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-23-speakers-eve-4.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-23-speakers-eve-5.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-23T00:13:06+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -27,5 +27,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122118262881550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7541510759097204736",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541510759097204736/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541510759097204736/",
+  "media_id": "18174343261486334",
+  "permalink": "https://www.instagram.com/p/DhS2M0KpGmz/",
+  "published_at": "2026-12-23T20:05:02+05:30"
 }
