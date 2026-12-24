@@ -22,7 +22,7 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-24-eve-audio-6.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-24-eve-audio-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 1,
   "staged_at": "2026-12-24T00:07:15+05:30",
   "last_error": "Application request limit reached (code 4, sub 2207051)",
@@ -31,5 +31,8 @@
   "fb_link": "https://www.facebook.com/1461184173743553_122118376161550471",
   "li_status": "published",
   "li_id": "urn:li:ugcPost:7541677178892062720",
-  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541677178892062720/"
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541677178892062720/",
+  "media_id": "18208150816329603",
+  "permalink": "https://www.instagram.com/p/DhUB1fYiZbL/",
+  "published_at": "2026-12-24T07:05:03+05:30"
 }
