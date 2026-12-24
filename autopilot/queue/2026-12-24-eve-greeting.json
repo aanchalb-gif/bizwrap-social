@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-24-eve-greeting-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-24T00:07:16+05:30"
+  "staged_at": "2026-12-24T00:07:16+05:30",
+  "media_id": "18297132175295543",
+  "permalink": "https://www.instagram.com/p/DhVa75NGk_t/",
+  "published_at": "2026-12-24T20:00:23+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122118522789550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122118522789550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7541872932361285632",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7541872932361285632/"
 }
