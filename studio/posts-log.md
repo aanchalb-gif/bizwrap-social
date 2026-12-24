@@ -36,3 +36,4 @@
 - 2026-12-22: A plan-2027 carousel 07:00, B casserole noon 13:00, C kitchen-eve 20:00 (+stories): queued
 2026-12-23: queued A carousel 07:00, B reel 13:00, C carousel 20:00 (+stories)
 2026-12-24 | Christmas Eve | A audio carousel 07:00, B Larah Premia dinner set 13:00, C greeting 20:00 | queued
+2026-12-25 | Fri | festival | greeting 09:30 + music-only reel 13:00 | queued

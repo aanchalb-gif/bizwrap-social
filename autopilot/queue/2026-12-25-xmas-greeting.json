@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-25-xmas-greeting",
+  "type": "feed",
+  "publish_at": "2026-12-25T09:30:00+05:30",
+  "media": [
+    "studio/content/2026-12-25/2026-12-25-xmas-greeting-1.png"
+  ],
+  "caption": "Merry Christmas from all of us at BizWrap India 🎄\n\nThank you for letting us be part of your gifting this year, to the teams, clients and friends across India.\n\n#MerryChristmas #ChristmasGreetings #CorporateGiftsIndia #CorporateGifting #Mumbai #Bengaluru #Kolkata #Delhi",
+  "alt_text": "Christmas Day greeting card from BizWrap India: Merry Christmas, thank you for gifting with us this year.",
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-25-xmas-greeting-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-25T00:11:24+05:30"
+}

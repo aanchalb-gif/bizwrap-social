@@ -1,0 +1,84 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+/* CINEMATIC STUDIO reel style (owner samples 2 Dec 2026: Portronics studio hero, boAt bento, Samsung story lines).
+   Full-bleed soft-lit studio set, one product as hero, one short line per scene, music only, brand end card. */
+.bar{display:none}
+.set{position:absolute;inset:0;overflow:hidden;background:radial-gradient(120% 75% at 28% 22%,#FFFDF8 0%,#F5EEE1 48%,#E8DCC5 100%)}
+.set.dk{background:radial-gradient(110% 70% at 50% 30%,#165E46 0%,#0B4A36 50%,#062B20 100%)}
+.floor{position:absolute;left:-40px;right:-40px;top:1290px;bottom:-40px;background:linear-gradient(180deg,#E4D5B9 0%,#D8C6A6 100%);box-shadow:0 -1px 0 rgba(255,255,255,.6)}
+.set.dk .floor{background:linear-gradient(180deg,#0A3F2E,#052219);box-shadow:0 -1px 0 rgba(228,201,122,.25)}
+.leaf{position:absolute;right:-120px;top:-60px;width:820px;height:1100px;opacity:.10;filter:blur(7px);transform-origin:80% 0}
+.spot{position:absolute;left:50%;top:880px;width:980px;height:980px;margin:-490px 0 0 -490px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.9) 0%,rgba(255,255,255,0) 62%)}
+.set.dk .spot{background:radial-gradient(circle,rgba(228,201,122,.28) 0%,rgba(228,201,122,0) 60%)}
+.hero{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:flex-end}
+.hero img{display:block;filter:drop-shadow(0 30px 34px rgba(28,43,38,.28))}
+.cshadow{position:absolute;left:50%;height:46px;border-radius:50%;background:radial-gradient(ellipse,rgba(28,43,38,.38),rgba(28,43,38,0) 70%)}
+.sweep{position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.55) 50%,transparent 60%);mix-blend-mode:soft-light;pointer-events:none}
+.line{position:absolute;left:84px;right:84px;top:300px;font-family:'Fraunces',serif;font-weight:700;font-size:104px;line-height:1.02;letter-spacing:-.02em;color:#0A3F2E}
+.line i{color:#0E5C43;font-weight:600}
+.set.dk ~ .line,.dkline{color:#FBF7EF!important}
+.dkline i{color:#E4C97A!important}
+.tag{position:absolute;left:84px;right:84px;bottom:250px;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid rgba(10,63,46,.25);padding-top:24px;font-family:'Plus Jakarta Sans',sans-serif}
+.tag .n{font-size:32px;font-weight:700;color:#0A3F2E;max-width:640px;line-height:1.2}
+.tag .n small{display:block;font-size:22px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#9a7a14;margin-bottom:6px}
+.tag .m{font-family:'Fraunces',serif;font-size:60px;font-weight:700;color:#0A3F2E;white-space:nowrap}
+.tag .m small{font-family:'Plus Jakarta Sans',sans-serif;font-size:22px;font-weight:600;letter-spacing:.14em;color:#9a7a14;margin-right:12px}
+.mark{position:absolute;left:84px;top:96px;display:flex;align-items:center;gap:14px;font-family:'Fraunces',serif;font-weight:700;font-size:34px;color:#0A3F2E}
+.mark span{color:#B08A1C}
+.dkmark{color:#FBF7EF}.dkmark span{color:#E4C97A}
+/* phone + battery (scene 2) */
+.phone{position:absolute;left:50%;top:700px;width:360px;height:720px;margin-left:-180px;border-radius:56px;background:#1C2B26;box-shadow:0 40px 80px rgba(28,43,38,.35),inset 0 0 0 10px #2b3d36}
+.phone .scr{position:absolute;inset:22px;border-radius:40px;background:linear-gradient(180deg,#24352f,#1a2823);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px}
+.batt{width:170px;height:82px;border:6px solid #FBF7EF;border-radius:18px;position:relative;padding:8px}
+.batt:after{content:"";position:absolute;right:-22px;top:22px;width:12px;height:26px;border-radius:0 6px 6px 0;background:#FBF7EF}
+.batt i{display:block;height:100%;border-radius:8px;background:#C06B4A}
+.pct{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:64px;color:#FBF7EF}
+/* bento (scene 7) */
+.bento{position:absolute;left:70px;right:70px;top:620px;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:440px;gap:22px}
+.bento .c{border-radius:34px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 24px 50px -20px rgba(28,43,38,.3);overflow:hidden;position:relative}
+.bento .c img{max-width:78%;max-height:78%;object-fit:contain}
+.bento .c b{position:absolute;left:24px;bottom:20px;font:700 22px 'Plus Jakarta Sans',sans-serif;color:#0A3F2E;background:#F4ECDD;padding:8px 14px;border-radius:999px}
+.bento .c.em{background:linear-gradient(160deg,#0E5C43,#0A3F2E)}
+/* end card */
+.end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px}
+.end .w{font-family:'Fraunces',serif;font-weight:700;font-size:78px;color:#FBF7EF;margin-top:22px}
+.end .w span{color:#E4C97A}
+.end .tg{font:600 24px 'Plus Jakarta Sans',sans-serif;letter-spacing:.3em;color:#E4C97A;text-transform:uppercase;margin-top:12px}
+.end .h{font-family:'Fraunces',serif;font-weight:700;font-size:92px;line-height:1.04;color:#FBF7EF;margin-top:90px}
+.end .h i{color:#E4C97A}
+.end .cta{margin-top:70px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 42px 'Plus Jakarta Sans',sans-serif;padding:28px 60px;border-radius:6px}
+.end .ct{margin-top:34px;font:600 34px 'Plus Jakarta Sans',sans-serif;color:rgba(251,247,239,.9);line-height:1.5}
+.end .ct b{color:#E4C97A}
+</style>
+<style>.dk2 .line{color:#FBF7EF;top:620px}.dk2 .line i{color:#E4C97A}.sub{position:absolute;left:84px;right:84px;top:1000px;font:600 40px "Plus Jakarta Sans",sans-serif;color:rgba(251,247,239,.88);line-height:1.4}</style></head><body><div id="root"></div>
+<script>
+/* 25 Dec 2026 (Fri) slot B 13:00 reel, CINEMATIC STUDIO text-only (no products, no prices), GREEN + xmas, music only. */
+const L=studio.logoSvg;
+const mark=()=>`<div class="mark dkmark">${L(58)}BizWrap<span> India</span></div>`;
+const set=()=>`<div class="set dk"><div class="spot"></div><div class="floor"></div></div>`;
+const sc=(d,line,sub)=>({d,hdr:false,foot:false,html:`<div class="dk2">${set()}${mark()}<div class="line" data-in="0" data-a="up">${line}</div>${sub?`<div class="sub" data-in="0.4" data-a="up">${sub}</div>`:''}</div>`});
+window.DEF={look:'b',tone:'green',festive:'xmas',
+reel:{scenes:[
+ sc(3.6,'Merry<br><i>Christmas.</i>','From all of us at BizWrap India'),
+ sc(2.6,'This year,<br>you let us be<br><i>part of it.</i>'),
+ sc(2.6,'Every team.<br>Every client.<br><i>Every gift.</i>'),
+ sc(2.6,'Thank you for<br>your <i>trust.</i>'),
+ {d:3.4,hdr:false,foot:false,html:`<div class="set dk"><div class="spot"></div><div class="floor"></div></div>
+  <div class="end"><div data-in="0" data-a="zoom">${L(150)}</div>
+   <div class="w" data-in="0.1" data-a="up">BizWrap<span> India</span></div>
+   <div class="tg" data-in="0.15" data-a="up">Corporate gifting · Pan-India</div>
+   <div class="h" data-in="0.35" data-a="up">Thank you for<br>gifting with <i>us.</i></div>
+   <div class="ct" data-in="0.8" data-a="up">WhatsApp <b>+91 91155 13330</b><br>bizwrapindia.com</div></div>`}
+]},
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New reel</div>
+  <div class="disp" style="font-size:96px;margin-top:20px">Merry<br><i>Christmas.</i></div>
+  <div class="body" style="font-size:32px;margin-top:40px;max-width:800px">Thank you for letting us be part of your gifting this year.</div>
+  <div class="ctaem" style="margin-top:44px;font-size:30px;padding:18px 42px">Watch the new reel</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
