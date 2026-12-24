@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-24-dinner-noon-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-24T00:07:15+05:30"
+  "staged_at": "2026-12-24T00:07:15+05:30",
+  "media_id": "18661022563027006",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4059060215001002256",
+  "published_at": "2026-12-24T13:05:15+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
