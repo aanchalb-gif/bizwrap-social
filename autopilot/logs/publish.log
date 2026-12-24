@@ -655,3 +655,7 @@
 2026-12-24 00:07:15 IST  Queued 2026-12-24-dinner-noon-story (story) for 2026-12-24T13:05:00+05:30: 1 file(s) kept locally
 2026-12-24 00:07:16 IST  Queued 2026-12-24-eve-greeting (feed) for 2026-12-24T20:00:00+05:30: 1 file(s) kept locally
 2026-12-24 00:07:16 IST  Queued 2026-12-24-eve-greeting-story (story) for 2026-12-24T20:05:00+05:30: 1 file(s) kept locally
+2026-12-24 07:01:47 IST  media_publish answered with an error for container 17961773241054916 (Application request limit reached (code 4, sub 2207051)); checking whether it went live
+2026-12-24 07:02:14 IST  Error on 2026-12-24-eve-audio (try 1): Application request limit reached (code 4, sub 2207051)
+2026-12-24 07:02:32 IST  Facebook: published 2026-12-24-eve-audio (carousel) -> https://www.facebook.com/1461184173743553_122118376161550471
+2026-12-24 07:02:37 IST  LinkedIn: published 2026-12-24-eve-audio -> https://www.linkedin.com/feed/update/urn:li:ugcPost:7541677178892062720/
