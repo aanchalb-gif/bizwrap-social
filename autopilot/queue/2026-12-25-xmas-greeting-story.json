@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-25-xmas-greeting-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-25T00:11:25+05:30"
+  "staged_at": "2026-12-25T00:11:25+05:30",
+  "media_id": "18046979561845038",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4059679292015071938",
+  "published_at": "2026-12-25T09:35:25+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
