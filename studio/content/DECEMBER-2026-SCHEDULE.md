@@ -43,7 +43,7 @@ Rules:
 | 23 Dec | Wed | 🎄 Christmas gift guide by budget | 🎬 Secret Santa: 5 picks under ₹2,000 | Speakers (Marshall, Noise, Portronics) |
 | 24 Dec | Thu | 🎄 Christmas Eve: personal audio | Gift idea: Larah Premia 51-pc dinner set | Christmas Eve greeting (no prices) |
 | 25 Dec | Fri | 🎄 09:30 Merry Christmas greeting | 🎬 Festive thank-you reel (no prices) | none |
-| 26 Dec | Sat | 🎆 New Year client thank-you gifts (premium) | Gift idea: Eureka Forbes 270 air purifier | Poll: "What should we feature in 2027?" |
+| 26 Dec | Sat | 🎆 New Year client thank-you gifts (premium) | Gift idea: Eureka Forbes 270 air purifier | Poll: "What should we feature in 2027?" | ✅
 | 27 Dec | Sun | 🎆 New-year bedding (Welspun) | Gift idea: Borosil Lumina kettle + 6 mugs | New Year welcome-kit idea |
 | 28 Dec | Mon | 🎆 2027 work-tech kit | 🎬 Smartwatches & rings for 2027 goals | HR tip: onboarding kits for January joiners |
 | 29 Dec | Tue | 🎆 Premium tech for leaders (laptop, tablet, phone) | Gift idea: Havells Stellar Chef air fryer | Budget picks under ₹4,000 |

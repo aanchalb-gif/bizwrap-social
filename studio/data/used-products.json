@@ -1269,6 +1269,25 @@
    "ids": [
     "NE-14282"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "post": "2026-12-26-clients-feed",
+   "model": "Sennheiser HBD 630; Marshall Woburn III; Sennheiser IE 900; Sennheiser HD 800S",
+   "ids": [
+    "NE-00668",
+    "NE-07357",
+    "NE-00694",
+    "NE-00685"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "post": "2026-12-26-trolley-noon",
+   "model": "VIP Forbes Pro cabin trolley",
+   "ids": [
+    "NE-11744"
+   ]
   }
  ]
 }

@@ -64,3 +64,4 @@ One real product explained in detail: a 7-slide carousel (hero, how it works/fea
 | 2026-12-23 | Wed | A Christmas gift guide by budget 07:00 · B Secret Santa reel (music only, story-lines style) 13:00 · C Marshall speakers 20:00 (+ stories) | queued |
 | 2026-12-24 | Thu | A Christmas Eve personal-audio carousel 07:00 · B Larah Premia dinner set gift idea 13:00 · C Christmas Eve greeting 20:00 (+ stories) | queued |
 | 2026-12-25 | Fri | A Christmas greeting 09:30 · B thank-you reel 13:00 (music only, cinematic text style, no slot C: festival day) (+ stories) | queued |
+| 2026-12-26 | Sat | A client thank-you premium audio carousel 09:00 · B VIP Forbes Pro trolley gift idea 13:00 · C 2027 poll 20:00 (+ stories) | queued |
