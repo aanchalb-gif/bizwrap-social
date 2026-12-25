@@ -12,7 +12,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-25-xmas-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-25T00:11:25+05:30"
+  "staged_at": "2026-12-25T00:11:25+05:30",
+  "media_id": "18159559645529863",
+  "permalink": "https://www.instagram.com/reel/DhXPrCBqUHZ/",
+  "published_at": "2026-12-25T13:00:50+05:30",
+  "fb_status": "published",
+  "fb_id": "2168344523797538",
+  "fb_link": "https://www.facebook.com/2168344523797538",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7542129785838428160",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542129785838428160/"
 }
