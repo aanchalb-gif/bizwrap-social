@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-27-bedding-story",
+  "type": "story",
+  "publish_at": "2026-12-27T09:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-27/2026-12-27-bedding-feed-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-27-bedding-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-27T00:07:42+05:30"
+}

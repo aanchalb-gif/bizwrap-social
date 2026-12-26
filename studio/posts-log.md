@@ -38,3 +38,4 @@
 2026-12-24 | Christmas Eve | A audio carousel 07:00, B Larah Premia dinner set 13:00, C greeting 20:00 | queued
 2026-12-25 | Fri | festival | greeting 09:30 + music-only reel 13:00 | queued
 2026-12-26 | Sat | A premium audio carousel 09:00, B VIP trolley 13:00, C poll 20:00 (+stories) | queued
+- 2026-12-27 Sun: A 09:00 bedding carousel, B 13:00 tea set, C 20:00 welcome kit (+stories). queued.

@@ -1,0 +1,60 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:72px;color:var(--t1);letter-spacing:-.02em;margin-top:34px}
+.mrp2 small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:26px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.bulk{font-size:28px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 27 Dec 2026 (Sun) slot A 09:00, IVORY + newyear. Welspun bedding: Rangana Bed in a Bag NE-00241 12,999; Crowning Touch Bed in a Bag NE-01100 7,499 (Classic Corner quilt used earlier, so 2 products). Photos at/below native (372x281, 486x649). */
+const P='../assets/products/gifts-2026-12-27/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const prod=(band,brand,name,img,w,h,mrp)=>({html:`<div class="bmid center">
+  <div class="eyebrow">${band} · ${brand}</div>
+  <div class="disp" style="font-size:66px;margin-top:16px;margin-bottom:30px">${name}</div>
+  <div class="fplate" style="width:660px;height:${h}px;padding:20px"><img src="${P}${img}" style="width:${w}px"></div>
+  <div class="mrp2"><small>MRP</small>₹${mrp}</div>
+  <div class="bulk">DM us for bulk rates</div>
+ </div>`});
+window.DEF={look:'b',festive:'newyear',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">New year, fresh home</div>
+  <div class="disp" style="font-size:100px;margin-top:22px">Gift a<br><i>better night's sleep.</i></div>
+  <div class="body" style="margin-top:22px;max-width:860px">Two Welspun bed-in-a-bag sets, MRP ₹7,499 and ₹12,999.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px;width:760px">
+   <div class="fplate" style="height:340px;padding:12px"><img src="${P}NE-00241.jpg" style="width:340px"></div>
+   <div class="fplate" style="height:340px;padding:12px"><img src="${P}NE-01100.jpg" style="height:310px"></div>
+  </div>
+  <div class="eyebrow" style="margin-top:30px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+prod('Home','Welspun','Rangana <i>Bed in a Bag</i>','NE-00241.jpg',372,320,'12,999'),
+prod('Home','Welspun','Crowning Touch<br><i>Bed in a Bag</i>','NE-01100.jpg',380,560,'7,499'),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gifting for the new year?</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Pick a budget.<br><i>We'll do the rest.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Budget per gift</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · New year, fresh home</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Gift a better<br><i>night's sleep.</i></div>
+  <div class="fplate" style="width:600px;height:420px;padding:16px;margin-top:34px"><img src="${P}NE-01100.jpg" style="height:388px"></div>
+  <div class="body" style="font-size:30px;margin-top:26px"><b style="color:var(--t1)">Welspun Crowning Touch Bed in a Bag</b> · MRP ₹7,499<br><b style="color:var(--t1)">Welspun Rangana Bed in a Bag</b> · MRP ₹12,999</div>
+  <div class="ctaem" style="margin-top:28px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.cap{font:600 24px 'Plus Jakarta Sans',sans-serif;color:var(--t1);text-align:center;margin-top:12px;line-height:1.25}
+.cap b{display:block;font-family:'Fraunces',serif;font-size:30px;margin-top:4px;color:var(--t1)}
+.cap small{font-size:20px;letter-spacing:.1em;color:var(--acc)}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 27 Dec 2026 (Sun) slot C 20:00, IVORY + newyear. Welcome kit: DailyObjects Commute Messenger NE-01546 3,499 + Loop 20000 mAh NE-01623 7,499 + Lifelong printed copper bottle w/ glass set NE-06181 1,799 = 12,797 MRP (Loop 10000 and Hydra swapped: used / wrong photo). */
+const P='../assets/products/gifts-2026-12-27/';
+const items=[['NE-01546','DailyObjects','Commute Messenger','3,499',300],['NE-01623','DailyObjects','Loop 20,000 mAh Power Bank','7,499',250],['NE-06181','Lifelong','Copper Bottle + Glass Set','1,799',250]];
+const card=([k,b,n,m,h])=>`<div style="width:300px"><div class="fplate" style="height:${300}px;padding:12px"><img src="${P}${k}.jpg" style="height:${h-30}px"></div><div class="cap"><small>${b.toUpperCase()}</small><b>${n}</b>MRP ₹${m}</div></div>`;
+window.DEF={look:'b',festive:'newyear',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">A New Year welcome kit</div>
+  <div class="disp" style="font-size:84px;margin-top:18px">Built for<br><i>₹12,797 in MRP.</i></div>
+  <div style="display:flex;gap:20px;margin-top:46px;justify-content:center;width:980px">${items.map(card).join('')}</div>
+  <div class="body" style="margin-top:36px;font-size:28px">MRP total: ₹3,499 + ₹7,499 + ₹1,799 · Your logo on every piece<br><b style="color:var(--t1)">DM "GIFT" for bulk rates</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · New Year welcome kit</div>
+  <div class="disp" style="font-size:78px;margin-top:16px">A welcome kit,<br><i>₹12,797 in MRP.</i></div>
+  <div style="display:flex;flex-direction:column;gap:18px;margin-top:36px;align-items:center">
+   ${items.map(([k,b,n,m,h])=>`<div style="display:flex;align-items:center;gap:24px;width:860px"><div class="fplate" style="width:190px;height:190px;padding:10px;flex:none"><img src="${P}${k}.jpg" style="height:170px"></div><div class="body" style="font-size:30px;text-align:left"><b style="color:var(--t1)">${b} ${n}</b><br>MRP ₹${m}</div></div>`).join('')}
+  </div>
+  <div class="ctaem" style="margin-top:34px;font-size:30px;padding:18px 42px">See the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
