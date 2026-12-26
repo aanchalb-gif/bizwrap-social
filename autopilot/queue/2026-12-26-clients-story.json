@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-26-clients-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-26T00:08:15+05:30"
+  "staged_at": "2026-12-26T00:08:15+05:30",
+  "media_id": "18115683635578553",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4060388979945367895",
+  "published_at": "2026-12-26T09:05:18+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
