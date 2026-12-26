@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-26-poll-eve-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-26T00:08:15+05:30"
+  "staged_at": "2026-12-26T00:08:15+05:30",
+  "media_id": "17920821435490219",
+  "permalink": "https://www.instagram.com/p/DhakhgaDxv3/",
+  "published_at": "2026-12-26T20:00:17+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122119033701550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122119033701550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7542597683069513728",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7542597683069513728/"
 }
