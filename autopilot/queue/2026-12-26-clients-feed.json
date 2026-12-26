@@ -22,7 +22,16 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-26-clients-feed-6.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-26-clients-feed-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-26T00:08:14+05:30"
+  "staged_at": "2026-12-26T00:08:14+05:30",
+  "media_id": "17944067817185690",
+  "permalink": "https://www.instagram.com/p/DhZZKHxDXs7/",
+  "published_at": "2026-12-26T09:02:14+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122118907101550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122118907101550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7542432149128470528",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542432149128470528/"
 }
