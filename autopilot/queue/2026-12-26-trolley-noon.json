@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-26-trolley-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-26T00:08:15+05:30"
+  "staged_at": "2026-12-26T00:08:15+05:30",
+  "media_id": "18002670345028529",
+  "permalink": "https://www.instagram.com/p/DhZ0dQDjf2M/",
+  "published_at": "2026-12-26T13:00:21+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122118938715550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122118938715550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7542492007768842240",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7542492007768842240/"
 }
