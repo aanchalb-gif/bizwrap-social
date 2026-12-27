@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-27-welcome-eve-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-27T00:07:43+05:30"
+  "staged_at": "2026-12-27T00:07:43+05:30",
+  "media_id": "18082976609456917",
+  "permalink": "https://www.instagram.com/p/DhdJUgDAPb-/",
+  "published_at": "2026-12-27T20:00:17+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122119278735550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122119278735550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7542960071387860992",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7542960071387860992/"
 }
