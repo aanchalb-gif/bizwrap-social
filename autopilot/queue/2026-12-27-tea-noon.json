@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-27-tea-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-27T00:07:42+05:30"
+  "staged_at": "2026-12-27T00:07:42+05:30",
+  "media_id": "18094380761282449",
+  "permalink": "https://www.instagram.com/p/DhcZQL5DUeJ/",
+  "published_at": "2026-12-27T13:00:17+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122119190457550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122119190457550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7542854373857718272",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7542854373857718272/"
 }
