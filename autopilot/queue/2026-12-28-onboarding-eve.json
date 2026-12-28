@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-28-onboarding-eve-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T00:14:46+05:30"
+  "staged_at": "2026-12-28T00:14:46+05:30",
+  "media_id": "18142643116638119",
+  "permalink": "https://www.instagram.com/p/DhfuHSvD19i/",
+  "published_at": "2026-12-28T20:00:17+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122119539381550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122119539381550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7543322461870837760",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7543322461870837760/"
 }
