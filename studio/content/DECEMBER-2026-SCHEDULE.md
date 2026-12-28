@@ -220,4 +220,4 @@ Rules:
 ### Fri 1 Jan 2027 🎆 (green) — slots A and B ALREADY QUEUED BY HAND (28 Dec). BUILD ONLY SLOT C.
 - **00:00 reel + 00:05 story (counts as slot B): the ONE New Year greeting.** "3-2-1, the gift box opens into 2027" animated reel. Owner approved this reel. No other greeting today.
 - **09:00 carousel + story (slot A): PROMOTION** "Plan your 2027 events with us", special rates on bulk orders, 2027 gifting calendar, DM "PLAN". src/2027-01-01-plan-events.html.
-- **C 20:00: build a normal product post** (no prices; name, value, configuration; "DM us for special bulk rates"). Not a greeting.
+- **C 20:00: product post, Sennheiser Momentum 4** (see content/JANUARY-2027-SCHEDULE.md; no prices). Not a greeting.
