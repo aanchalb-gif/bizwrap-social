@@ -12,7 +12,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-28-wearables-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T00:14:47+05:30"
+  "staged_at": "2026-12-28T00:14:47+05:30",
+  "media_id": "18087168389340747",
+  "permalink": "https://www.instagram.com/reel/Dhe-JQohIGv/",
+  "published_at": "2026-12-28T13:01:26+05:30",
+  "fb_status": "published",
+  "fb_id": "1170143142576439",
+  "fb_link": "https://www.facebook.com/1170143142576439",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7543217100279103488",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543217100279103488/"
 }
