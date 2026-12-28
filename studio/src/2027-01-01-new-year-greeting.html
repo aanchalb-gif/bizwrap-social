@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<script src="studio/ny2027.js"></script>
+<style>
+.full{position:absolute;left:0;width:1080px;overflow:hidden;z-index:0}
+.full canvas{position:absolute;left:0;width:1080px;height:1920px}
+.tx{position:absolute;left:0;right:0;text-align:center;z-index:2}
+.eb{font:700 24px 'Plus Jakarta Sans',sans-serif;letter-spacing:.32em;color:#E4C97A;text-transform:uppercase}
+.yr{font:800 270px/1 'Fraunces',serif;letter-spacing:-.02em;background:linear-gradient(180deg,#FFF6D6 0%,#E4C97A 45%,#C9A227 78%,#9a7a14 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 36px rgba(228,201,122,.55))}
+.hny{font:italic 600 92px/1 'Fraunces',serif;color:#FBF7EF;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.ln{font:600 30px/1.45 'Plus Jakarta Sans',sans-serif;color:#FBF7EF;padding:0 150px;text-shadow:0 2px 6px rgba(0,0,0,.85),0 0 24px rgba(0,0,0,.6)}
+.ln b{color:#E4C97A}
+</style></head><body><div id="root"></div>
+<script>
+/* 1 Jan 2027 (Fri) 09:00, GREEN. New Year greeting still from the reel's scene: open box, light, confetti, fireworks. No products, no prices. */
+const FWS=[{t:4.5,x:95,y:930,c:'#E4C97A'},{t:4.75,x:990,y:900,c:'#FBF7EF'},{t:4.6,x:300,y:560,c:'#F0B27A'}];
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="full" style="top:200px;height:1150px"><canvas class="ny" width="1080" height="1920" style="top:-520px"></canvas></div>
+  <div class="tx eb" style="top:236px">1 January 2027</div>
+  <div class="tx yr" style="top:292px">2027</div>
+  <div class="tx hny" style="top:590px">Happy New Year</div>
+  <div class="tx ln" style="top:708px">Thank you for gifting with us in 2026. Here's to a year full of <b>wins worth celebrating.</b></div>`}],
+story:{html:`<div class="full" style="top:420px;height:1500px"><canvas class="ny" width="1080" height="1920" style="top:-300px"></canvas></div>
+  <div class="tx eb" style="top:500px;font-size:28px">1 January 2027</div>
+  <div class="tx yr" style="top:550px;font-size:300px">2027</div>
+  <div class="tx hny" style="top:870px;font-size:100px">Happy New Year</div>
+  <div class="tx ln" style="top:1000px;font-size:34px">from all of us at <b>BizWrap India</b></div>`}
+};
+studio.mount();
+document.querySelectorAll('canvas.ny').forEach(c=>NY.draw(c.getContext('2d'),5.0,{lanterns:false,endConfetti:false,dim:0,fw:FWS}));
+</script></body></html>

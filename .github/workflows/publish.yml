@@ -30,6 +30,11 @@ on:
     - cron: "37 13 * * *"    # 19:07 IST
     - cron: "7 14 * * *"     # 19:37 IST
     - cron: "47 14 * * *"    # 20:17 IST backup
+    # New Year midnight reel (1 Jan 2027 00:00 IST): runs start on 31 Dec evening and wait for the minute
+    - cron: "37 15 31 12 *"  # 21:07 IST 31 Dec
+    - cron: "37 16 31 12 *"  # 22:07 IST 31 Dec
+    - cron: "7 17 31 12 *"   # 22:37 IST 31 Dec
+    - cron: "47 18 31 12 *"  # 00:17 IST 1 Jan backup
     # daily check that today's 3 posts are queued (e-mails the owner if not)
     - cron: "15 23 * * *"    # 04:45 IST
 permissions:
@@ -54,7 +59,9 @@ jobs:
               if i.endswith("-eve"): have["C"] = True
               elif i.endswith("-noon") or i.endswith("-reel"): have["B"] = True
               else: have["A"] = True
-          missing = [k for k, v in have.items() if not v]
+          try: skip = json.load(open("studio/content/skip-slots.json")).get(today, [])  # planned light days (holidays)
+          except (OSError, ValueError): skip = []
+          missing = [k for k, v in have.items() if not v and k not in skip]
           if missing:
               print(f"::error::{today}: slot(s) {', '.join(missing)} NOT queued. Build them now (07:00/09:00 = A, 13:00 = B, 20:00 = C).")
               sys.exit(1)

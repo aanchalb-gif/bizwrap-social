@@ -1,0 +1,6 @@
+{
+  "_note": "Dates where a slot is intentionally left empty (owner-approved light/holiday days). The 04:45 check skips these.",
+  "2027-01-01": [
+    "C"
+  ]
+}

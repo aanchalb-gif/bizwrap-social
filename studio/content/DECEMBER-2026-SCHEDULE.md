@@ -213,4 +213,9 @@ Rules:
 ### Thu 31 Dec 🎆 (ivory)
 - **A 07:00 carousel + story:** "Thank you, 2026". A thank-you to clients and teams covering what we do: GST invoicing, logo branding, one account manager, PAN-India delivery, 50–50,000 units. Soft CTA: "Plan your 2027 gifting with us". No invented numbers.
 - **B 13:00 gift idea:** Sennheiser IE 300 in-ear monitors: MRP ₹32,990. Coins can't be used here because they were already posted.
-- **C 20:00:** "Happy New Year 2027" greeting, in the full New Year look. No prices.
+- **C 20:00: ✅ ALREADY BUILT AND QUEUED BY HAND (28 Dec, owner-approved new creative style). DO NOT BUILD SLOT C ON 31 DEC.** "2026, wrapped" teaser: the closed BizWrap gift box over a night skyline, "Opens at 12:00 AM" (queue ids 2026-12-31-nye-eve + -story, src/2026-12-31-nye-teaser.html). It teases the midnight reel.
+
+### Fri 1 Jan 2027 🎆 (green) — ✅ ALREADY BUILT AND QUEUED BY HAND. BUILD NOTHING FOR 1 JAN.
+- **00:00 reel + 00:05 story:** "3-2-1, the gift box opens into 2027" (animated illustration: countdown, box bursts open, 2027 rises, fireworks, sky lanterns, end card). src/2027-01-01-new-year-reel.html + studio/ny2027.js.
+- **09:00 greeting + 09:05 story:** "Happy New Year 2027" still from the same scene. src/2027-01-01-new-year-greeting.html.
+- **No 20:00 slot** (holiday; listed in content/skip-slots.json so the 04:45 check doesn't alert).

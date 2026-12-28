@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<script src="studio/ny2027.js"></script>
+<style>
+.ill{position:relative;border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -24px rgba(10,63,46,.55)}
+.ill canvas{position:absolute;left:0;width:900px;height:1600px}
+.opens{position:absolute;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 28px 'Plus Jakarta Sans',sans-serif;padding:14px 30px;border-radius:999px;white-space:nowrap;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+</style></head><body><div id="root"></div>
+<script>
+/* 31 Dec 2026 (Thu) slot C 20:00, IVORY + newyear. Teaser for the midnight reel: the BizWrap box, still wrapped, over a night skyline. No products, no prices. */
+window.DEF={look:'b',festive:'newyear',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">31 December · New Year's Eve</div>
+  <div class="disp" style="font-size:96px;margin-top:14px">2026, <i>wrapped.</i></div>
+  <div class="ill" style="width:900px;height:600px;margin-top:30px"><canvas class="ny" width="1080" height="1920" style="top:-733px"></canvas><div class="opens" style="bottom:26px">🎁 Opens at 12:00 AM</div></div>
+  <div class="body" style="margin-top:30px;font-size:29px;max-width:880px">Thank you for every gift we got to wrap, brand and deliver this year. Something special opens at midnight.</div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New Year's Eve</div>
+  <div class="disp" style="font-size:100px;margin-top:16px">See you at<br><i>midnight.</i></div>
+  <div class="ill" style="width:900px;height:760px;margin-top:40px"><canvas class="ny" width="1080" height="1920" style="top:-575px"></canvas><div class="opens" style="bottom:30px">🎁 Opens at 12:00 AM</div></div>
+  <div class="ctaem" style="margin-top:40px;font-size:30px;padding:18px 42px">Our New Year surprise drops at midnight</div>
+ </div>`}
+};
+studio.mount();
+document.querySelectorAll('canvas.ny').forEach(c=>NY.draw(c.getContext('2d'),10,{lid:0,open:0,shake:false,rays:false,confetti:false,lanterns:false,endConfetti:false,dim:0,
+ fw:[{t:9.35,x:210,y:960,c:'#E4C97A'},{t:9.2,x:880,y:920,c:'#FBF7EF'},{t:9.5,x:560,y:790,c:'#F0B27A'},{t:9.6,x:120,y:760,c:'#FBF7EF'},{t:9.45,x:960,y:720,c:'#E4C97A'}]}));
+</script></body></html>

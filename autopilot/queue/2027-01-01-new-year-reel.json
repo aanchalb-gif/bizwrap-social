@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-new-year-reel",
+  "type": "reel",
+  "publish_at": "2027-01-01T00:00:00+05:30",
+  "media": [
+    "studio/content/2027-01-01/2027-01-01-new-year-reel-music.mp4"
+  ],
+  "cover": "studio/content/2027-01-01/2027-01-01-new-year-reel-cover.png",
+  "caption": "3… 2… 1… Happy New Year 2027! 🎆\n\nFrom all of us at BizWrap India: thank you for letting us be part of your gifting this year. Here's to a new year of new teams, new milestones and new reasons to gift.\n\nPlanning gifts for 2027? DM us \"GIFT\" or WhatsApp +91 91155 13330.\n\n#HappyNewYear2027 #NewYear2027 #CorporateGifting #CorporateGiftsIndia #BizWrapIndia #Mumbai #Bengaluru #Delhi #Kolkata",
+  "alt_text": "Animated reel: a countdown 3-2-1 over a night city skyline, a green BizWrap gift box bursts open with light and confetti, a gold 2027 rises out of it, fireworks and sky lanterns fill the sky, ending with 'Here's to a year of great gifting'.",
+  "cover_path": "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-new-year-reel-cover.jpg",
+  "media_urls": [
+    "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-new-year-reel-1.mp4"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-28T13:16:23+05:30"
+}

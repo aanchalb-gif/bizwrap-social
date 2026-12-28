@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<script src="studio/ny2027.js"></script>
+<style>
+.bar{display:none}
+#cv,#cvs{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.tx{position:absolute;left:0;right:0;text-align:center;opacity:0;transform-origin:50% 50%}
+.eb{top:250px;font:700 28px 'Plus Jakarta Sans',sans-serif;letter-spacing:.34em;color:#E4C97A;text-transform:uppercase}
+.cd{top:330px;font:700 360px/1 'Fraunces',serif;color:#FBF7EF;text-shadow:0 0 70px rgba(228,201,122,.55)}
+.yr{top:400px;font:800 300px/1 'Fraunces',serif;letter-spacing:-.02em;background:linear-gradient(180deg,#FFF6D6 0%,#E4C97A 45%,#C9A227 78%,#9a7a14 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 36px rgba(228,201,122,.55))}
+.hny{top:740px;font:italic 600 104px/1 'Fraunces',serif;color:#FBF7EF;text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.from{top:880px;font:600 38px 'Plus Jakarta Sans',sans-serif;color:rgba(251,247,239,.9)}
+.from b{color:#E4C97A}
+.ln{font:700 112px/1.02 'Fraunces',serif;color:#FBF7EF;text-shadow:0 4px 30px rgba(0,0,0,.45)}
+.ln i{color:#E4C97A}
+.mk{position:absolute;left:0;right:0;top:110px;display:flex;justify-content:center;align-items:center;gap:14px;font:700 40px 'Fraunces',serif;color:#FBF7EF;opacity:0}
+.mk span{color:#E4C97A}
+.endc{position:absolute;left:0;right:0;top:0;height:1520px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px;opacity:0}
+.endc .w{font:700 76px 'Fraunces',serif;color:#FBF7EF;margin-top:20px}.endc .w span{color:#E4C97A}
+.endc .tg{font:600 24px 'Plus Jakarta Sans',sans-serif;letter-spacing:.3em;color:#E4C97A;text-transform:uppercase;margin-top:10px}
+.endc .h{font:700 88px/1.06 'Fraunces',serif;color:#FBF7EF;margin-top:80px}.endc .h i{color:#E4C97A}
+.endc .cta{margin-top:60px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 40px 'Plus Jakarta Sans',sans-serif;padding:26px 56px;border-radius:8px}
+.endc .ct{margin-top:34px;font:600 34px 'Plus Jakarta Sans',sans-serif;color:rgba(251,247,239,.92);line-height:1.5}.endc .ct b{color:#E4C97A}
+.wpill{position:absolute;z-index:6;left:50%;transform:translateX(-50%);top:1035px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 36px 'Plus Jakarta Sans',sans-serif;padding:22px 48px;border-radius:999px;white-space:nowrap;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+</style></head><body><div id="root"></div>
+<script>
+/* 1 Jan 2027 00:00 reel: "3-2-1, the gift box opens into 2027" (owner 28 Dec: make festivals creative). Music only. */
+const L=studio.logoSvg;
+window.DEF={look:'b',tone:'green',
+reel:{scenes:[{d:17,hdr:false,foot:false,html:`<canvas id="cv" width="1080" height="1920"></canvas>
+ <div class="mk">${L(56)}BizWrap<span> India</span></div>
+ <div class="tx eb" id="eb">Countdown to 2027</div>
+ <div class="tx cd" id="n3">3</div><div class="tx cd" id="n2">2</div><div class="tx cd" id="n1">1</div>
+ <div class="tx yr" id="yr">2027</div>
+ <div class="tx hny" id="hny">Happy New Year</div>
+ <div class="tx from" id="from">from all of us at <b>BizWrap India</b></div>
+ <div class="tx ln" id="l1" style="top:330px">New year.</div>
+ <div class="tx ln" id="l2" style="top:460px">New teams.</div>
+ <div class="tx ln" id="l3" style="top:590px">New reasons<br><i>to gift.</i></div>
+ <div class="endc" id="endc"><div>${L(150)}</div><div class="w">BizWrap<span> India</span></div><div class="tg">Corporate gifting · Pan-India</div>
+  <div class="h">Here's to a year of<br><i>great gifting.</i></div><div class="cta">Plan your 2027 gifting</div>
+  <div class="ct">WhatsApp <b>+91 91155 13330</b><br>bizwrapindia.com</div></div>`}]},
+story:{html:`<canvas id="cvs" width="1080" height="1920"></canvas>
+ <div class="tx yr" style="opacity:1;top:470px">2027</div>
+ <div class="tx hny" style="opacity:1;top:800px">Happy New Year</div>
+ <div class="tx from" style="opacity:1;top:940px">from all of us at <b>BizWrap India</b></div>
+ <div class="wpill">▶ Watch our New Year reel</div>`}
+};
+const E=p=>1-Math.pow(1-p,3),C=x=>Math.max(0,Math.min(1,x)),BK=p=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2)};
+function seg(t,id,a,b,kind='up',inD=.45,outD=.4){const el=document.getElementById(id)||document.querySelector(id);if(!el)return;
+ const pi=C((t-a)/inD),po=b==null?0:C((t-(b-outD))/outD);el.style.opacity=(E(pi)*(1-po)).toFixed(3);
+ if(kind==='up')el.style.transform=`translateY(${((1-E(pi))*60-po*40).toFixed(1)}px)`;
+ else if(kind==='pop')el.style.transform=`scale(${((pi<1?.45+.55*BK(pi):1)*(1+po*.3)).toFixed(3)})`;
+ else el.style.transform='none'}
+window.onSeek=function(t){const cv=document.getElementById('cv');if(!cv)return;NY.draw(cv.getContext('2d'),t);
+ seg(t,'.mk',.2,13.3,'fade');seg(t,'eb',.3,3.6);
+ seg(t,'n3',.8,1.78,'pop',.3,.22);seg(t,'n2',1.8,2.78,'pop',.3,.22);seg(t,'n1',2.8,3.62,'pop',.3,.22);
+ const yr=document.getElementById('yr'),p=C((t-3.85)/1.2),po=C((t-9.0)/.5);
+ yr.style.opacity=(C((t-3.85)/.25)*(1-po)).toFixed(3);
+ yr.style.transform=`translateY(${((1-BK(Math.min(p,1)))*720-po*60).toFixed(1)}px) scale(${(.3+.7*E(p)).toFixed(3)})`;
+ seg(t,'hny',5.4,9.5);seg(t,'from',5.9,9.5);
+ seg(t,'l1',9.9,13.3);seg(t,'l2',10.5,13.3);seg(t,'l3',11.1,13.3);
+ seg(t,'endc',13.4,null,'up',.6)};
+studio.mount();
+if(studio.k==='story'){const c=document.getElementById('cvs');NY.draw(c.getContext('2d'),6.0,{lanterns:false,endConfetti:false,dim:0,
+ fw:[{t:5.6,x:200,y:330,c:'#E4C97A'},{t:5.3,x:880,y:300,c:'#FBF7EF'},{t:5.7,x:160,y:1080,c:'#F0B27A'},{t:5.4,x:930,y:1060,c:'#E4C97A'}]})}
+</script></body></html>
