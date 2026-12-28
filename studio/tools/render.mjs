@@ -20,11 +20,12 @@ fs.mkdirSync(outDir,{recursive:true});
 const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'bwrender-'));
 const profiles=[...Array(J)].map((_,i)=>{const p=path.join(tmp,'prof'+i);fs.mkdirSync(p);return p});
 
-function run(cmd,args){return new Promise((res,rej)=>{let out='';const p=spawn(cmd,args,{stdio:['ignore','pipe','pipe']});p.stdout.on('data',d=>out+=d);p.stderr.on('data',()=>{});p.on('close',c=>c===0?res(out):rej(new Error(cmd+' exit '+c)))})}
+/* ms: optional time limit; a hung headless Chrome (seen 28 Dec 2026: one frame stuck 12 min) is killed and the shot retried */
+function run(cmd,args,ms=0){return new Promise((res,rej)=>{let out='';const p=spawn(cmd,args,{stdio:['ignore','pipe','pipe']});const tm=ms?setTimeout(()=>{try{p.kill('SIGKILL')}catch(e){}},ms):null;p.stdout.on('data',d=>out+=d);p.stderr.on('data',()=>{});p.on('close',c=>{if(tm)clearTimeout(tm);c===0?res(out):rej(new Error(cmd+' exit '+c))})})}
 const chromeArgs=(prof,w,h,dsf)=>['--headless=new','--disable-gpu','--hide-scrollbars','--no-first-run','--no-default-browser-check','--allow-file-access-from-files','--force-color-profile=srgb',`--user-data-dir=${prof}`,`--force-device-scale-factor=${dsf}`,'--virtual-time-budget=2500',`--window-size=${w},${h}`];
 async function shot(prof,query,out,w,h,dsf){
   for(let tries=0;tries<3;tries++){
-    try{await run(CHROME,[...chromeArgs(prof,w,h,dsf),`--screenshot=${out}`,'file://'+src+query]);if(fs.existsSync(out)&&fs.statSync(out).size>1000)return}catch(e){}
+    try{await run(CHROME,[...chromeArgs(prof,w,h,dsf),`--screenshot=${out}`,'file://'+src+query],60000);if(fs.existsSync(out)&&fs.statSync(out).size>1000)return}catch(e){}
   }
   throw new Error('render failed: '+query);
 }

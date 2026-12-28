@@ -10,6 +10,7 @@
 - **Products:** pick unused items from `data/top-500.json` that have a cached photo in `assets/cache/INDEX.json`. Never repeat a product, and check every photo.
 
 ## Reel formats (B slot on Mon/Wed/Fri; rotate them, never the same format two reels in a row)
+These are READY TEMPLATES in `studio/src/studio/reels.js` (types `unbox`, `hamper`, `logo`, `spec`, `vs`, `desk`). Fill the data only; see "REEL TEMPLATES" in studio/DAILY-TASK.md.
 | Code | Format | What moves |
 |---|---|---|
 | R1 | **Unbox reveal** | A BizWrap box opens, the product rises out of it, and 3 spec chips fly in. |

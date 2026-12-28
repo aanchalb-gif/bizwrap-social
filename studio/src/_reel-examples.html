@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="studio/studio.css"><script src="studio/studio.js"></script><script src="studio/reels.js"></script></head><body><div id="root"></div><script>
+const P="../assets/cache/";const q=new URLSearchParams(location.search);const ty=q.get('type')||'unbox',tone=q.get('tone')||'ivory';
+const D={
+unbox:{hook:'Unbox the<br><i>upgrade.</i>',product:{img:P+'NE-10950.jpg',brand:'Samsung',name:'Galaxy Tab S11 Ultra'},specs:['14.6" AMOLED display','12 GB RAM · 512 GB','S Pen in the box'],dm:'TAB',end:'Gifts that make<br><i>work feel lighter.</i>'},
+hamper:{hook:'Building a<br><i>tea-time hamper.</i>',items:[{img:P+'NE-14340.jpg',name:'Borosil Prime Tea Set',short:'Glass tea set'},{img:P+'NE-14447.jpg',name:'Havells Air Fryer',short:'4.5 L air fryer'},{img:P+'NE-01623.jpg',name:'Loop Power Bank',short:'20,000 mAh power bank'},{img:P+'NE-00082.jpg',name:'Titan Celestor',short:'Titan smartwatch'}],dm:'HAMPER'},
+logo:{hook:'Make it<br><i>yours.</i>',product:{img:P+'NE-01623.jpg',brand:'DailyObjects',name:'Loop MagSafe Power Bank'},logoPos:{x:50,y:62},dm:'LOGO'},
+spec:{hook:'Numbers that<br><i>speak.</i>',product:{img:P+'NE-00040.jpg',brand:'Bose',name:'QuietComfort Ultra'},stats:[{v:24,unit:'hrs',label:'battery life'},{v:3,unit:'modes',label:'noise cancelling'},{v:10,unit:'min',label:'charge = 2.5 hrs'}],dm:'AUDIO'},
+vs:{a:{img:P+'NE-12173.jpg',brand:'Marshall',name:'Kilburn III',points:['Iconic retro design','Up to 50+ hrs play']},b:{img:P+'NE-00047.jpg',brand:'Bose',name:'SoundLink Max',points:['Rugged, IP67','Room-filling sound']},dm:'SPEAKER'},
+desk:{items:[{img:P+'NE-10742.jpg',name:'Galaxy Book5 Pro',short:'Galaxy Book5 Pro'},{img:P+'NE-11110.jpg',name:'3-in-1 Charger',short:'3-in-1 charger'},{img:P+'NE-00748.jpg',name:'Fastrack Sleek',short:'Fastrack watch'},{img:P+'BW-sennheiser-momentum-4-wireless-over-ear-headphones-designed-.jpg',name:'Momentum 4',short:'Momentum 4'},{img:P+'BW-sm-power-bank-magdee.jpg',name:'MagSafe power bank',short:'Power bank'}],dm:'DESK'}};
+REELS.build(ty,{...D[ty],tone});
+</script></body></html>

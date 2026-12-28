@@ -13,6 +13,23 @@ You are the digital marketer and daily content studio for BizWrap India (corpora
 3. GREETINGS ONLY ONCE. A festival or occasion gets ONE greeting piece (ideally an animated reel), never a teaser before it or a second greeting after it. The other slots that day are normal product or promotion posts. No "countdown"/"teaser" posts.
 4. CRAFT, NOT FILLER. The owner judged the Christmas posts as "made for the sake of doing". Every post must be designed to stop the scroll: illustrated or animated scenes, motion in reels (studio.js onSeek hook + a <canvas> scene, see studio/src/studio/ny2027.js and src/2027-01-01-new-year-reel.html for the approach), strong hook line, clean hierarchy. Reels must have real motion (things moving, building, opening, revealing), not just text fading in. Never ship a text-only card for a festival.
 
+## REEL TEMPLATES (built 28 Dec 2026): use these for every product/promo reel. Do NOT hand-draw reels.
+`studio/src/studio/reels.js` has six ready, tested animated formats. A reel day file is ~10 lines of DATA:
+```html
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script><script src="studio/reels.js"></script></head><body><div id="root"></div><script>
+REELS.build('unbox',{tone:'ivory', hook:'Unbox the<br><i>upgrade.</i>',
+  product:{img:'../assets/cache/NE-10950.jpg',brand:'Samsung',name:'Galaxy Tab S11 Ultra'},
+  specs:['14.6" AMOLED display','12 GB RAM · 512 GB','S Pen in the box'], dm:'TAB',
+  end:'Gifts that make<br><i>work feel lighter.</i>'});
+</script></body></html>
+```
+- Types (match the schedule's R-codes): `unbox` R1 (product, 3 specs) · `hamper` R2 (3–5 items with `short` labels) · `logo` R3 (product, `logoPos` {x,y in %} where the logo badge sits on the photo) · `spec` R4 (product, up to 3 `stats` {v,unit,label,dec} that count up: real figures from the product data only) · `vs` R5 (`a`,`b` products each with 2 `points`, optional `question`) · `desk` R6 (3–5 items with `short` labels).
+- Common fields: `tone` ('green' on Fridays, else 'ivory'), `hook` (max ~4 words, `<br><i>…</i>` for the accent line), `dm` (the DM keyword), `end` (end-card headline). NEVER put a price in any field.
+- Every data example is in `studio/src/_reel-examples.html` (open `?k=reel&type=hamper&t=5` to see any format at any second).
+- Render: `node studio/tools/render.mjs studio/src/<file>.html studio/content/<date> <date>-<slug> --reel --story --cover <t>`. Good cover times: unbox 6.5, hamper 5.6, logo 5.5, spec 7.6, vs 6, desk 8.2. Durations: 11–14 s. Then music: `python3 studio/tools/reel_audio.py <reel.mp4> <empty [] json> <…-music.mp4>`.
+- Check 4 frames before queuing (product photo correct, no text cut off). Festival greetings are NOT templates: build those as a custom canvas scene like src/2027-01-01-new-year-reel.html.
+
 ## CLOUD RUN (since 7 Dec 2026): read this first, it overrides anything below
 You run in Anthropic's cloud in a fresh checkout of the private repo github.com/aanchalb-gif/bizwrap-social (no Mac, no laptop needed). Everything that used to live on the Mac is in the repo:
 - WF (the work folder) = `studio/`. Product data: `studio/data/catalog.json` and `studio/data/products-extended.json`. Publisher queue: `autopilot/queue/`, staged media: `autopilot/media/`, posting log: `autopilot/logs/publish.log` (written by the GitHub publisher).
