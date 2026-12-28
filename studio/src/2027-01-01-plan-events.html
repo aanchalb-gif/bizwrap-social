@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.q{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:940px;margin-top:40px;text-align:left}
+.q .tile{padding:30px 32px;min-height:300px}
+.q .tile small{display:block;font:700 20px 'Plus Jakarta Sans',sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.q .tile ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.q .tile li{font-size:26px;line-height:1.3;color:var(--t2);padding-left:26px;position:relative}
+.q .tile li:before{content:"";position:absolute;left:0;top:12px;width:10px;height:10px;border-radius:2px;background:#E4C97A;transform:rotate(45deg)}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:20px;width:940px;margin-top:40px;text-align:left}
+.ev .tile{display:flex;gap:22px;align-items:center;padding:26px 28px}
+.ev .n{flex:none;width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 26px 'Plus Jakarta Sans',sans-serif}
+.ev h4{margin:0!important;font-size:31px!important}
+.ev p{font-size:22px!important;margin-top:4px}
+.why{width:900px;margin-top:44px;text-align:left}
+.badge{display:inline-block;margin-top:26px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E;font:800 30px 'Plus Jakarta Sans',sans-serif;padding:16px 34px;border-radius:999px}
+</style></head><body><div id="root"></div>
+<script>
+/* 1 Jan 2027 (Fri) 09:00, GREEN. PROMOTION (owner 28 Dec: "Plan your upcoming events with us, special rates on bulk pricing"; no prices, no greeting). */
+const ART=(w=960,h=560)=>`<svg width="${w}" height="${h}" viewBox="0 0 960 560" xmlns="http://www.w3.org/2000/svg" style="display:block;overflow:visible">
+<defs>
+ <linearGradient id="em" x1="0" x2="1"><stop offset="0" stop-color="#0A3F2E"/><stop offset=".45" stop-color="#1A8A66"/><stop offset="1" stop-color="#0B4A36"/></linearGradient>
+ <linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#9a7a14"/><stop offset=".5" stop-color="#F0D78A"/><stop offset="1" stop-color="#B08A1C"/></linearGradient>
+ <linearGradient id="gdv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a7a14"/><stop offset=".5" stop-color="#F0D78A"/><stop offset="1" stop-color="#B08A1C"/></linearGradient>
+ <linearGradient id="iv" x1="0" x2="1"><stop offset="0" stop-color="#E9DFCB"/><stop offset=".5" stop-color="#FBF7EF"/><stop offset="1" stop-color="#E9DFCB"/></linearGradient>
+ <linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#9c5236"/><stop offset=".5" stop-color="#D98463"/><stop offset="1" stop-color="#A8593B"/></linearGradient>
+ <radialGradient id="glow" cx=".5" cy=".55" r=".55"><stop offset="0" stop-color="#E4C97A" stop-opacity=".35"/><stop offset="1" stop-color="#E4C97A" stop-opacity="0"/></radialGradient>
+ <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<ellipse cx="480" cy="300" rx="470" ry="270" fill="url(#glow)"/>
+<ellipse cx="500" cy="528" rx="400" ry="22" fill="#000" opacity=".28"/>
+<!-- calendar -->
+<g transform="translate(70 50) rotate(-5 190 230)" filter="url(#sh)">
+ <rect width="380" height="460" rx="24" fill="#FBF7EF"/>
+ <path d="M0 24a24 24 0 0 1 24-24h332a24 24 0 0 1 24 24v96H0z" fill="#0E5C43"/>
+ <text x="190" y="92" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="70" fill="#E4C97A">2027</text>
+ <circle cx="100" cy="6" r="13" fill="#1C2B26"/><circle cx="280" cy="6" r="13" fill="#1C2B26"/>
+ <rect x="94" y="-22" width="12" height="34" rx="6" fill="url(#gdv)"/><rect x="274" y="-22" width="12" height="34" rx="6" fill="url(#gdv)"/>
+ <text x="40" y="158" font-family="Plus Jakarta Sans" font-weight="800" font-size="20" letter-spacing="4" fill="#9a7a14">GIFTING PLAN</text>
+ ${[...Array(20)].map((_,i)=>{const c=i%5,r=Math.floor(i/5),x=34+c*64,y=180+r*66,on=[2,6,9,13,17].includes(i);
+   return `<rect x="${x}" y="${y}" width="54" height="54" rx="10" fill="${on?'#0E5C43':'#F1E8D6'}"/>${on?`<circle cx="${x+22}" cy="${y+15}" r="5" fill="none" stroke="#F0D78A" stroke-width="3"/><circle cx="${x+32}" cy="${y+15}" r="5" fill="none" stroke="#F0D78A" stroke-width="3"/><rect x="${x+13}" y="${y+20}" width="28" height="24" rx="3" fill="#E4C97A"/><rect x="${x+25}" y="${y+20}" width="4" height="24" fill="#0E5C43"/><rect x="${x+13}" y="${y+29}" width="28" height="4" fill="#0E5C43"/>`:''}`}).join('')}
+ <circle cx="${34+4*64+27}" cy="${180+3*66+27}" r="36" fill="none" stroke="#C06B4A" stroke-width="5" stroke-dasharray="190 30"/>
+</g>
+<!-- gift stack -->
+<g filter="url(#sh)">
+ <rect x="480" y="300" width="300" height="225" rx="14" fill="url(#em)"/>
+ <rect x="606" y="300" width="48" height="225" fill="url(#gd)"/><rect x="480" y="392" width="300" height="42" fill="url(#gdv)"/>
+ <rect x="470" y="272" width="320" height="44" rx="10" fill="#0B4A36"/><rect x="606" y="272" width="48" height="44" fill="url(#gd)"/>
+ <rect x="535" y="150" width="200" height="122" rx="12" fill="url(#iv)"/><rect x="617" y="150" width="36" height="122" fill="#0E5C43"/>
+ <rect x="527" y="128" width="216" height="36" rx="9" fill="#F4ECDD"/><rect x="617" y="128" width="36" height="36" fill="#0E5C43"/>
+ <path d="M635 128c-20-46-78-50-66-14 6 16 40 16 66 14zM635 128c20-46 78-50 66-14-6 16-40 16-66 14z" fill="#0E5C43"/><circle cx="635" cy="124" r="12" fill="#0A3F2E"/>
+ <rect x="790" y="400" width="140" height="125" rx="10" fill="url(#tr)"/><rect x="845" y="400" width="30" height="125" fill="url(#gd)"/>
+ <rect x="782" y="380" width="156" height="30" rx="8" fill="#B4603F"/><rect x="845" y="380" width="30" height="30" fill="url(#gd)"/>
+ <path d="M860 380c-14-32-54-34-46-10 4 11 28 11 46 10zM860 380c14-32 54-34 46-10-4 11-28 11-46 10z" fill="url(#gd)"/>
+</g>
+<!-- badge -->
+<g transform="translate(830 120) rotate(10)">
+ <circle r="92" fill="url(#gd)"/><circle r="80" fill="none" stroke="#0A3F2E" stroke-width="2" stroke-dasharray="4 6" opacity=".6"/>
+ <text y="-16" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="22" fill="#0A3F2E">SPECIAL</text>
+ <text y="12" text-anchor="middle" font-family="Fraunces" font-weight="700" font-size="34" fill="#0A3F2E">bulk</text>
+ <text y="40" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="22" fill="#0A3F2E">RATES</text>
+</g>
+${[[40,520,'#E4C97A'],[930,300,'#FBF7EF'],[460,60,'#E4C97A'],[750,40,'#FBF7EF'],[20,250,'#C06B4A']].map(([x,y,c])=>`<path transform="translate(${x} ${y})" d="M0-14L4-4 14 0 4 4 0 14-4 4-14 0-4-4z" fill="${c}"/>`).join('')}
+</svg>`;
+const Q=[['Jan – Mar',['New-joiner welcome kits','Republic Day gifting','Women\'s Day','Year-end awards & rewards']],
+ ['Apr – Jun',['New financial-year kick-offs','Work anniversaries','Team offsites & summer events']],
+ ['Jul – Sep',['Independence Day','Dealer & partner meets','Festive-season planning']],
+ ['Oct – Dec',['Diwali gifting','Client thank-yous','Christmas & New Year']]];
+const EV=[['Conferences & offsites','Delegate kits, branded essentials'],['Client meets','Premium gifts that get remembered'],['Onboarding','Welcome kits for every new joiner'],
+ ['Rewards & recognition','Awards, milestones, top performers'],['Dealer & partner meets','Gifts that build loyalty'],['Festivals','Diwali, Holi, New Year and more']];
+window.DEF={look:'b',tone:'green',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">New year · new plans</div>
+  <div class="disp" style="font-size:94px;margin-top:12px">Plan your 2027<br><i>events with us.</i></div>
+  <div style="margin-top:26px">${ART(900,525)}</div>
+  <div class="body" style="margin-top:18px;font-size:29px;max-width:880px">Onboarding, offsites, client meets, festivals: one gifting partner for the whole year, with <b style="color:var(--acc)">special rates on bulk orders.</b></div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Save this</div>
+  <div class="disp" style="font-size:84px;margin-top:12px">Your 2027<br><i>gifting calendar.</i></div>
+  <div class="q">${Q.map(([h,l])=>`<div class="tile"><small>${h}</small><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')}</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Events we gift for</div>
+  <div class="disp" style="font-size:84px;margin-top:12px">Every event,<br><i>gifted right.</i></div>
+  <div class="ev">${EV.map(([h,p],i)=>`<div class="tile"><div class="n">0${i+1}</div><div><h4>${h}</h4><p>${p}</p></div></div>`).join('')}</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Why plan with BizWrap</div>
+  <div class="disp" style="font-size:84px;margin-top:12px">One partner.<br><i>Every gift.</i></div>
+  <ul class="list big why">${[['Special rates','on bulk orders, planned ahead'],['Your logo','on every piece'],['One account manager','from brief to delivery'],['GST invoice','for every order'],['PAN-India delivery','to every office and city'],['50 to 50,000 units','one order or a whole year']].map(([b,s],i)=>`<li><span class="dot">${i+1}</span><span><b>${b}</b> ${s}</span></li>`).join('')}</ul>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Book early, gift better</div>
+  <div class="disp" style="font-size:96px;margin-top:16px">Your 2027 events,<br><i>sorted.</i></div>
+  <div style="margin-top:24px;transform:scale(.8);transform-origin:50% 0;height:440px">${ART(900,525)}</div>
+  <div class="ctaem" style="margin-top:6px;font-size:34px;padding:24px 50px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E">DM "PLAN" to get special bulk rates</div>
+  <div class="body" style="margin-top:24px;font-size:30px">or WhatsApp <b style="color:var(--acc)">+91 91155 13330</b></div>
+ </div>`}],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Plan 2027</div>
+  <div class="disp" style="font-size:96px;margin-top:16px">Plan your 2027<br><i>events with us.</i></div>
+  <div style="margin-top:40px">${ART(900,525)}</div>
+  <div class="body" style="font-size:34px;margin-top:30px;max-width:860px">Special rates on bulk orders, your logo on every piece, PAN-India delivery.</div>
+  <div class="ctaem" style="margin-top:40px;font-size:32px;padding:20px 46px;background:linear-gradient(135deg,#f0d78a,#C9A227 60%,#b08a1c);color:#0A3F2E">DM "PLAN" to start</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

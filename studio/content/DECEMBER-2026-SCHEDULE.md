@@ -1,5 +1,7 @@
 # BizWrap India: December 2026 posting schedule (3 posts a day)
 
+> **OWNER, 28 Dec 2026: from 29 Dec onward show NO PRICES.** Ignore every "MRP ₹x" figure below: name the product, its value and key configuration instead, plus "DM us for special bulk rates". At least one promotion post a day; one greeting per festival only; no teasers or countdowns. See "OWNER RULES FROM 28 DEC 2026" in studio/DAILY-TASK.md.
+
 Times are IST. Every post goes to Instagram, the Facebook Page and LinkedIn. Each Slot A post also gets an Instagram story 5 minutes later.
 - **A:** 07:00 Mon–Fri, 09:00 Sat/Sun (main carousel)
 - **B:** 13:00. A reel with voice-over on Mon/Wed/Fri. On other days, a single "Gift idea of the day".
@@ -208,14 +210,14 @@ Rules:
   - Sennheiser HD 450BT: MRP ₹14,990
   - Portronics Dash 8 party speaker: MRP ₹11,999
   - Mivi Fort H30: MRP ₹5,999
-- **C 20:00:** "2 days to 2027", a countdown card with no products.
+- **C 20:00 (REVISED 28 Dec, owner: no countdowns/teasers):** a product post from an unused category instead. No prices.
 
-### Thu 31 Dec 🎆 (ivory)
-- **A 07:00 carousel + story:** "Thank you, 2026". A thank-you to clients and teams covering what we do: GST invoicing, logo branding, one account manager, PAN-India delivery, 50–50,000 units. Soft CTA: "Plan your 2027 gifting with us". No invented numbers.
-- **B 13:00 gift idea:** Sennheiser IE 300 in-ear monitors: MRP ₹32,990. Coins can't be used here because they were already posted.
-- **C 20:00: ✅ ALREADY BUILT AND QUEUED BY HAND (28 Dec, owner-approved new creative style). DO NOT BUILD SLOT C ON 31 DEC.** "2026, wrapped" teaser: the closed BizWrap gift box over a night skyline, "Opens at 12:00 AM" (queue ids 2026-12-31-nye-eve + -story, src/2026-12-31-nye-teaser.html). It teases the midnight reel.
+### Thu 31 Dec 🎆 (ivory) — REVISED 28 Dec by the owner: NO greeting, NO teaser, NO prices on 31 Dec
+- **A 07:00 carousel + story:** a product carousel from a category not used in the last 7 days (e.g. premium travel or work bags, or personal care). Product name, what makes it a good gift, key configuration. No prices. "DM us for special bulk rates".
+- **B 13:00 gift idea:** Sennheiser IE 300 in-ear monitors: show name, what it is (audiophile in-ear monitors), and key specs. NO PRICE.
+- **C 20:00 promotion:** "Welcome kits for your January new joiners": what goes in a kit, logo branding, delivery to every office, special rates on bulk orders, DM "KIT". Products shown by name only, no prices. NOT a greeting, NOT a New Year teaser.
 
-### Fri 1 Jan 2027 🎆 (green) — ✅ ALREADY BUILT AND QUEUED BY HAND. BUILD NOTHING FOR 1 JAN.
-- **00:00 reel + 00:05 story:** "3-2-1, the gift box opens into 2027" (animated illustration: countdown, box bursts open, 2027 rises, fireworks, sky lanterns, end card). src/2027-01-01-new-year-reel.html + studio/ny2027.js.
-- **09:00 greeting + 09:05 story:** "Happy New Year 2027" still from the same scene. src/2027-01-01-new-year-greeting.html.
-- **No 20:00 slot** (holiday; listed in content/skip-slots.json so the 04:45 check doesn't alert).
+### Fri 1 Jan 2027 🎆 (green) — slots A and B ALREADY QUEUED BY HAND (28 Dec). BUILD ONLY SLOT C.
+- **00:00 reel + 00:05 story (counts as slot B): the ONE New Year greeting.** "3-2-1, the gift box opens into 2027" animated reel. Owner approved this reel. No other greeting today.
+- **09:00 carousel + story (slot A): PROMOTION** "Plan your 2027 events with us", special rates on bulk orders, 2027 gifting calendar, DM "PLAN". src/2027-01-01-plan-events.html.
+- **C 20:00: build a normal product post** (no prices; name, value, configuration; "DM us for special bulk rates"). Not a greeting.
