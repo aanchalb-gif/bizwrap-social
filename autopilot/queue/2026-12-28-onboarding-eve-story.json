@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-28-onboarding-eve-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T00:14:46+05:30"
+  "staged_at": "2026-12-28T00:14:46+05:30",
+  "media_id": "18672297655056439",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4062170703884776040",
+  "published_at": "2026-12-28T20:05:14+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
