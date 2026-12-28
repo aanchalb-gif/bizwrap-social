@@ -22,7 +22,16 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-28-worktech-feed-6.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-28-worktech-feed-7.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T00:14:47+05:30"
+  "staged_at": "2026-12-28T00:14:47+05:30",
+  "media_id": "17921428590492872",
+  "permalink": "https://www.instagram.com/p/DheVA7WnrIN/",
+  "published_at": "2026-12-28T07:02:12+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122119404333550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122119404333550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7543126708636336129",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543126708636336129/"
 }
