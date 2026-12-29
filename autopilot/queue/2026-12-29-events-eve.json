@@ -14,7 +14,16 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-29-events-eve-2.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-29-events-eve-3.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-29T00:08:35+05:30"
+  "staged_at": "2026-12-29T00:08:35+05:30",
+  "media_id": "18141152965659538",
+  "permalink": "https://www.instagram.com/p/DhiS7sfD_-C/",
+  "published_at": "2026-12-29T20:00:38+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122119807719550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122119807719550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7543684950324101120",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543684950324101120/"
 }
