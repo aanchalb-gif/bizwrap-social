@@ -39,3 +39,4 @@
 2026-12-25 | Fri | festival | greeting 09:30 + music-only reel 13:00 | queued
 2026-12-26 | Sat | A premium audio carousel 09:00, B VIP trolley 13:00, C poll 20:00 (+stories) | queued
 - 2026-12-27 Sun: A 09:00 bedding carousel, B 13:00 tea set, C 20:00 welcome kit (+stories). queued.
+- 2026-12-30 Wed: A newhome carousel 07:00, B audio reel (hamper) 13:00, C wellness carousel 20:00, each + story. Files studio/content/2026-12-30. Queued.

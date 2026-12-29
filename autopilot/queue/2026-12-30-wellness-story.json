@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-30-wellness-story",
+  "type": "story",
+  "publish_at": "2026-12-30T20:05:00+05:30",
+  "media": [
+    "studio/content/2026-12-30/2026-12-30-wellness-eve-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-30-wellness-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-30T00:11:03+05:30"
+}

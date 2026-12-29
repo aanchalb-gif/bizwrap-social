@@ -1,0 +1,59 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.mrp2{font-family:'Fraunces',serif;font-weight:700;font-size:72px;color:var(--t1);letter-spacing:-.02em;margin-top:34px}
+.mrp2 small{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:26px;letter-spacing:.12em;color:var(--acc);margin-right:14px}
+.bulk{font-size:28px;font-weight:600;color:var(--accb);margin-top:12px}
+</style>
+</head><body><div id="root"></div>
+<script>
+/* 30 Dec 2026 (Wed) slot A 07:00, IVORY + newyear. Appliances for the new home: NE-00028, NE-02700, NE-14497, NE-14431 (PDIC used, Air Oven Avanza not cached). No prices. */
+const P='../assets/products/gifts-2026-12-30/';
+const arrow=`<svg width="34" height="20" viewBox="0 0 34 20"><path d="M0 10h30M22 2l8 8-8 8" stroke="currentColor" stroke-width="3" fill="none"/></svg>`;
+const I=[['Water heater','Bajaj','Armour Contempo 25 L','NE-00028.jpg',420,'25 litre storage water heater','A gift that warms every morning'],['Air oven','Prestige','Air Oven 12 L','NE-02700.jpg',480,'12 litre air fryer oven','Crisp snacks and bakes with less oil'],['Juicer mixer grinder','Havells','Hexo Punch 900 W','NE-14497.jpg',640,'900 W · 2 jars (1.75 L + 1 L steel)','SS304 juicing mesh · easy-remove pulp container'],['Rice cooker','Havells','Craft 1.8 L Rice Cooker','NE-14431.jpg',560,'700 W · 1.8 L · non-stick inner pot','Keep-warm mode for up to 6 hours']];
+const prod=([band,brand,name,img,w,l1,l2])=>({html:`<div class="bmid center">
+  <div class="eyebrow">${band} · ${brand}</div>
+  <div class="disp" style="font-size:72px;margin-top:16px;margin-bottom:26px">${name}</div>
+  <div class="fplate" style="width:660px;height:600px;padding:20px"><img src="${P}${img}" style="max-width:600px;max-height:560px"></div>
+  <div class="body" style="margin-top:30px;font-size:32px"><b style="color:var(--t1)">${l1}</b><br>${l2}</div>
+  <div class="bulk">DM us for special bulk rates</div>
+ </div>`});
+window.DEF={look:'b',festive:'newyear',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">New home, new year</div>
+  <div class="disp" style="font-size:96px;margin-top:22px">Appliances for<br><i>the new home.</i></div>
+  <div class="body" style="margin-top:20px;max-width:860px">Four appliances that make a fresh start feel easy.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px;width:760px">
+   ${I.map(x=>`<div class="fplate" style="height:300px;padding:10px"><img src="${P}${x[3]}" style="max-height:270px;max-width:300px"></div>`).join('')}
+  </div>
+  <div class="eyebrow" style="margin-top:28px;display:flex;gap:12px;align-items:center;color:var(--accb)">Swipe ${arrow}</div>
+ </div>`},
+...I.map(prod),
+{html:`<div class="in emcard" style="left:70px;right:70px;top:250px;bottom:130px;padding:70px 70px;display:flex;flex-direction:column;justify-content:center">
+  <div class="eyebrow">Every order, every time</div>
+  <div class="disp" style="font-size:76px;margin-top:18px">Gifting, handled.<br><i>End to end.</i></div>
+  <ul class="list big dk" style="margin-top:46px;gap:28px">
+   ${[['GST invoicing','with full input credit.'],['Your logo on the gift:','laser, UV, printing or embroidery.'],['One account manager','from quote to delivery.'],['PAN-India delivery','to one office or many.'],['Bulk orders','from 50 to 50,000 units.']].map(([b,s])=>`<li><span class="dot" style="background:rgba(228,201,122,.16);color:#E4C97A;border:1px solid rgba(228,201,122,.5)">✓</span><span><b style="color:#E4C97A">${b}</b> ${s}</span></li>`).join('')}
+  </ul></div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Plan your upcoming events</div>
+  <div class="disp" style="font-size:96px;margin-top:24px">Tell us the plan.<br><i>We'll do the rest.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Your logo</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll come back with options and special bulk rates.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Appliances for the new home</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Appliances for<br><i>the new home.</i></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px;width:780px">${I.map(x=>`<div class="fplate" style="height:250px;padding:10px"><img src="${P}${x[3]}" style="max-height:230px;max-width:300px"></div>`).join('')}</div>
+  <div class="body" style="font-size:28px;margin-top:24px"><b style="color:var(--t1)">Bajaj Armour Contempo 25 L</b><br><b style="color:var(--t1)">Prestige Air Oven 12 L</b><br><b style="color:var(--t1)">Havells Hexo Punch juicer mixer grinder</b><br><b style="color:var(--t1)">Havells Craft 1.8 L rice cooker</b><br>DM us for special bulk rates</div>
+  <div class="ctaem" style="margin-top:26px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>

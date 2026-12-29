@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-audio-reel",
+  "type": "reel",
+  "publish_at": "2026-12-30T13:00:00+05:30",
+  "media": [
+    "studio/content/2026-12-30/2026-12-30-audio-reel-music.mp4"
+  ],
+  "cover": "studio/content/2026-12-30/2026-12-30-audio-reel-cover.png",
+  "caption": "Employee gifts across India: New Year gift ideas in personal audio 🎧 Marshall Major IV (80+ hours wireless playtime), Sennheiser HD 820 audiophile headphones, boAt Rockerz 551 ANC Pro and Marshall Milton ANC (50+ hours with ANC).\n\nAdd your logo, and we handle GST invoicing, PAN-India delivery and bulk orders from 50 to 50,000 units.\n\n📩 DM \"GIFT\" for special bulk rates, or WhatsApp +91 91155 13330.\n\n#CorporateGiftsIndia #ClientGifts #NewYearGifts #PersonalAudio #Jaipur #Kochi #Indore #Guwahati",
+  "alt_text": "Reel from BizWrap India showing four audio gift ideas: Marshall Major IV, Sennheiser HD 820, boAt Rockerz 551 ANC Pro and Marshall Milton ANC.",
+  "cover_path": "/home/user/bizwrap-social/autopilot/media/2026-12-30-audio-reel-cover.jpg",
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2026-12-30-audio-reel-1.mp4"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2026-12-30T00:11:02+05:30"
+}

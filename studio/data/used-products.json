@@ -1337,6 +1337,38 @@
     "NE-00082",
     "NE-00084"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "post": "2026-12-30-newhome-feed",
+   "model": "Appliances for the new home: Bajaj Armour Contempo, Prestige Air Oven 12L, Havells Hexo Punch, Havells Craft rice cooker",
+   "ids": [
+    "NE-00028",
+    "NE-02700",
+    "NE-14497",
+    "NE-14431"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "post": "2026-12-30-audio-reel",
+   "model": "Marshall Major IV, Sennheiser HD 820, boAt Rockerz 551 ANC Pro, Marshall Milton ANC",
+   "ids": [
+    "NE-07384",
+    "NE-00684",
+    "NE-04002",
+    "NE-07393"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "post": "2026-12-30-wellness-eve",
+   "model": "Lifelong leg massager, Portronics Zeno L and B",
+   "ids": [
+    "NE-06204",
+    "NE-10665",
+    "NE-10664"
+   ]
   }
  ]
 }

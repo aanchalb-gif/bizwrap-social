@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain}
+.tl{font:700 27px 'Plus Jakarta Sans',sans-serif;color:var(--t1);text-align:center;margin-top:14px;line-height:1.25}
+</style></head><body><div id="root"></div>
+<script>
+/* 30 Dec 2026 (Wed) slot C 20:00, IVORY + newyear. Wellness gifts: Lifelong Foldable Leg Massager NE-06204, Portronics Zeno L NE-10665, Zeno B NE-10664. No prices. */
+const P='../assets/products/gifts-2026-12-30/';
+const T=[['NE-06204.jpg','Lifelong<br>leg massager'],['NE-10665.jpg','Portronics<br>Zeno L'],['NE-10664.jpg','Portronics<br>Zeno B']];
+const tiles=(h,ih)=>T.map(([i,n])=>`<div style="width:300px"><div class="fplate" style="height:${h}px;padding:10px"><img src="${P}${i}" style="max-height:${ih}px;max-width:280px"></div><div class="tl">${n}</div></div>`).join('');
+window.DEF={look:'b',festive:'newyear',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Wellness gifting</div>
+  <div class="disp" style="font-size:100px;margin-top:24px">Start 2027<br><i>feeling good.</i></div>
+  <div class="body" style="margin-top:28px;max-width:860px">Massagers that help your people unwind after a long year.</div>
+  <div style="display:flex;gap:16px;margin-top:40px">${tiles(300,270)}</div>
+  <div class="eyebrow" style="margin-top:34px;color:var(--accb)">Swipe for the picks</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Wellness picks</div>
+  <div class="disp" style="font-size:72px;margin-top:16px;margin-bottom:26px">Three ways to say<br><i>take a break.</i></div>
+  <ul class="list big" style="gap:30px;text-align:left;max-width:860px">
+   <li><span class="dot">1</span><span><b style="color:var(--t1)">Lifelong Foldable Leg Massager</b> 2 in 1: a foot massager that doubles as a convertible ottoman rest.</span></li>
+   <li><span class="dot">2</span><span><b style="color:var(--t1)">Portronics Zeno L</b> rechargeable mini massager.</span></li>
+   <li><span class="dot">3</span><span><b style="color:var(--t1)">Portronics Zeno B</b> rechargeable mini massager.</span></li>
+  </ul>
+  <div class="body" style="margin-top:44px;font-size:30px">Your logo on the gift · GST invoicing · PAN-India delivery<br><b style="color:var(--t1)">DM us for special bulk rates</b></div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gifting for your team</div>
+  <div class="disp" style="font-size:92px;margin-top:24px">Wellness gifts,<br><i>at your scale.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Your logo</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll reply with options and special bulk rates. One account manager, 50 to 50,000 units.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Wellness gifting</div>
+  <div class="disp" style="font-size:84px;margin-top:16px">Start 2027<br><i>feeling good.</i></div>
+  <div class="body" style="font-size:30px;margin-top:20px">Lifelong Foldable Leg Massager<br>Portronics Zeno L · Zeno B<br>DM us for special bulk rates</div>
+  <div style="display:flex;gap:14px;margin-top:34px;transform:scale(.9)">${tiles(280,250)}</div>
+  <div class="ctaem" style="margin-top:30px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
