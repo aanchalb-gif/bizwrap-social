@@ -12,7 +12,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-30-audio-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-30T00:11:02+05:30"
+  "staged_at": "2026-12-30T00:11:02+05:30",
+  "media_id": "17986177074149136",
+  "permalink": "https://www.instagram.com/reel/DhkHpTGCN_5/",
+  "published_at": "2026-12-30T13:00:50+05:30",
+  "fb_status": "published",
+  "fb_id": "1387971573345985",
+  "fb_link": "https://www.facebook.com/1387971573345985",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7543941721395691520",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7543941721395691520/"
 }
