@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-30-wellness-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-30T00:11:03+05:30"
+  "staged_at": "2026-12-30T00:11:03+05:30",
+  "media_id": "18018938780762865",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4063620252848574494",
+  "published_at": "2026-12-30T20:05:16+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
