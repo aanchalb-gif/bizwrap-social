@@ -69,3 +69,4 @@ One real product explained in detail: a 7-slide carousel (hero, how it works/fea
 | 2026-12-28 | Mon | A 2027 work-tech kit carousel 07:00 · B wearables reel 13:00 (bento style, music only) · C HR tip: onboarding kits 20:00 (+ stories) | queued |
 | 2026-12-29 | Tue | A premium tech for leaders carousel 07:00 · B Havells air fryer gift idea 13:00 · C events promotion 20:00 (+ stories) | queued |
 | 2026-12-30 | Wed | A new-home appliances carousel 07:00 · B New Year audio gift ideas reel 13:00 (hamper template, music only) · C wellness gifts carousel 20:00 (+ stories) | queued |
+| 2026-12-31 | Thu | A travel gifts carousel 07:00 · B Sennheiser IE 300 gift idea 13:00 · C welcome-kit promotion 20:00 (+ stories) | queued |

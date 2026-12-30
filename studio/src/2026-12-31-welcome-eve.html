@@ -1,0 +1,55 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain}
+.tl{font:700 26px 'Plus Jakarta Sans',sans-serif;color:var(--t1);text-align:center;margin-top:14px;line-height:1.25}
+</style></head><body><div id="root"></div>
+<script>
+/* 31 Dec 2026 (Thu) slot C 20:00, IVORY + newyear. PROMOTION welcome kits for January joiners. Products by name only: Philips wireless headset w/ charging dock NE-07470, Hydra Hot N Fresh lunch box NE-12894, boAt EnergyShroom PB600 power bank NE-03950. No prices. */
+const P='../assets/products/gifts-2026-12-31/';
+const T=[['NE-07470.jpg','Philips<br>wireless headset'],['NE-12894.jpg','Hydra Hot N Fresh<br>lunch box'],['NE-03950.jpg','boAt EnergyShroom<br>PB600 power bank']];
+const tiles=(h,ih)=>T.map(([i,n])=>`<div style="width:300px"><div class="fplate" style="height:${h}px;padding:10px"><img src="${P}${i}" style="max-height:${ih}px;max-width:280px"></div><div class="tl" style="font-size:23px">${n}</div></div>`).join('');
+window.DEF={look:'b',festive:'newyear',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">New joiners in January?</div>
+  <div class="disp" style="font-size:94px;margin-top:24px">Welcome kits,<br><i>ready on day one.</i></div>
+  <div class="body" style="margin-top:26px;max-width:860px">A kit that says "we're glad you're here", with your logo on every piece.</div>
+  <div style="display:flex;gap:16px;margin-top:38px">${tiles(300,270)}</div>
+  <div class="eyebrow" style="margin-top:32px;color:var(--accb)">Swipe to see how it works</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">What a kit can hold</div>
+  <div class="disp" style="font-size:70px;margin-top:16px;margin-bottom:26px">Useful from<br><i>the first morning.</i></div>
+  <ul class="list big" style="gap:28px;text-align:left;max-width:880px">
+   <li><span class="dot">1</span><span><b style="color:var(--t1)">Philips wireless headset</b> with a charging dock, for calls and focus time.</span></li>
+   <li><span class="dot">2</span><span><b style="color:var(--t1)">Hydra Hot N Fresh lunch box</b> vacuum insulated, 4 stainless steel containers and a carry bag.</span></li>
+   <li><span class="dot">3</span><span><b style="color:var(--t1)">boAt EnergyShroom PB600</b> power bank for the commute and the desk.</span></li>
+  </ul>
+  <div class="body" style="margin-top:40px;font-size:28px">Mix and match from our range to fit your team.</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Why BizWrap India</div>
+  <div class="disp" style="font-size:78px;margin-top:20px">One kit,<br><i>every office.</i></div>
+  <ul class="list big" style="gap:24px;text-align:left;max-width:860px;margin-top:34px">
+   <li><span class="dot">✓</span><span>Your logo on every piece: laser, UV, printing or embroidery</span></li>
+   <li><span class="dot">✓</span><span>Delivery to every office, PAN-India and multi-location</span></li>
+   <li><span class="dot">✓</span><span>GST invoicing with input credit</span></li>
+   <li><span class="dot">✓</span><span>One dedicated account manager, 50 to 50,000 units</span></li>
+  </ul>
+  <div class="body" style="margin-top:34px;font-size:30px"><b style="color:var(--t1)">Special rates on bulk orders</b></div>
+  <div class="ctaem" style="margin-top:30px">DM "KIT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Welcome kits</div>
+  <div class="disp" style="font-size:80px;margin-top:16px">Welcome kits,<br><i>ready on day one.</i></div>
+  <div class="body" style="font-size:30px;margin-top:20px">Your logo on every piece · every office<br>Special rates on bulk orders</div>
+  <div style="display:flex;gap:14px;margin-top:34px;transform:scale(.9)">${tiles(280,250)}</div>
+  <div class="ctaem" style="margin-top:30px;font-size:30px;padding:18px 42px">Swipe the new post · DM "KIT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
