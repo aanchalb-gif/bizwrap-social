@@ -12,7 +12,16 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-new-year-reel-1.mp4"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T13:16:23+05:30"
+  "staged_at": "2026-12-28T13:16:23+05:30",
+  "media_id": "18122403467596714",
+  "permalink": "https://www.instagram.com/reel/Dhn3988q7Oh/",
+  "published_at": "2027-01-01T00:00:47+05:30",
+  "fb_status": "published",
+  "fb_id": "1710765700592839",
+  "fb_link": "https://www.facebook.com/1710765700592839",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7544470193142673409",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544470193142673409/"
 }
