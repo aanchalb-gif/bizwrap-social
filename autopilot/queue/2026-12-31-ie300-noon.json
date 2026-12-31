@@ -10,7 +10,16 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-ie300-noon-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-31T00:08:14+05:30"
+  "staged_at": "2026-12-31T00:08:14+05:30",
+  "media_id": "17985256157922966",
+  "permalink": "https://www.instagram.com/p/DhmsbzRGem1/",
+  "published_at": "2026-12-31T13:00:22+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122120258373550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122120258373550471",
+  "li_status": "published",
+  "li_id": "urn:li:share:7544303945343516672",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:share:7544303945343516672/"
 }
