@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-welcome-eve-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-31T00:08:15+05:30"
+  "staged_at": "2026-12-31T00:08:15+05:30",
+  "media_id": "17972498861979951",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4064345038166756612",
+  "published_at": "2026-12-31T20:05:15+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
