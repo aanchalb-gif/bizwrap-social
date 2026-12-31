@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-ie300-noon-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-31T00:08:14+05:30"
+  "staged_at": "2026-12-31T00:08:14+05:30",
+  "media_id": "17925806778242457",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4064133641931776563",
+  "published_at": "2026-12-31T13:05:14+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
