@@ -1369,6 +1369,22 @@
     "NE-10665",
     "NE-10664"
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "post": "2027-01-01-kilburn-noon",
+   "model": "Marshall Kilburn II",
+   "ids": [
+    "NE-07373"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "post": "2027-01-01-anc-eve",
+   "model": "Philips ANC wireless earbuds",
+   "ids": [
+    "NE-07468"
+   ]
   }
  ]
 }

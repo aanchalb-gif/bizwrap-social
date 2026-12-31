@@ -41,7 +41,7 @@ These are READY TEMPLATES in `studio/src/studio/reels.js` (types `unbox`, `hampe
 ### Fri 1 Jan (green): ✅ A and B queued by hand
 - **00:00:** New Year animated reel, the month's only New Year greeting.
 - **A 09:00 📣 P-PLAN carousel:** "Plan your 2027 events with us" (done).
-- **C 20:00:** product post, Sennheiser Momentum 4 (headphones): ANC, battery life, why it suits leaders.
+- **B 13:00 ✅** Marshall Kilburn II gift idea. **C 20:00 ✅** Philips ANC earbuds (Momentum 4 already used and not cached, swapped).
 
 ### Sat 2 Jan
 - **A 09:00 carousel:** "Dinner sets for new homes", Larah opalware sets (piece count, microwave-safe).
