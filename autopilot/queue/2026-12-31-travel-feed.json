@@ -14,7 +14,16 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-travel-feed-2.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-travel-feed-3.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-31T00:08:13+05:30"
+  "staged_at": "2026-12-31T00:08:13+05:30",
+  "media_id": "18117622430227726",
+  "permalink": "https://www.instagram.com/p/DhmDRg4HIGu/",
+  "published_at": "2026-12-31T07:00:45+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122120201451550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122120201451550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7544213465314263041",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544213465314263041/"
 }
