@@ -8,7 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-new-year-reel-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T13:16:23+05:30"
+  "staged_at": "2026-12-28T13:16:23+05:30",
+  "media_id": "17869500660694316",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4064465839079364888",
+  "published_at": "2027-01-01T00:05:16+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
