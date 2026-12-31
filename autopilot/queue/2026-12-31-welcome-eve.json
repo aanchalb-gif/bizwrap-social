@@ -14,7 +14,16 @@
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-welcome-eve-2.jpg",
     "/home/user/bizwrap-social/autopilot/media/2026-12-31-welcome-eve-3.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-31T00:08:14+05:30"
+  "staged_at": "2026-12-31T00:08:14+05:30",
+  "media_id": "17997977408856007",
+  "permalink": "https://www.instagram.com/p/Dhncip5Ce0S/",
+  "published_at": "2026-12-31T20:00:49+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122120335437550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122120335437550471",
+  "li_status": "published",
+  "li_id": "urn:li:ugcPost:7544409769927921665",
+  "li_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7544409769927921665/"
 }
