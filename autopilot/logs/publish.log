@@ -843,3 +843,4 @@
 2027-01-01 20:05:16 IST  Published 2027-01-01-anc-eve-story (story) -> https://www.instagram.com/stories/bizwrapindia/4065069806080743614
 2027-01-01 20:05:16 IST  Facebook error on 2027-01-01-anc-eve-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2027-01-01 20:05:16 IST  LinkedIn error on 2027-01-01-anc-eve (try 2): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
+2027-01-01 20:05:42 IST  LinkedIn error on 2027-01-01-anc-eve (try 3): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
