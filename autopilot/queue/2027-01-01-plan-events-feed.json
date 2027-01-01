@@ -18,7 +18,15 @@
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-plan-events-feed-4.jpg",
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-plan-events-feed-5.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T13:23:07+05:30"
+  "staged_at": "2026-12-28T13:23:07+05:30",
+  "media_id": "17908423563681363",
+  "permalink": "https://www.instagram.com/p/Dho1znqCXMu/",
+  "published_at": "2027-01-01T09:00:55+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122120471511550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122120471511550471",
+  "li_tries": 1,
+  "li_last_error": "LinkedIn HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20261201 is not active\"}"
 }

@@ -823,3 +823,6 @@
 2027-01-01 00:06:59 IST  Queued 2027-01-01-kilburn-noon-story (story) for 2027-01-01T13:05:00+05:30: 1 file(s) kept locally
 2027-01-01 00:06:59 IST  Queued 2027-01-01-anc-eve (feed) for 2027-01-01T20:00:00+05:30: 1 file(s) kept locally
 2027-01-01 00:07:00 IST  Queued 2027-01-01-anc-eve-story (story) for 2027-01-01T20:05:00+05:30: 1 file(s) kept locally
+2027-01-01 09:00:55 IST  Published 2027-01-01-plan-events-feed (carousel) -> https://www.instagram.com/p/Dho1znqCXMu/
+2027-01-01 09:01:05 IST  Facebook: published 2027-01-01-plan-events-feed (carousel) -> https://www.facebook.com/1461184173743553_122120471511550471
+2027-01-01 09:01:05 IST  LinkedIn error on 2027-01-01-plan-events-feed (try 1): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
