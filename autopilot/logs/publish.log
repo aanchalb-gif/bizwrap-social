@@ -833,3 +833,6 @@
 2027-01-01 13:00:24 IST  Published 2027-01-01-kilburn-noon (feed) -> https://www.instagram.com/p/DhpROqWidHH/
 2027-01-01 13:00:28 IST  Facebook: published 2027-01-01-kilburn-noon (feed) -> https://www.facebook.com/1461184173743553_122120506653550471
 2027-01-01 13:00:28 IST  LinkedIn error on 2027-01-01-kilburn-noon (try 1): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
+2027-01-01 13:05:22 IST  Published 2027-01-01-kilburn-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4064858418300167492
+2027-01-01 13:05:22 IST  Facebook error on 2027-01-01-kilburn-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
+2027-01-01 13:05:23 IST  LinkedIn error on 2027-01-01-kilburn-noon (try 2): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}

@@ -8,7 +8,13 @@
   "media_urls": [
     "/home/user/bizwrap-social/autopilot/media/2027-01-01-kilburn-noon-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2027-01-01T00:06:59+05:30"
+  "staged_at": "2027-01-01T00:06:59+05:30",
+  "media_id": "18122115029156532",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4064858418300167492",
+  "published_at": "2027-01-01T13:05:22+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }

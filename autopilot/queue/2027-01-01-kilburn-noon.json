@@ -19,6 +19,6 @@
   "fb_status": "published",
   "fb_id": "1461184173743553_122120506653550471",
   "fb_link": "https://www.facebook.com/1461184173743553_122120506653550471",
-  "li_tries": 1,
+  "li_tries": 2,
   "li_last_error": "LinkedIn HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20261201 is not active\"}"
 }
