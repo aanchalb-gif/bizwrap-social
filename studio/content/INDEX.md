@@ -70,3 +70,4 @@ One real product explained in detail: a 7-slide carousel (hero, how it works/fea
 | 2026-12-29 | Tue | A premium tech for leaders carousel 07:00 · B Havells air fryer gift idea 13:00 · C events promotion 20:00 (+ stories) | queued |
 | 2026-12-30 | Wed | A new-home appliances carousel 07:00 · B New Year audio gift ideas reel 13:00 (hamper template, music only) · C wellness gifts carousel 20:00 (+ stories) | queued |
 | 2026-12-31 | Thu | A travel gifts carousel 07:00 · B Sennheiser IE 300 gift idea 13:00 · C welcome-kit promotion 20:00 (+ stories) | queued |
+| 2027-01-02 | carousel + gift idea + carousel | Larah dinner sets · Borosil copper set · air purifiers (P-WELL) | queued 09:00 / story 09:05 · 13:00 / story 13:05 · 20:00 / story 20:05 IST |

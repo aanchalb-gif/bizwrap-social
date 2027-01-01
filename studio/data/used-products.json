@@ -1385,6 +1385,34 @@
    "ids": [
     "NE-07468"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "post": "2027-01-02-dinnersets-feed",
+   "model": "Larah Premia 49pc, Kohinoor 53pc, Flare 51pc, Fluted 53pc dinner sets",
+   "ids": [
+    "NE-14281",
+    "NE-14253",
+    "NE-14275",
+    "NE-14239"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "post": "2027-01-02-copper-noon",
+   "model": "Borosil copper bottle and glass set",
+   "ids": [
+    "NE-12674"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "post": "2027-01-02-wellness-eve",
+   "model": "Eureka Forbes 270 and Qubo Q500 air purifiers",
+   "ids": [
+    "BW-eureka-forbes-270-air-purifier-for-home-true-hepa-h13-filter",
+    "BW-qubo-smart-air-purifier-q500-for-home-by-hero-group-500-sqft"
+   ]
   }
  ]
 }

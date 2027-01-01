@@ -1,0 +1,14 @@
+{
+  "id": "2027-01-02-dinnersets-story",
+  "type": "story",
+  "publish_at": "2027-01-02T09:05:00+05:30",
+  "media": [
+    "studio/content/2027-01-02/2027-01-02-dinnersets-story.png"
+  ],
+  "media_urls": [
+    "/home/user/bizwrap-social/autopilot/media/2027-01-02-dinnersets-story-1.jpg"
+  ],
+  "status": "queued",
+  "tries": 0,
+  "staged_at": "2027-01-02T00:07:55+05:30"
+}

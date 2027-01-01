@@ -43,7 +43,7 @@ These are READY TEMPLATES in `studio/src/studio/reels.js` (types `unbox`, `hampe
 - **A 09:00 📣 P-PLAN carousel:** "Plan your 2027 events with us" (done).
 - **B 13:00 ✅** Marshall Kilburn II gift idea. **C 20:00 ✅** Philips ANC earbuds (Momentum 4 already used and not cached, swapped).
 
-### Sat 2 Jan
+### Sat 2 Jan ✅ A, B, C queued (B swapped to Borosil copper set, C to air purifiers: Kilburn III and massagers not available)
 - **A 09:00 carousel:** "Dinner sets for new homes", Larah opalware sets (piece count, microwave-safe).
 - **B 13:00 gift idea:** Marshall Kilburn III (portable, battery life, design).
 - **C 20:00 📣 P-WELL:** "New year, healthier teams", with wellness picks such as massagers, fitness bottles and air purifiers.

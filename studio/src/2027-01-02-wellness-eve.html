@@ -1,0 +1,46 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="studio/studio.js"></script>
+<style>
+.fplate{background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 #e6dcc6,0 30px 60px rgba(28,43,38,.12);overflow:hidden}
+.fplate img{max-width:100%;max-height:100%;object-fit:contain}
+.tl{font:700 27px 'Plus Jakarta Sans',sans-serif;color:var(--t1);text-align:center;margin-top:14px;line-height:1.25}
+</style></head><body><div id="root"></div>
+<script>
+/* 2 Jan 2027 (Sat) slot C 20:00, IVORY. P-WELL promo: Eureka Forbes 270 HEPA purifier, Qubo Q500 smart purifier. No prices. */
+const P='../assets/products/gifts-2027-01-02/';
+const T=[['EF270.jpg','Eureka Forbes<br>270 True HEPA'],['QQ500.jpg','Qubo Smart<br>Air Purifier Q500']];
+const tiles=(h,ih)=>T.map(([i,n])=>`<div style="width:360px"><div class="fplate" style="height:${h}px;padding:10px"><img src="${P}${i}" style="max-height:${ih}px;max-width:340px"></div><div class="tl">${n}</div></div>`).join('');
+window.DEF={look:'b',slides:[
+{html:`<div class="bmid center">
+  <div class="eyebrow">Wellness gifting</div>
+  <div class="disp" style="font-size:100px;margin-top:24px">New year,<br><i>healthier teams.</i></div>
+  <div class="body" style="margin-top:28px;max-width:860px">Cleaner air at the desk is a gift people notice every day.</div>
+  <div style="display:flex;gap:16px;margin-top:40px">${tiles(420,390)}</div>
+  <div class="eyebrow" style="margin-top:34px;color:var(--accb)">Swipe for the picks</div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Wellness picks · air</div>
+  <div class="disp" style="font-size:72px;margin-top:16px;margin-bottom:26px">Two gifts for<br><i>easier breathing.</i></div>
+  <ul class="list big" style="gap:30px;text-align:left;max-width:860px"><li><span class="dot">1</span><span><b style="color:var(--t1)">Eureka Forbes 270 air purifier</b> True HEPA H13 filter, made for home use.</span></li><li><span class="dot">2</span><span><b style="color:var(--t1)">Qubo Smart Air Purifier Q500</b> smart control, built for rooms up to 500 sq ft.</span></li></ul>
+  <div class="body" style="margin-top:44px;font-size:30px">Your logo on the gift · GST invoicing · PAN-India delivery<br><b style="color:var(--t1)">DM us for special bulk rates</b></div>
+ </div>`},
+{html:`<div class="bmid center">
+  <div class="eyebrow">Gifting for your team</div>
+  <div class="disp" style="font-size:92px;margin-top:24px">Wellness gifting,<br><i>at your scale.</i></div>
+  <div style="display:flex;gap:14px;margin-top:44px"><span class="pill">How many gifts</span><span class="pill">Your logo</span><span class="pill">Delivery date</span></div>
+  <div class="body" style="margin-top:36px;max-width:780px">Send us those three and we'll reply with options and special bulk rates. One account manager, 50 to 50,000 units.</div>
+  <div class="ctaem" style="margin-top:46px">DM "GIFT" &nbsp;·&nbsp; WhatsApp +91 91155 13330</div>
+ </div>`}
+],
+story:{html:`<div class="bsmid center">
+  <div class="eyebrow" style="font-size:26px">New post · Wellness gifting</div>
+  <div class="disp" style="font-size:84px;margin-top:16px">New year,<br><i>healthier teams.</i></div>
+  <div class="body" style="font-size:30px;margin-top:20px">Eureka Forbes 270 True HEPA<br>Qubo Smart Air Purifier Q500<br>DM us for special bulk rates</div>
+  <div style="display:flex;gap:14px;margin-top:34px;transform:scale(.9)">${tiles(330,300)}</div>
+  <div class="ctaem" style="margin-top:30px;font-size:30px;padding:18px 42px">Swipe the new post · DM "GIFT"</div>
+ </div>`}
+};
+studio.mount();
+</script></body></html>
