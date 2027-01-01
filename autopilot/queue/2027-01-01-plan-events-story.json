@@ -8,7 +8,13 @@
   "media_urls": [
     "/Users/aanchaljolly/Documents/bizwrap-social/autopilot/media/2027-01-01-plan-events-story-1.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2026-12-28T13:23:07+05:30"
+  "staged_at": "2026-12-28T13:23:07+05:30",
+  "media_id": "18046140020902930",
+  "permalink": "https://www.instagram.com/stories/bizwrapindia/4064737615577182821",
+  "published_at": "2027-01-01T09:05:14+05:30",
+  "fb_tries": 1,
+  "fb_last_error": "Facebook Page stories are not permitted for this app (skipped)",
+  "fb_status": "skipped"
 }
