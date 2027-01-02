@@ -856,3 +856,4 @@
 2027-01-02 09:05:15 IST  Published 2027-01-02-dinnersets-story (story) -> https://www.instagram.com/stories/bizwrapindia/4065462397875616914
 2027-01-02 09:05:15 IST  Facebook error on 2027-01-02-dinnersets-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2027-01-02 09:05:15 IST  LinkedIn error on 2027-01-02-dinnersets-feed (try 2): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
+2027-01-02 09:05:45 IST  LinkedIn error on 2027-01-02-dinnersets-feed (try 3): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
