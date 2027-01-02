@@ -14,7 +14,15 @@
     "/home/user/bizwrap-social/autopilot/media/2027-01-02-wellness-eve-2.jpg",
     "/home/user/bizwrap-social/autopilot/media/2027-01-02-wellness-eve-3.jpg"
   ],
-  "status": "queued",
+  "status": "published",
   "tries": 0,
-  "staged_at": "2027-01-02T00:07:55+05:30"
+  "staged_at": "2027-01-02T00:07:55+05:30",
+  "media_id": "18118617296282936",
+  "permalink": "https://www.instagram.com/p/DhsmIrEjzBq/",
+  "published_at": "2027-01-02T20:00:51+05:30",
+  "fb_status": "published",
+  "fb_id": "1461184173743553_122120817705550471",
+  "fb_link": "https://www.facebook.com/1461184173743553_122120817705550471",
+  "li_tries": 1,
+  "li_last_error": "LinkedIn HTTP 426: {\"status\":426,\"code\":\"NONEXISTENT_VERSION\",\"message\":\"Requested version 20261201 is not active\"}"
 }
