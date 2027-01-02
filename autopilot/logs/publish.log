@@ -863,3 +863,4 @@
 2027-01-02 13:05:22 IST  Published 2027-01-02-copper-noon-story (story) -> https://www.instagram.com/stories/bizwrapindia/4065583197454834377
 2027-01-02 13:05:22 IST  Facebook error on 2027-01-02-copper-noon-story (try 1): Facebook Page stories are not permitted for this app (skipped)
 2027-01-02 13:05:22 IST  LinkedIn error on 2027-01-02-copper-noon (try 2): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
+2027-01-02 13:05:51 IST  LinkedIn error on 2027-01-02-copper-noon (try 3): LinkedIn HTTP 426: {"status":426,"code":"NONEXISTENT_VERSION","message":"Requested version 20261201 is not active"}
